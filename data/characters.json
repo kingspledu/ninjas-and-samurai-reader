@@ -1,0 +1,271 @@
+{
+  "book_title": "Magic Tree House Fact Tracker: Ninjas and Samurai",
+  "style_lock": "Photorealistic 35mm Kodak film still, natural cinematic lighting, authentic historical textures, no text, no watermarks, no anime or cartoon stylization",
+  "total_characters": 24,
+  "characters": [
+    {
+      "id": "jack",
+      "name": "Jack",
+      "group": "Fact Tracker Guides",
+      "era": "Modern (Frog Creek, PA)",
+      "age": "8 years old",
+      "height_cm": 130,
+      "pages": [1, 2, 10, 11, 14, 15, 18, 19, 21, 24, 25, 32, 34, 35, 40, 41, 43, 47, 50, 51, 54, 63, 65, 67, 68, 69, 80, 85, 89, 90, 91, 93, 95, 99, 106, 108, 119],
+      "historical_notes": "Modern American boy guide; wears casual 1990s/2000s everyday clothes with canvas backpack and spiral notebook. Always wears round thin-rimmed glasses.",
+      "prompt_token": "8-year-old Caucasian American boy with neatly combed light brown hair, curious hazel eyes behind thin round tortoiseshell glasses, wearing a red cotton polo shirt under a navy zip hoodie, khaki shorts, worn canvas sneakers, and a tan backpack"
+    },
+    {
+      "id": "annie",
+      "name": "Annie",
+      "group": "Fact Tracker Guides",
+      "era": "Modern (Frog Creek, PA)",
+      "age": "7 years old",
+      "height_cm": 122,
+      "pages": [1, 2, 10, 11, 14, 16, 18, 20, 22, 25, 31, 37, 38, 41, 47, 51, 52, 63, 65, 67, 69, 78, 81, 84, 87, 89, 91, 92, 93, 95, 100, 107, 109, 119],
+      "historical_notes": "Modern American girl guide (Jack's younger sister); energetic, fearless expression.",
+      "prompt_token": "7-year-old Caucasian American girl with shoulder-length wavy golden-blonde hair in loose pigtails, bright expressive blue-green eyes, wearing a soft sage-green long-sleeve tee, denim overalls, and scuffed white canvas sneakers"
+    },
+    {
+      "id": "minamoto_yoshiie",
+      "name": "Minamoto Yoshiie (1039–1106)",
+      "group": "Named Historical Figures",
+      "era": "Late Heian Period (11th century)",
+      "age": "Late 30s",
+      "height_cm": 166,
+      "pages": [70, 71, 122],
+      "historical_notes": "Legendary Heian-era samurai commander (Hachiman Taro). Authentic late Heian o-yoroi laced lamellar armor with large rectangular o-sode shoulder guards, kabuto with kuwagata horns, curved tachi slung edge-down from cords, and asymmetric yumi longbow.",
+      "prompt_token": "Late-30s Japanese Heian-period samurai commander with sharp observant dark eyes, slender mustache, wearing authentic 11th-century crimson-and-lacquered-black o-yoroi lamellar armor with wide boxy o-sode shoulder plates, iron kabuto helmet with gilt kuwagata horns, slung tachi sword, and waraji straw sandals"
+    },
+    {
+      "id": "minamoto_yoritomo",
+      "name": "Minamoto Yoritomo (1147–1199)",
+      "group": "Named Historical Figures",
+      "era": "Early Kamakura Period (1192)",
+      "age": "45 years old",
+      "height_cm": 165,
+      "pages": [17, 18, 122],
+      "historical_notes": "First shogun of Japan (1192). Modeled on the famous Jingo-ji portrait: tall black silk eboshi court hat, stiff black sokutai court robes wrapped left-over-right, holding a wooden shaku baton.",
+      "prompt_token": "45-year-old Japanese Kamakura-period shogun with composed authoritative features, thin mustache and goatee, wearing a tall black lacquered silk tate-eboshi court cap, formal black silk sokutai court robe wrapped strictly left-over-right over white silk under-collar, holding a flat wooden shaku scepter"
+    },
+    {
+      "id": "tomoe_gozen",
+      "name": "Tomoe Gozen (1157–1247)",
+      "group": "Named Historical Figures",
+      "era": "Late Heian / Genpei War (1184)",
+      "age": "Late 20s",
+      "height_cm": 162,
+      "pages": [74, 75, 123],
+      "historical_notes": "Famous onna-musha (female samurai warrior) at the Battle of Awazu (1184). Long black hair tied back with a white hachimaki headband, wearing authentic Heian haramaki/o-yoroi armor over a brocade hitatare under-robe (wrapped left-over-right), carrying naginata or tachi and yumi bow.",
+      "prompt_token": "Late-20s Japanese female samurai warrior (onna-musha) with fierce noble features, long black hair tied back with a white cotton hachimaki headband, wearing historically accurate 12th-century dark-indigo-and-gold-laced o-yoroi lamellar armor over a crimson brocade hitatare robe wrapped left-over-right, iron shin guards, and waraji straw sandals"
+    },
+    {
+      "id": "minamoto_no_yoshinaka",
+      "name": "Minamoto no Yoshinaka (1154–1184)",
+      "group": "Named Historical Figures",
+      "era": "Late Heian / Genpei War (1184)",
+      "age": "30 years old",
+      "height_cm": 168,
+      "pages": [74, 122],
+      "historical_notes": "General of the Genpei War and husband of Tomoe Gozen. Wears late Heian o-yoroi armor with gold-and-white silk lacing over brocade hitatare.",
+      "prompt_token": "30-year-old Japanese Heian-period warlord with rugged determined features and short beard, wearing authentic 12th-century gold-and-navy-laced o-yoroi armor with rectangular o-sode shoulder plates, black lacquered kabuto helmet, brocade hitatare wrapped left-over-right, and waraji sandals"
+    },
+    {
+      "id": "hojo_soun",
+      "name": "Hojo Soun (1432–1519)",
+      "group": "Named Historical Figures",
+      "era": "Early Sengoku Period (late 15th century)",
+      "age": "Late 50s",
+      "height_cm": 164,
+      "pages": [36, 121],
+      "historical_notes": "Influential early Sengoku samurai lord and father known for his 21-article house rules. Dignified elder samurai in formal dark kimono and hakama (wrapped left-over-right), shaved monk-style or chonmage hair.",
+      "prompt_token": "Late-50s Japanese early Sengoku samurai patriarch with weathered wise expression, shaved pate with neat chonmage topknot, wearing a formal dark charcoal-brown silk kimono wrapped strictly left-over-right, pleated dark hakama trousers, white tabi socks, carrying a tucked wakizashi edge-up on the left hip"
+    },
+    {
+      "id": "oda_nobunaga",
+      "name": "Oda Nobunaga (1534–1582)",
+      "group": "Named Historical Figures",
+      "era": "Sengoku / Azuchi-Momoyama Period (1579–1581)",
+      "age": "47 years old",
+      "height_cm": 170,
+      "pages": [105, 106, 107, 122],
+      "historical_notes": "Unifier warlord who defeated the Iga ninja clan in 1581. Slender angular face, sharp mustache, wearing black lacquered nanban-do / tosei-gusoku Sengoku armor with crimson-and-gold jinbaori surcoat and Oda mokko crest.",
+      "prompt_token": "47-year-old Japanese Sengoku warlord with sharp angular cheekbones, piercing intense eyes, neat thin mustache and chonmage topknot, wearing black-lacquered 16th-century tosei-gusoku plate armor under a deep crimson-and-gold brocade jinbaori surcoat, katana and wakizashi worn edge-up on the left hip, and waraji sandals"
+    },
+    {
+      "id": "miyamoto_musashi",
+      "name": "Miyamoto Musashi (1584–1645)",
+      "group": "Named Historical Figures",
+      "era": "Late Sengoku / Early Edo Period",
+      "age": "Early 30s",
+      "height_cm": 176,
+      "pages": [72, 73, 122],
+      "historical_notes": "Unusually tall, unkempt legendary master swordsman (Niten Ichi-ryu two-sword style). Messy tied-back hair, travel-worn dark indigo cotton kimono wrapped left-over-right, hakama, barefoot or waraji, carrying daisho (katana + wakizashi edge-up on left hip) or carved wooden bokken.",
+      "prompt_token": "Early-30s unusually tall Japanese ronin master swordsman with weathered intense face, stubble, and untamed shoulder-length black hair tied roughly in a loose topknot, wearing a travel-worn dark indigo hemp kimono wrapped strictly left-over-right, faded gray hakama, tattered obi sash holding katana and wakizashi edge-up on the left hip, and worn waraji straw sandals"
+    },
+    {
+      "id": "matsuo_basho",
+      "name": "Matsuo Basho (1644–1694)",
+      "group": "Named Historical Figures",
+      "era": "Edo Period (17th century)",
+      "age": "Mid-40s",
+      "height_cm": 162,
+      "pages": [39, 120],
+      "historical_notes": "Famous Edo-period haiku poet from a samurai family. Shaved head like a traveling lay monk, modest dark brown cotton traveling robe (wrapped left-over-right), carrying a woven sedge hat and calligraphy brush pouch.",
+      "prompt_token": "Mid-40s Japanese Edo-period traveling poet with serene reflective eyes, shaved head, wearing a modest muted earth-brown cotton kimono wrapped strictly left-over-right with a dark haori jacket, simple woven cloth sash, and waraji straw sandals"
+    },
+    {
+      "id": "samurai_warrior",
+      "name": "Sengoku Samurai Warrior",
+      "group": "Samurai & Feudal Society",
+      "era": "Sengoku Period (15th–16th century)",
+      "age": "Late 20s",
+      "height_cm": 165,
+      "pages": [12, 13, 21, 22, 23, 29, 44, 45, 46, 47, 48, 49, 50, 51, 58, 59, 60, 61, 62, 63, 66, 67],
+      "historical_notes": "Representative armored Sengoku samurai. Wears tosei-gusoku laced iron scale armor over dark kimono (left-over-right) and hakama, kabuto helmet with neck guard (shikoro), iron menpo face mask, daisho worn edge-up on left hip.",
+      "prompt_token": "Late-20s Japanese Sengoku-period samurai warrior with disciplined stoic expression and chonmage topknot, wearing authentic dark-navy-laced iron tosei-gusoku armor with layered shoulder plates, armored sleeves, shin guards, iron kabuto helmet with neck guard, katana and wakizashi tucked edge-up at the left hip, and waraji straw sandals"
+    },
+    {
+      "id": "daimyo_warlord",
+      "name": "Feudal Daimyo Warlord",
+      "group": "Samurai & Feudal Society",
+      "era": "Sengoku Period (15th–16th century)",
+      "age": "Early 40s",
+      "height_cm": 167,
+      "pages": [19, 20, 21, 23, 30, 64, 66, 68, 69, 77],
+      "historical_notes": "Wealthy provincial castle lord commanding armies from a folding camp stool behind the front lines. Ornate brocade jinbaori over gilded armor, holding a metal gunbai war fan.",
+      "prompt_token": "Early-40s Japanese feudal daimyo lord with stern commanding gaze, shaved pate and neat chonmage, wearing richly lacquered black-and-gold tosei-gusoku armor beneath a deep forest-green silk brocade jinbaori surcoat, holding a solid iron gunbai war fan, daisho swords worn edge-up on left hip"
+    },
+    {
+      "id": "japanese_emperor",
+      "name": "Kyoto Emperor",
+      "group": "Samurai & Feudal Society",
+      "era": "Feudal Japan (Kyoto Imperial Court)",
+      "age": "Mid-30s",
+      "height_cm": 164,
+      "pages": [16, 17, 108],
+      "historical_notes": "Ceremonial sovereign residing in the Kyoto Imperial Palace. Wears traditional imperial sokutai silk court robes (wrapped left-over-right) and black lacquered kanmuri crown with upright plume.",
+      "prompt_token": "Mid-30s Japanese feudal emperor with serene dignified countenance, wearing traditional imperial russet-gold silk sokutai court robes wrapped strictly left-over-right with layered white silk collars, black lacquered kanmuri imperial headdress, and holding a wooden shaku baton"
+    },
+    {
+      "id": "samurai_wife",
+      "name": "Samurai Wife & Mother",
+      "group": "Samurai & Feudal Society",
+      "era": "Sengoku / Early Edo Period",
+      "age": "Early 30s",
+      "height_cm": 154,
+      "pages": [28, 31, 33, 36, 39],
+      "historical_notes": "Managed the samurai household, trained in kendo/naginata to defend the home, and composed waka/haiku poetry. Wears refined silk kosode kimono wrapped strictly left-over-right with modest sash and hair tied neatly.",
+      "prompt_token": "Early-30s Japanese samurai-class woman with poised resilient expression, black hair neatly gathered in a traditional low bun, wearing an understated indigo-and-plum silk kosode kimono with subtle floral embroidery wrapped strictly left-over-right, woven brocade obi sash, and white tabi socks"
+    },
+    {
+      "id": "samurai_boy_trainee",
+      "name": "Samurai Boy Trainee",
+      "group": "Samurai & Feudal Society",
+      "era": "Sengoku Period",
+      "age": "8 years old",
+      "height_cm": 124,
+      "pages": [28, 29, 33, 34, 35, 36, 38, 39, 42, 51],
+      "historical_notes": "Samurai boys began training at age 5 in wooden sword fighting, horseback archery, spear handling, jujitsu, reading, calligraphy, and endurance tests. Full child's topknot hair, plain cotton kimono (left-over-right) and hakama.",
+      "prompt_token": "8-year-old Japanese samurai boy with earnest focused eyes, black hair tied in a traditional boy's topknot with bangs, wearing a plain dark-blue cotton kimono wrapped strictly left-over-right, gray pleated hakama, cloth obi sash, and barefoot or waraji sandals"
+    },
+    {
+      "id": "samurai_sword_master",
+      "name": "Samurai Sword Master & Tea Master",
+      "group": "Samurai & Feudal Society",
+      "era": "Sengoku / Early Edo Period",
+      "age": "Early 50s",
+      "height_cm": 163,
+      "pages": [35, 40, 41, 42],
+      "historical_notes": "Strict martial arts instructor who tested students' alertness with wooden swords and taught disciplined manners and tea ceremony. Simple dark linen kimono (left-over-right) and hakama.",
+      "prompt_token": "Early-50s Japanese elder samurai sword master with sharp calm eyes, weathered face, graying chonmage topknot, wearing a disciplined slate-gray cotton kimono wrapped strictly left-over-right, dark indigo hakama, white cloth obi sash, and carrying a seasoned oak bokken wooden training sword"
+    },
+    {
+      "id": "swordsmith",
+      "name": "Master Swordsmith (Katana-kaji)",
+      "group": "Samurai & Feudal Society",
+      "era": "Sengoku Period",
+      "age": "Mid-40s",
+      "height_cm": 164,
+      "pages": [52, 53],
+      "historical_notes": "As described on p. 52, Japanese sword makers fasted, prayed, and wore white Shinto/priest-style robes (shiro-shōzoku) and black eboshi caps while forging layered steel blades.",
+      "prompt_token": "Mid-40s Japanese master swordsmith with soot-smudged muscular forearms and reverent intense expression, wearing a traditional white linen priest-style shiro-shozoku robe wrapped strictly left-over-right with sleeves tied back by tasuki cords, a small black eboshi cap, and holding a forging hammer"
+    },
+    {
+      "id": "ashigaru_foot_soldier",
+      "name": "Peasant Foot Soldier (Ashigaru) & Horo Messenger",
+      "group": "Samurai & Feudal Society",
+      "era": "Sengoku Period (16th century)",
+      "age": "Mid-20s",
+      "height_cm": 160,
+      "pages": [64, 65, 66, 68, 93, 101],
+      "historical_notes": "Drafted farmers and townsmen wearing conical iron jingasa hats, simple okegawa-do breastplates over coarse hemp tunics (left-over-right), fighting with long yari spears, clubs, or matchlocks.",
+      "prompt_token": "Mid-20s Japanese Sengoku peasant foot soldier (ashigaru) with sun-tanned weathered face, wearing a conical lacquered iron jingasa war hat, simple black-iron chest plate over a rough brown hemp tunic wrapped strictly left-over-right, cloth shin wraps, and waraji straw sandals"
+    },
+    {
+      "id": "ninja_master_jonin",
+      "name": "Ninja Master (Jonin)",
+      "group": "Ninja & Disguised Roles",
+      "era": "Sengoku Period (15th–16th century)",
+      "age": "Late 40s",
+      "height_cm": 164,
+      "pages": [10, 77, 78, 94, 105, 107],
+      "historical_notes": "Head of an Iga/Koga mountain ninja guild who planned secret missions. Historically dressed like a weathered mountain elder or modest rural samurai in muted charcoal-indigo linen kimono (left-over-right), never cartoon black spandex.",
+      "prompt_token": "Late-40s Japanese mountain clan ninja master (jonin) with keen calculating eyes, silver-streaked hair tied in a practical low knot, wearing weathered dark-indigo-and-ash-gray hemp mountain clothes wrapped strictly left-over-right, woven cloth sash, subtle concealed short blade at the left waist, and waraji straw sandals"
+    },
+    {
+      "id": "shinobi_operative_genin",
+      "name": "Shinobi Field Operative (Genin)",
+      "group": "Ninja & Disguised Roles",
+      "era": "Sengoku Period (15th–16th century)",
+      "age": "Mid-20s",
+      "height_cm": 162,
+      "pages": [12, 13, 23, 24, 76, 77, 81, 82, 83, 89, 90, 91, 93, 94, 96, 97, 98, 99, 100, 101, 103, 105, 107],
+      "historical_notes": "Historically accurate night-infiltration shinobi: loose, practical dark-indigo or charcoal-brown cotton shinobi-shozoku jacket (wrapped left-over-right), cloth zukin hood/headwrap, snug forearm/shin wraps (tekkou/kyahan), split-toe tabi and straw waraji sandals.",
+      "prompt_token": "Mid-20s lean agile Japanese shinobi operative wearing historically accurate loose dark-indigo-and-charcoal-brown coarse cotton shinobi-shozoku tunic wrapped strictly left-over-right, cloth hood and face wrap leaving focused dark eyes visible, cloth forearm and shin bindings (kyahan), utility sash, dark tabi and waraji straw sandals"
+    },
+    {
+      "id": "ninja_trainee_youth",
+      "name": "Young Ninja Trainee (Boy & Girl)",
+      "group": "Ninja & Disguised Roles",
+      "era": "Sengoku Period (Mountain Ninja Village)",
+      "age": "9 years old",
+      "height_cm": 128,
+      "pages": [79, 80, 81],
+      "historical_notes": "Children of mountain ninja families who trained from age 5–6 in balance, gymnastics, bo staff, climbing, and stealth. Simple rugged earth-toned peasant hemp clothing (left-over-right) and straw sandals.",
+      "prompt_token": "9-year-old athletic Japanese mountain village child trainee with alert focused eyes and tied-back black hair, wearing rugged muted-brown hemp peasant work tunic wrapped strictly left-over-right, loose cropped trousers, cloth shin wraps, and woven waraji straw sandals"
+    },
+    {
+      "id": "disguised_farmer_kasa",
+      "name": "Feudal Farmer / Disguised Shinobi (Kasa Hat)",
+      "group": "Ninja & Disguised Roles",
+      "era": "Sengoku / Edo Period",
+      "age": "Early 30s",
+      "height_cm": 160,
+      "pages": [15, 20, 24, 84, 86, 92],
+      "historical_notes": "Ordinary feudal Japanese farmer — also the most common real-life ninja disguise. Wears a wide conical woven bamboo/straw kasa hat (which hides face and weapons), coarse patched indigo/brown hemp tunic (left-over-right), straw raincoat (mino), and waraji.",
+      "prompt_token": "Early-30s weathered Japanese feudal farmer wearing a wide conical woven bamboo-and-straw kasa hat shadowing the eyes, coarse patched dark-indigo and earth-brown hemp tunic wrapped strictly left-over-right, hemp trousers with shin wraps, and muddy waraji straw sandals"
+    },
+    {
+      "id": "komuso_flute_monk",
+      "name": "Wandering Komuso Monk (Shakuhachi Disguise)",
+      "group": "Ninja & Disguised Roles",
+      "era": "Sengoku / Edo Period",
+      "age": "Mid-30s",
+      "height_cm": 163,
+      "pages": [84, 86, 87, 88, 92, 93],
+      "historical_notes": "Wandering Zen monk playing a bamboo shakuhachi flute while wearing a deep woven reed basket hat (tengai) that completely conceals the face — a classic historical ninja disguise.",
+      "prompt_token": "Mid-30s Japanese wandering komuso monk wearing a deep cylindrical woven-reed tengai basket hat completely concealing the face, loose dark-slate Buddhist monk kimono robes wrapped strictly left-over-right with a brocade kesa stole, carrying a natural aged bamboo shakuhachi flute, white tabi and waraji straw sandals"
+    },
+    {
+      "id": "portuguese_sailor_1543",
+      "name": "Portuguese Sailor (Tanegashima 1543)",
+      "group": "Samurai & Feudal Society",
+      "era": "1543 (Mid-16th century)",
+      "age": "Early 30s",
+      "height_cm": 172,
+      "pages": [54],
+      "historical_notes": "Shipwrecked 16th-century Portuguese mariner who introduced European matchlock arquebus firearms to Japan in 1543.",
+      "prompt_token": "Early-30s 16th-century Portuguese sailor with sun-weathered beard and dark hair, wearing a salt-stained wool doublet over a loose linen shirt, baggy Renaissance mariner breeches, worn leather boots, holding an authentic 1540s wooden-stock matchlock arquebus"
+    }
+  ]
+}

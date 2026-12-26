@@ -1,0 +1,167 @@
+{
+  "book_title": "Magic Tree House Fact Tracker: Ninjas and Samurai",
+  "style_lock": "Photorealistic 35mm Kodak film still, authentic historical Japanese architecture and natural landscape, no text, no modern clutter in feudal scenes, no watermarks",
+  "total_backgrounds": 20,
+  "backgrounds": [
+    {
+      "id": "bg_countryside_fuji",
+      "name": "Ancient Japanese Countryside & Mount Fuji",
+      "era": "Feudal Japan",
+      "pages": [12, 13, 14, 15, 29, 44, 45],
+      "description": "Panoramic volcanic mountain landscape with snow-capped Mount Fuji in the distance, terraced green rice paddies, dusty dirt country roads, and thatched-roof timber farmhouses.",
+      "prompt_token": "Feudal Japanese countryside with dusty earthen road winding past terraced emerald rice paddies, cedar groves, thatched-roof timber farmhouses, and snow-capped Mount Fuji rising through soft morning mist"
+    },
+    {
+      "id": "bg_fishing_farming_village",
+      "name": "Coastal Fishing & Mountain Farming Village",
+      "era": "Feudal Japan",
+      "pages": [15, 20, 23, 65],
+      "description": "Small cluster of weathered wood-and-thatch houses nestled between steep forested volcanic mountains and coastal inlets or terraced fields.",
+      "prompt_token": "Small feudal Japanese fishing and farming village of weathered cedar-and-thatch cottages tucked between steep pine-covered volcanic mountains, drying fishing nets and rice sheaves along a narrow dirt lane"
+    },
+    {
+      "id": "bg_kyoto_imperial_court",
+      "name": "Emperor's Imperial Court in Kyoto",
+      "era": "Heian / Kamakura Japan",
+      "pages": [16, 17],
+      "description": "Refined Kyoto imperial palace courtyard with white gravel, cypress-bark roofs (hiwadabuki), vermilion-and-cypress pillars, and rolled bamboo blinds (sudare).",
+      "prompt_token": "Traditional Kyoto Imperial Palace courtyard in Heian Japan with raked pale gravel, hinoki cypress-bark roofs, dark lacquered timber corridors, bamboo sudare blinds, and tranquil maple trees"
+    },
+    {
+      "id": "bg_castle_town_jokamachi",
+      "name": "Feudal Castle Town (Jōkamachi)",
+      "era": "Sengoku / Early Edo Period",
+      "pages": [19, 20, 65],
+      "description": "Bustling market street of timber merchant shops, craftsmen's stalls, cloth noren curtains, and rice sacks beneath a hilltop daimyo castle.",
+      "prompt_token": "Bustling feudal Japanese castle town (jokamachi) street lined with wooden machiya merchant shops, indigo cloth noren curtains, woven rice bales, and a white-walled samurai castle perched on the wooded hill behind"
+    },
+    {
+      "id": "bg_himeji_castle",
+      "name": "Himeji Castle (White Heron Castle)",
+      "era": "1326–1600 (Azuchi-Momoyama)",
+      "pages": [26, 27, 110],
+      "description": "Iconic hilltop fortress with soaring white shikkui plaster walls, multi-tiered curved gray tile roofs with shachihoko finials, loopholes, stone drops, and massive sloped ishigaki stone foundations.",
+      "prompt_token": "Historic Himeji Castle perched atop a massive sloped ishigaki stone foundation, gleaming white shikkui plaster walls, soaring multi-tiered curved dark-tile roofs with decorative fish finials, defensive loopholes and stone-drop chutes"
+    },
+    {
+      "id": "bg_samurai_mansion_interior",
+      "name": "Samurai Mansion & Study Room Interior",
+      "era": "Sengoku / Early Edo Period",
+      "pages": [28, 31, 36, 38, 39],
+      "description": "Refined samurai home interior with woven tatami mats, ornate painted fusuma sliding screens (pines and cranes on gold leaf), translucent shoji lattice doors, and low wooden writing table.",
+      "prompt_token": "Authentic feudal Japanese samurai residence interior with woven tatami mats, hand-painted pine-and-gold-leaf fusuma sliding doors, soft natural daylight filtering through translucent shoji paper screens, cedar beams, and a low dark-wood writing desk"
+    },
+    {
+      "id": "bg_samurai_dojo_grounds",
+      "name": "Samurai Training Dojo & Horseback Archery Field",
+      "era": "Sengoku Period",
+      "pages": [33, 34, 35, 42, 46, 47],
+      "description": "Polished dark cypress-wood martial arts hall opening onto a packed-earth outdoor courtyard for spear practice, jujitsu, and horseback archery targets.",
+      "prompt_token": "Traditional feudal Japanese samurai dojo with worn dark cypress floorboards and open sliding doors leading onto a packed-earth archery and spear training ground bordered by cedar fences and bamboo groves"
+    },
+    {
+      "id": "bg_kyoto_garden_teahouse",
+      "name": "Kyoto Garden Teahouse (Chashitsu)",
+      "era": "Azuchi-Momoyama / Edo Period",
+      "pages": [40, 41, 109, 110],
+      "description": "Humble thatched-roof wooden tea hut nestled in a mossy wooded Kyoto garden with stepping stones, stone water basin, tatami mats, sunken hearth, and ceramic tea utensils.",
+      "prompt_token": "Quiet rustic thatched-roof wooden teahouse tucked inside a moss-carpeted Kyoto bamboo and maple garden with stepping stones, stone water basin, and a serene tatami interior with iron kettle and ceramic tea bowls"
+    },
+    {
+      "id": "bg_mountain_waterfall_snow",
+      "name": "Freezing Mountain Waterfall & Snowy Path",
+      "era": "Sengoku Period",
+      "pages": [42, 43],
+      "description": "Icy mountain waterfall plunging over moss-and-snow-covered dark granite boulders surrounded by wintry cedars, used for samurai endurance training.",
+      "prompt_token": "Freezing Japanese mountain waterfall cascading down dark wet granite cliffs framed by snow-dusted cedar branches, cold mist rising over rocky icy pools in pale winter daylight"
+    },
+    {
+      "id": "bg_swordsmith_forge",
+      "name": "Traditional Japanese Swordsmith Forge (Kajiba)",
+      "era": "Sengoku Period",
+      "pages": [52, 53],
+      "description": "Dimly lit timber-and-earth-floor workshop with a glowing pine-charcoal hearth, wooden box bellows (fuigo), iron anvil, wooden quenching trough, and sacred Shinto shimenawa straw rope overhead.",
+      "prompt_token": "Dimly lit traditional Japanese swordsmith forge with earthen floor, glowing orange pine-charcoal hearth, wooden box bellows, heavy iron anvil, water quenching trough, and a sacred Shinto shimenawa straw rope hanging above"
+    },
+    {
+      "id": "bg_island_coast_1543",
+      "name": "Tanegashima Island Coast (1543)",
+      "era": "1543",
+      "pages": [54, 55],
+      "description": "Rocky sandy shoreline of southern Japanese island where shipwrecked Portuguese sailors came ashore with matchlock guns.",
+      "prompt_token": "16th-century southern Japanese island coastline with volcanic dark rocks, windswept pines, foaming Pacific surf, and a weathered wooden Portuguese caravel shipwrecked offshore"
+    },
+    {
+      "id": "bg_sengoku_battlefield",
+      "name": "Sengoku Open Battlefield & War Camp",
+      "era": "Sengoku Period (16th century)",
+      "pages": [58, 59, 62, 66, 67, 68, 69, 70, 74, 75, 106],
+      "description": "Vast misty valley plain and muddy rice-paddy perimeter filled with fluttering vertical clan banners (nobori), wooden palisades, war drums, and smoke from matchlocks.",
+      "prompt_token": "Vast misty Sengoku-era Japanese battlefield plain bordered by wooded hills and muddy rice paddies, dense rows of fluttering cloth clan banners (nobori), wooden field palisades, drifting matchlock smoke, and dramatic overcast sky"
+    },
+    {
+      "id": "bg_duel_shore_night_ricefield",
+      "name": "Waterfront Duel Shore & Nighttime Rice Fields",
+      "era": "Early 17th Century (Musashi Era)",
+      "pages": [72, 73],
+      "description": "Windy pebble beach with wooden rowboat at dawn/dusk, and moonlit rural rice fields with narrow earthen dikes for Miyamoto Musashi's nighttime duel.",
+      "prompt_token": "Atmospheric early Edo-period coastal pebble shoreline with a weathered wooden rowboat, transitioning to misty moonlit rice paddies crossed by narrow earthen footpaths under silver moonlight"
+    },
+    {
+      "id": "bg_stone_castle_wall",
+      "name": "Steep Ishigaki Stone Castle Wall (Night)",
+      "era": "Sengoku Period",
+      "pages": [12, 13, 76, 81, 93],
+      "description": "Towering curved, hand-fitted granite castle wall rising steeply above a dark moat toward white-plaster watchtowers under moonlight.",
+      "prompt_token": "Towering steep curved ishigaki granite stone castle wall rising out of a dark still moat toward white-plaster watchtowers and tiled eaves under cool blue moonlight"
+    },
+    {
+      "id": "bg_iga_mountain_ninja_village",
+      "name": "Isolated Iga Mountain Ninja Village & Hilltop Fort",
+      "era": "Sengoku Period (15th–16th century)",
+      "pages": [78, 79, 80, 81, 94, 105, 107],
+      "description": "Remote fog-shrouded mountain valley surrounded by dense cedar forests, modest thatched farmhouses, outdoor bamboo balance-pole training yard, and earthen-walled hilltop timber fort.",
+      "prompt_token": "Remote fog-shrouded Iga mountain valley ringed by steep cedar-forested peaks, humble thatched wooden farmhouses, outdoor bamboo balance-pole and wooden-plank agility training yard, and a fortified wooden hilltop stronghold"
+    },
+    {
+      "id": "bg_moonlit_castle_rooftops",
+      "name": "Moonlit Castle Grounds & Tiled Rooftops",
+      "era": "Sengoku Period",
+      "pages": [81, 82, 83, 89, 93, 100],
+      "description": "Dark curved clay-tiled roofs, courtyard timber fences, shoji walls, and distant glowing paper lanterns around a feudal castle compound at night.",
+      "prompt_token": "Moonlit feudal Japanese castle compound at night with dark curved clay-tiled rooftops, cedar perimeter fences, shadowed earthen courtyard, shoji-screened verandas, and faint warm lantern light in the distance"
+    },
+    {
+      "id": "bg_rural_feudal_road",
+      "name": "Feudal Country Highway & Forest Canopy",
+      "era": "Sengoku / Edo Period",
+      "pages": [84, 85, 86, 87, 90, 92],
+      "description": "Unpaved dirt post road winding past rice fields, travelers in straw hats, and dense overhanging cedar-and-bamboo forest canopy.",
+      "prompt_token": "Unpaved feudal Japanese country post road flanked by tall ancient cedars, green rice paddies, and dense leafy forest branches overhead in dappled afternoon sunlight"
+    },
+    {
+      "id": "bg_duckweed_pond",
+      "name": "Duckweed-Covered Forest Pond",
+      "era": "Feudal Japan",
+      "pages": [39, 91, 92],
+      "description": "Still tree-lined mountain pond thickly carpeted in green duckweed and reeds, with distant misty peaks.",
+      "prompt_token": "Quiet tree-lined Japanese mountain pond thickly covered with green floating duckweed and shoreline reeds, misty wooded hills rising softly in the background"
+    },
+    {
+      "id": "bg_nijo_castle_nightingale_floor",
+      "name": "Nijo Castle Interior & Nightingale Floors",
+      "era": "Early 17th Century (1603)",
+      "pages": [96, 97, 102, 103],
+      "description": "Long polished wooden palace corridor with intricate lattice sliding doors, dark timber ceiling beams, and historic squeaking nightingale floorboards (uguisubari).",
+      "prompt_token": "Authentic early-17th-century Nijo Castle wooden corridor with long polished hinoki cypress nightingale floorboards, intricate wooden lattice sliding shoji doors, dim moonlight casting geometric grid shadows across the wood"
+    },
+    {
+      "id": "bg_modern_japan_heritage",
+      "name": "Meiji-Era Transition & Modern Japan Heritage",
+      "era": "1868 Meiji Era to Modern Japan",
+      "pages": [32, 104, 107, 108, 109, 110, 111],
+      "description": "Modern Tokyo skyline with Mount Fuji, traditional Autumn Festival street procession in samurai armor, modern Japanese schoolroom, and serene stone-lantern shrine courtyard.",
+      "prompt_token": "Contemporary Japan blending glass-and-steel Tokyo skyline with snow-capped Mount Fuji on the horizon, alongside serene preserved cedar shrines with stone lanterns and vibrant autumn samurai-heritage festival streets"
+    }
+  ]
+}

@@ -1,0 +1,2678 @@
+{
+  "title": "Magic Tree House Fact Tracker: Ninjas and Samurai",
+  "authors": [
+    "Mary Pope Osborne",
+    "Natalie Pope Boyce"
+  ],
+  "illustrator": "Sal Murdocca",
+  "total_pages": 125,
+  "pages": [
+    {
+      "book_page": 1,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "front_matter",
+      "headings": [
+        "A Note from Mary Pope Osborne About the MAGIC TREE HOUSE® FACT TRACKERS"
+      ],
+      "body_paragraphs": [
+        "When I write Magic Tree House® adventures, I love including facts about the times and places Jack and Annie visit. But when readers finish these adventures, I want them to learn even more. So that’s why we write a series of nonfiction books that are companions to the fiction titles in the Magic Tree House® series. We call these books Fact Trackers because we love to track the facts! Whether we’re researching dinosaurs, pyramids, Pilgrims, sea monsters, or cobras, we’re always amazed at how wondrous and surprising the real world is. We want you to experience the same wonder we do—so get out your pencils and notebooks and hit the trail with us. You can be a Magic Tree House® Fact Tracker, too!",
+        "Mary Pope Osborne"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Magic Tree House Fact Trackers logo with a magnifying glass over the 'T' in TREE HOUSE, and Mary Pope Osborne's handwritten signature at the bottom.",
+      "pdf_page": 1,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p001.png"
+    },
+    {
+      "book_page": 2,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "front_matter",
+      "headings": [
+        "Here’s what kids, parents, and teachers have to say about the Magic Tree House® Fact Trackers:"
+      ],
+      "body_paragraphs": [
+        "“They are so good. I can’t wait for the next one. All I can say for now is prepare to be amazed!” —Alexander N.",
+        "“I have read every Magic Tree House book there is. The [Fact Trackers] are a thrilling way to get more information about the special events in the story.” —John R.",
+        "“These are fascinating nonfiction books that enhance the magical time-traveling adventures of Jack and Annie. I love these books, especially *American Revolution*. I was learning so much, and I didn’t even know it!” —Tori Beth S.",
+        "“[They] are an excellent ‘behind-the-scenes’ look at what the [Magic Tree House fiction] has started in your imagination! You can’t buy one without the other; they are such a complement to one another.” —Erika N., mom",
+        "“Magic Tree House [Fact Trackers] took my children on a journey from Frog Creek, Pennsylvania, to so many significant historical events! The detailed manuals are a remarkable addition to the classic fiction Magic Tree House books we adore!” —Jenny S., mom",
+        "“[They] are very useful tools in my classroom, as they allow for students to be part of the planning process. Together, we find facts in the [Fact Trackers] to extend the learning introduced in the fictional companions. Researching and planning classroom activities, such as our class Olympics based on facts found in *Ancient Greece and the Olympics*, help create a genuine love for learning!” —Paula H., teacher"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Text-only praise page with no illustrations.",
+      "pdf_page": 2,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p002.png"
+    },
+    {
+      "book_page": 3,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "title_page",
+      "headings": [
+        "MAGIC TREE HOUSE® FACT TRACKER",
+        "Ninjas and Samurai",
+        "A NONFICTION COMPANION TO MAGIC TREE HOUSE #5: Night of the Ninjas"
+      ],
+      "body_paragraphs": [
+        "BY MARY POPE OSBORNE AND NATALIE POPE BOYCE",
+        "ILLUSTRATED BY SAL MURDOCCA",
+        "A STEPPING STONE BOOK™",
+        "Random House New York"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Title page featuring the Magic Tree House Fact Tracker logo with magnifying glass and oak leaves, a central black-and-white illustration of a masked ninja in a low lunging stance raising a sword overhead with a second sword strapped to his back in front of a rising sun/moon and clouds, and the Random House house colophon at the bottom.",
+      "pdf_page": 3,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p003.png"
+    },
+    {
+      "book_page": 4,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "copyright",
+      "headings": [],
+      "body_paragraphs": [
+        "Text copyright © 2014 by Mary Pope Osborne and Natalie Pope Boyce",
+        "Illustrations copyright © 2014 by Sal Murdocca",
+        "Cover photograph copyright © Rossella Apostoli/Alamy",
+        "All rights reserved. Published in the United States by Random House Children’s Books, a division of Penguin Random House LLC, New York.",
+        "Random House and the colophon are registered trademarks and A Stepping Stone Book and the colophon are trademarks of Penguin Random House LLC. Magic Tree House is a registered trademark of Mary Pope Osborne; used under license.",
+        "The Magic Tree House Fact Tracker series was formerly known as the Magic Tree House Research Guide series.",
+        "Visit us on the Web! SteppingStonesBooks.com MagicTreeHouse.com randomhousekids.com",
+        "Educators and librarians, for a variety of teaching tools, visit us at RHTeachersLibrarians.com",
+        "*Library of Congress Cataloging-in-Publication Data*",
+        "Osborne, Mary Pope. Ninjas and samurai : a nonfiction companion to Magic tree house #5 : Night of the ninjas / by Mary Pope Osborne and Natalie Pope Boyce ; illustrated by Sal Murdocca. p. cm. — (Magic tree house fact tracker) ISBN 978-0-385-38632-6 (trade) — ISBN 978-0-385-38633-3 (lib. bdg.) — ISBN 978-0-385-38634-0 (ebook) 1. Samurai—Japan—History—Juvenile literature. 2. Ninja—Japan—History—Juvenile literature. I. Boyce, Natalie Pope. II. Murdocca, Sal, illustrator. III. Osborne, Mary Pope. Night of the Ninjas. IV. Title. DS827.S3O83 2014 952—dc23 2013043650",
+        "Printed in the United States of America",
+        "12 11 10 9 8 7 6 5 4",
+        "This book has been officially leveled by using the F&P Text Level Gradient™ Leveling System.",
+        "Random House Children’s Books supports the First Amendment and celebrates the right to read."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Text-only copyright and cataloging page.",
+      "pdf_page": 4,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p004.png"
+    },
+    {
+      "book_page": 5,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "dedication",
+      "headings": [
+        "Historical Consultant:",
+        "Education Consultant:"
+      ],
+      "body_paragraphs": [
+        "*To Joan and Rosie Taylor, with love*",
+        "DAVID B. LURIE, associate professor of Japanese history and literature, Department of East Asian Languages and Cultures, Columbia University",
+        "HEIDI JOHNSON, language acquisition and science education specialist, Bisbee, Arizona",
+        "Special thanks to the fine crew at Random House: Heather Palisi; Mallory Loehr; Paula Sadler; Sal Murdocca, a great illustrator; and Diane Landolf, our incredible editor"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Text-only dedication and acknowledgments page.",
+      "pdf_page": 5,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p005.png"
+    },
+    {
+      "book_page": 6,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "blank",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Blank verso page.",
+      "pdf_page": 6,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p006.png"
+    },
+    {
+      "book_page": 7,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "half_title",
+      "headings": [
+        "NINJAS AND SAMURAI"
+      ],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Half-title page with a small black six-pointed throwing star (shuriken) icon centered above the title.",
+      "pdf_page": 7,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p007.png"
+    },
+    {
+      "book_page": 8,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "blank",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Blank verso page.",
+      "pdf_page": 9,
+      "swapped": true,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p008.png"
+    },
+    {
+      "book_page": 9,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "table_of_contents",
+      "headings": [
+        "Contents"
+      ],
+      "body_paragraphs": [
+        "1. Ninjas and Samurai in Ancient Japan — 13",
+        "2. The Life of a Samurai — 29",
+        "3. Weapons — 45",
+        "4. Armor and Battles — 59",
+        "5. The Shadow Warriors — 77",
+        "6. The Art of Being Sneaky — 85",
+        "7. Ninja Fighting — 97",
+        "8. The End of Ninjas and Samurai — 105",
+        "Doing More Research — 112",
+        "Index — 120"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Table of contents with a small six-pointed shuriken icon centered above the 'Contents' heading.",
+      "pdf_page": 8,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p009.png"
+    },
+    {
+      "book_page": 10,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "dear_readers",
+      "headings": [
+        "Dear Readers,"
+      ],
+      "body_paragraphs": [
+        "In *Night of the Ninjas*, we went to ancient Japan and met a ninja master. His wisdom helped us break a spell that had been placed on Morgan le Fay. But first, we had to learn how to act like ninjas. They taught us to follow the ways of nature and how to avoid fierce samurai warriors. It was so exciting to be in the world of the ninjas and samurai that we wanted to learn all about them.",
+        "Just like bloodhounds on a trail, we began to track ninja and samurai facts. We found out that samurai warriors played a huge part in Japan’s history. They were among the best fighters the world has ever known."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Handwritten-style text printed on an illustrated spiral-bound notebook page. Below the notebook are two small icons: an open book and a building with a 'MUSEUM' banner.",
+      "pdf_page": 10,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p010.png"
+    },
+    {
+      "book_page": 11,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "dear_readers",
+      "headings": [],
+      "body_paragraphs": [
+        "Ninjas were more secretive. They could hide in plain sight and climb up walls in a flash!",
+        "After you read about these warriors of ancient Japan, you might not be able to scramble up walls like ninjas or fight like samurai, but you’ll have had a lot of fun finding out how they did!",
+        "Jack",
+        "Annie"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Continuation of the spiral-bound notebook letter, featuring an illustration of Jack (with glasses) and Annie dressed in dark ninja outfits with swords on their backs, creeping forward and pointing right. Below the notebook are two small icons: a desktop computer and a CD/DVD disc.",
+      "pdf_page": 11,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p011.png"
+    },
+    {
+      "book_page": 12,
+      "printed_folio": null,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "page_type": "chapter_opener_art",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page left half of a two-page chapter opening illustration. Shows a ninja climbing up a rope in the upper left foreground against a backdrop of Mount Fuji, terraced fields where farmers plow with an ox and carry buckets on a yoke, traditional thatched village houses, armored samurai on horseback carrying banners crossing a wooden bridge over a moat, a stone castle wall in the foreground, and a villager in a conical straw hat watching from the right.",
+      "pdf_page": 13,
+      "swapped": true,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p012.png"
+    },
+    {
+      "book_page": 13,
+      "printed_folio": null,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "page_type": "chapter_opener",
+      "headings": [
+        "1",
+        "Ninjas and Samurai in Ancient Japan"
+      ],
+      "body_paragraphs": [
+        "If you had lived in Japan hundreds of years ago, you would have seen some amazing sights. Proud samurai warriors with razor-sharp swords glinting in the sun could have galloped by on their horses as you walked down a dusty country road.",
+        "And at night, on a narrow village street, maybe you would have spotted a silent ninja climbing up a wall. Who were these"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Right half of the Chapter 1 opening spread. Sky, clouds, distant hills, and one riding samurai with a banner appear along the top and left margin; a six-pointed shuriken sits between '1' and the chapter title; the stone castle wall continues across the bottom.",
+      "pdf_page": 12,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p013.png"
+    },
+    {
+      "book_page": 14,
+      "printed_folio": 14,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "page_type": "body",
+      "headings": [
+        "The Causes of War"
+      ],
+      "body_paragraphs": [
+        "people? And why are they so important in Japanese history?",
+        "Ninjas and samurai were some of the most famous fighters the world has ever known. They lived in a time when noble Japanese families, or clans, often fought bloody wars for power and wealth.",
+        "Samurai warriors led the clans’ armies into battle. Ninjas acted as spies, *assassins*, and explosives experts.",
+        "Japan is a country made up of 6,852 islands, but people live on only 437 of them. The island nation spreads out in a 1,500-mile arc in the Pacific Ocean.",
+        "Volcanic mountains cover much of the land. Because of the mountains, there aren’t many places in Japan where"
+      ],
+      "sidebars": [
+        "Jack: An assassin is someone who kills an important person.",
+        "Annie: China, Russia, and Korea are Japan’s closest neighbors."
+      ],
+      "captions": [],
+      "illustration_notes": "Small portrait heads of Jack and Annie in the left margin accompanying their respective fact notes.",
+      "pdf_page": 15,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p014.png"
+    },
+    {
+      "book_page": 15,
+      "printed_folio": 15,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "people can grow crops or live. In the days of the samurai, people usually lived in small fishing or farming villages."
+      ],
+      "sidebars": [
+        "Jack: Most of the people in Japan live on the four largest islands."
+      ],
+      "captions": [
+        "N",
+        "Hokkaido",
+        "Honshu",
+        "JAPAN",
+        "Shikoku",
+        "Kyushu"
+      ],
+      "illustration_notes": "Illustrated map of Japan showing the four main islands (Hokkaido, Honshu, Shikoku, Kyushu) with arrows, an ornate sun-shaped compass rose pointing North ('N') in the upper left, and a small portrait of Jack in the right margin next to his note.",
+      "pdf_page": 14,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p015.png"
+    },
+    {
+      "book_page": 16,
+      "printed_folio": 16,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "page_type": "body",
+      "headings": [
+        "Rule of the Shoguns"
+      ],
+      "body_paragraphs": [
+        "Except for a few rich families, ancient Japanese people were poor. Owning land in a country without much of it meant power and wealth. The more land people owned, the richer and more powerful they became. Wars between different clans over land and power sometimes lasted for many years.",
+        "For over twelve centuries, Japan has had an emperor. During the age of the samurai, the emperor wasn’t often the true leader of the country. He was a ruler in name only and had little power. In his place, warriors called *shoguns* (SHOW-guns) ruled the land.",
+        "Shoguns took power in the late 1100s. By this time, the rule of the emperors"
+      ],
+      "sidebars": [
+        "Annie: The Japanese believed that the emperor came from the sun goddess."
+      ],
+      "captions": [],
+      "illustration_notes": "Small portrait head of Annie in the left margin accompanying her fact note.",
+      "pdf_page": 16,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p016.png"
+    },
+    {
+      "book_page": 17,
+      "printed_folio": null,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "had grown weak. As the emperors lost power, the military grew stronger.",
+        "In 1192, the emperor gave a samurai, Minamoto Yoritomo, the title of shogun, or general. He asked him to run a separate warrior government. The new shogun set up his headquarters far away from the emperor’s court in Kyoto."
+      ],
+      "sidebars": [],
+      "captions": [
+        "Minamoto Yoritomo, the first shogun of Japan"
+      ],
+      "illustration_notes": "Black-and-white reproduction of the famous historical hanging-scroll portrait of Minamoto Yoritomo seated in dark formal court robes and tall cap, holding a ceremonial wooden baton (shaku).",
+      "pdf_page": 17,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p017.png"
+    },
+    {
+      "book_page": 18,
+      "printed_folio": null,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "For many of the next 700 years, shoguns were the most powerful leaders in Japan. When a shogun died, his son became the next shogun."
+      ],
+      "sidebars": [
+        "Jack: Was his first name Yoritomo?",
+        "Annie: Yes! In Japan, China, and some other countries, the family name comes first and the person’s first name comes last."
+      ],
+      "captions": [],
+      "illustration_notes": "Illustration of Jack and Annie standing and talking in traditional Japanese robes (kimono/hakama) and sandals, with handwritten speech bubbles above their heads.",
+      "pdf_page": 18,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p018.png"
+    },
+    {
+      "book_page": 19,
+      "printed_folio": null,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "page_type": "body",
+      "headings": [
+        "Daimyos"
+      ],
+      "body_paragraphs": [
+        "While a shogun ran the government, samurai warlords called *daimyos* (DIME-yohz) ruled much of the countryside. Warlords were military leaders with large land holdings. Beginning in the 1300s, there were times when some daimyos had even more power than the shoguns.",
+        "The richest daimyos lived in hilltop castles or forts surrounded by villages and"
+      ],
+      "sidebars": [
+        "Jack: The village around the daimyo’s castle was called a castle town."
+      ],
+      "captions": [],
+      "illustration_notes": "Small portrait of Jack next to his handwritten note, above a black-and-white reproduction of a historical Japanese woodblock print depicting a lively Edo-period town street with traditional wooden shops, hanging banners, trees, and townspeople walking.",
+      "pdf_page": 19,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p019.png"
+    },
+    {
+      "book_page": 20,
+      "printed_folio": null,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "farms. Down in the villages, merchants and craftsmen worked in their shops. Out in the fields, farmers grew rice, wheat, millet, and barley. For use of the daimyo’s land, farmers gave him most of what they grew. Rice was a big part of everyone’s diet, and people often paid the daimyo with a *koku* of rice instead of money."
+      ],
+      "sidebars": [
+        "Annie: A koku was the way rice was measured. It was the amount of rice a person would eat in one year. That’s about forty gallons!"
+      ],
+      "captions": [],
+      "illustration_notes": "Small portrait of Annie next to her handwritten note. Below is an illustration of a Japanese farmer wearing a conical hat, short belted tunic, knee-length pants, and sandals standing beside a huge mound of rice topped with a wooden sign reading 'RICE', with a small traditional building in the background.",
+      "pdf_page": 20,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p020.png"
+    },
+    {
+      "book_page": 21,
+      "printed_folio": 21,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "page_type": "body",
+      "headings": [
+        "Samurai Warriors"
+      ],
+      "body_paragraphs": [
+        "The practice of landowners letting farmers use their land in return for crops and loyalty is part of what is called the *feudal* (FYOO-dull) system.",
+        "The richest daimyos had their own armies. High-ranking samurai served the daimyos by fighting for them. For their work, the daimyos rewarded them with houses, land, and crops. The most-trusted samurai got to live closest to the castle.",
+        "Even though there were a lot of wars, at times there were long periods of peace. When the samurai weren’t at war, they looked after their estates and enjoyed poetry, painting, drama, gardening, and music."
+      ],
+      "sidebars": [
+        "Jack: During the time of knights and castles in Europe, people also lived under a feudal system."
+      ],
+      "captions": [],
+      "illustration_notes": "Small portrait head of Jack in the right margin accompanying his fact note.",
+      "pdf_page": 21,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p021.png"
+    },
+    {
+      "book_page": 22,
+      "printed_folio": null,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "page_type": "illustration",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [
+        "Annie: In Japanese, the word samurai originally meant one who serves."
+      ],
+      "captions": [],
+      "illustration_notes": "Small portrait of Annie at top left next to her handwritten note. Below is a large black-and-white reproduction of a historical Japanese woodblock print (by Utagawa Kuniyoshi) showing a samurai warrior in dynamic action with swords, a bundle of sticks overhead, and Japanese calligraphy inscriptions in the background.",
+      "pdf_page": 23,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p022.png"
+    },
+    {
+      "book_page": 23,
+      "printed_folio": 23,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "page_type": "body",
+      "headings": [
+        "Ninjas"
+      ],
+      "body_paragraphs": [
+        "Samurai were like knights in Europe who lived in the age of castles and kings. Like knights, they were devoted to their masters. And like the knights, they vowed to fight and die for them.",
+        "By the 1400s, ninjas had become secret fighters for the daimyos. Most ninjas came from farms and villages in the mountains. Daimyos hired them to spy on their enemies. They also used them as weapons and explosives experts.",
+        "Ninjas were skilled at getting into places without being seen or heard. They often sneaked out at night while people were sleeping to steal food and weapons or set fires.",
+        "Ninjas didn’t wear black clothes like"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Text-only page.",
+      "pdf_page": 22,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p023.png"
+    },
+    {
+      "book_page": 24,
+      "printed_folio": null,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "you see in movies or books. In order not to stand out, they dressed like simple farmers or wore disguises.",
+        "Even though ninjas wore regular clothes, Japanese art sometimes shows them in dark clothes to give people the idea that they were hard to see. That image remains a popular one today."
+      ],
+      "sidebars": [
+        "Jack: This woodcut print by Katsushika Hokusai dates from 1817."
+      ],
+      "captions": [],
+      "illustration_notes": "Small portrait of Jack next to his handwritten note, above a black-and-white reproduction of an 1817 Katsushika Hokusai woodcut print showing a figure clad in dark clothing climbing a rope.",
+      "pdf_page": 24,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p024.png"
+    },
+    {
+      "book_page": 25,
+      "printed_folio": null,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "The age of the samurai and ninjas is a famous chapter in the story of Japan that lasted about 400 years. It was a time when some farmers left their fields to practice *ninjutsu*, the art of secret warfare.",
+        "It was a time when samurai warriors were willing to die in hand-to-hand combat for the lords they served."
+      ],
+      "sidebars": [
+        "Turn the page to look inside a samurai castle!"
+      ],
+      "captions": [],
+      "illustration_notes": "Illustration of Jack and Annie dressed as ninjas with swords on their backs, creeping and pointing to the right, beneath the handwritten prompt.",
+      "pdf_page": 25,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p025.png"
+    },
+    {
+      "book_page": 26,
+      "printed_folio": null,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "page_type": "diagram",
+      "headings": [
+        "A Samurai Castle"
+      ],
+      "body_paragraphs": [
+        "Himeji Castle is a hilltop castle built in 1326 and enlarged in 1600. It’s called the White Heron because its white walls and peaked roofs make it look like a watchful bird. Over 3,000 samurai served their lord at this castle."
+      ],
+      "sidebars": [],
+      "captions": [
+        "small tower",
+        "stone drop",
+        "A stone drop is a chute for pouring hot oil or stones on enemies.",
+        "loopholes for shooting arrows and guns"
+      ],
+      "illustration_notes": "Left half of a two-page cherry-blossom-bordered diagram of Himeji Castle. Heading 'A Samurai Castle' is framed under a traditional Japanese tiled roof banner. Below the introductory paragraph is a detailed drawing of the castle's left wing, stone walls, and small tower with arrows pointing to labeled architectural features.",
+      "pdf_page": 26,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p026.png"
+    },
+    {
+      "book_page": 27,
+      "printed_folio": null,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "page_type": "diagram",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [
+        "fish decorations for good luck",
+        "roof tiles",
+        "large tower to watch for enemies",
+        "peaked roof to keep off snow",
+        "loopholes",
+        "strong stone foundation that is hard to climb or damage"
+      ],
+      "illustration_notes": "Right half of the two-page cherry-blossom-bordered diagram of Himeji Castle, showing the massive multi-tiered main keep (tenshu) atop its steep curved stone foundation, with arrows and brackets pointing to labeled architectural features. (Note: the 'o' in 'to' in 'peaked roof to keep off snow' is clipped near the right margin.)",
+      "pdf_page": 27,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p027.png"
+    },
+    {
+      "book_page": 28,
+      "printed_folio": null,
+      "chapter": "Chapter 2: The Life of a Samurai",
+      "page_type": "chapter_opener_art",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page left half of the Chapter 2 opening illustration. Depicts an interior scene of a samurai family seated on tatami mats in front of grid-patterned shoji sliding doors and a painted pine-tree screen. A samurai man with a topknot and mustache holds a small cup, facing a young boy with a topknot on the left and two women in patterned kimonos and hair ornaments serving bowls on a low dining tray.",
+      "pdf_page": 29,
+      "swapped": true,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p028.png"
+    },
+    {
+      "book_page": 29,
+      "printed_folio": 29,
+      "chapter": "2. The Life of a Samurai",
+      "page_type": "chapter_start",
+      "headings": [
+        "2",
+        "The Life of a Samurai"
+      ],
+      "body_paragraphs": [
+        "To be a samurai, you had to be born into a samurai family. Warfare was a samurai's life, so samurai boys began military training when they were very young. Since the fighting was so brutal, they needed all the skills they could get to survive.",
+        "Samurai generals and their armies attacked villages, burned down castles, and killed thousands of people. Much of the fighting was violent hand-to-hand combat."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Decorative throwing star (shuriken) icon between the chapter number '2' and the title 'The Life of a Samurai'. Small edge of an illustration from the facing page peeks into the bottom-left margin.",
+      "pdf_page": 28,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p029.png"
+    },
+    {
+      "book_page": 30,
+      "printed_folio": 30,
+      "chapter": "2. The Life of a Samurai",
+      "page_type": "body",
+      "headings": [
+        "The Rules of the Samurai"
+      ],
+      "body_paragraphs": [
+        "It was important for a warrior to live and die with honor. The code of the samurai later came to be called *bushido*, or *the way of the warrior*. The word *bushi* means *warrior*.",
+        "Strict rules guided every moment of a samurai's day. Some were simple. Samurai were expected to get up early, dress neatly, never complain, and have perfect manners. Higher-class warriors also had to learn to read, write, and enjoy the arts.",
+        "A samurai's loyalty to his daimyo or shogun was key. He had to put his lord above everyone, including his family and himself.",
+        "The code of bushido prepared samurai to die without fear. For them a death in battle was the best death of all."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 30,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p030.png"
+    },
+    {
+      "book_page": 31,
+      "printed_folio": 31,
+      "chapter": "2. The Life of a Samurai",
+      "page_type": "body",
+      "headings": [
+        "Samurai Families"
+      ],
+      "body_paragraphs": [
+        "Everyone in a samurai family followed strict rules. Fathers were the heads of the house."
+      ],
+      "sidebars": [],
+      "captions": [
+        "Annie: Rich samurai hired artists to paint beautiful scenes on their walls and doors."
+      ],
+      "illustration_notes": "Black-and-white photograph of an ornate traditional Japanese castle or samurai mansion interior with tatami mat floors and painted sliding doors (fusuma) and wall murals depicting horses and landscapes. Below the photo, a small portrait icon of Annie accompanies the handwritten-style caption.",
+      "pdf_page": 31,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p031.png"
+    },
+    {
+      "book_page": 32,
+      "printed_folio": 32,
+      "chapter": "2. The Life of a Samurai",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "They taught their children to obey and respect them and all the other adults in the family."
+      ],
+      "sidebars": [],
+      "captions": [
+        "Jack: Japanese students and their teachers greet one another with a bow. Because the teacher is older, she does not bow as low as her students."
+      ],
+      "illustration_notes": "Black-and-white photograph of a modern Japanese classroom showing students standing by their desks bowing deeply to their teacher, who stands near the front bowing slightly in return. Below the photo, a small portrait icon of Jack accompanies the handwritten-style caption.",
+      "pdf_page": 33,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p032.png"
+    },
+    {
+      "book_page": 33,
+      "printed_folio": 33,
+      "chapter": "2. The Life of a Samurai",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "Japanese children had to bow when they greeted adults. Today, many still do.",
+        "Wives of the samurai played an important part in the samurai way of life. They took care of the family when the men were away and were ready to defend their family if anyone attacked the house. Samurai mothers were proudest of their sons and daughters when they were brave.",
+        "Samurai kids learned self-control and manners at a very early age. They weren't allowed to whine or cry. They even had to treat their brothers and sisters with respect!",
+        "Before they were five, samurai boys and girls practiced play fighting with wooden swords. Girls learned basic sword fighting, or *kendo*, not for war but to protect their homes."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 32,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p033.png"
+    },
+    {
+      "book_page": 34,
+      "printed_folio": null,
+      "chapter": "2. The Life of a Samurai",
+      "page_type": "feature_box",
+      "headings": [
+        "*Jack Presents: Samurai School*",
+        "Fighting with Swords",
+        "Archery"
+      ],
+      "body_paragraphs": [
+        "When boys were around the age of five, their fathers sent them away to study with"
+      ],
+      "sidebars": [
+        "*Jack Presents: Samurai School* — These are some of the things samurai boys had to learn:",
+        "Fighting with Swords: When they practiced with real swords, samurai kids didn't get to wear any special clothes or padding for protection. Ouch!",
+        "Archery: Boys learned how to shoot a bow and arrow from the back of a galloping horse!"
+      ],
+      "captions": [],
+      "illustration_notes": "Decorative cherry-blossom-and-branch border framing the left half of a two-page feature box ('Jack Presents: Samurai School'). Inside are two black-and-white line illustrations: (1) a samurai boy with a topknot practicing sword fighting against Jack, both wearing hakama and training robes; (2) a samurai boy with a quiver of arrows on his back drawing a bow while riding a galloping horse.",
+      "pdf_page": 35,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p034.png"
+    },
+    {
+      "book_page": 35,
+      "printed_folio": 35,
+      "chapter": "2. The Life of a Samurai",
+      "page_type": "feature_box",
+      "headings": [
+        "Handling a Spear",
+        "Jujitsu"
+      ],
+      "body_paragraphs": [
+        "expert teachers to learn the fighting skills they would need."
+      ],
+      "sidebars": [
+        "Handling a Spear: Samurai boys practiced fighting with spears of different shapes and sizes. It took a lot of time to learn how to handle them.",
+        "Jujitsu: Samurai boys studied the martial art of jujitsu (joo-JIT-soo), which is a lot like wrestling. They learned to pin down their enemy and keep him from moving."
+      ],
+      "captions": [],
+      "illustration_notes": "Right half of the cherry-blossom-bordered 'Jack Presents: Samurai School' feature box. Includes two black-and-white line illustrations: (1) a samurai boy in hakama and kimono top holding a long wooden spear horizontally; (2) a samurai boy in training robes throwing Jack in a jujitsu martial arts move.",
+      "pdf_page": 34,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p035.png"
+    },
+    {
+      "book_page": 36,
+      "printed_folio": 36,
+      "chapter": "2. The Life of a Samurai",
+      "page_type": "body",
+      "headings": [
+        "A Samurai Home",
+        "Reading and Writing"
+      ],
+      "body_paragraphs": [
+        "Hojo Soun was a samurai who lived over 500 years ago. Like other samurai fathers, he had rules for his house. Here are some of them:",
+        "1. Go to sleep early and wake up early.",
+        "2. Wash in the morning. Don't make a lot of noise, and don't waste water!",
+        "3. Show respect to all adults.",
+        "4. Practice reading, writing, poetry, and horseback riding.",
+        "5. Dress neatly, and fix your hair as soon as you get up. (You never know who's coming to visit.)",
+        "6. Tell the truth, and clean up your room!",
+        "Samurai boys and sometimes girls learned to read and write. This wasn't easy! Japanese writing came from the Chinese script."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "The six numbered rules of Hojo Soun are set in a handwritten-style font.",
+      "pdf_page": 37,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p036.png"
+    },
+    {
+      "book_page": 37,
+      "printed_folio": 37,
+      "chapter": "2. The Life of a Samurai",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "The Japanese also have their own letters that are simpler versions of Chinese characters, or symbols."
+      ],
+      "sidebars": [],
+      "captions": [
+        "Annie: Each word is almost like a picture."
+      ],
+      "illustration_notes": "Black-and-white photograph of traditional Japanese ink calligraphy written vertically on a scroll with two square artist seals at the bottom. Below is a handwritten-style caption accompanied by a small portrait icon of Annie.",
+      "pdf_page": 36,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p037.png"
+    },
+    {
+      "book_page": 38,
+      "printed_folio": 38,
+      "chapter": "2. The Life of a Samurai",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "In order to read Japanese, students must memorize hundreds and hundreds of different characters."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Black-and-white line illustration of Annie wearing a patterned kimono, sitting on the floor at a low Japanese writing table in front of a round lattice window, holding a calligraphy brush over an unrolled paper scroll beside an ink box.",
+      "pdf_page": 39,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p038.png"
+    },
+    {
+      "book_page": 39,
+      "printed_folio": 39,
+      "chapter": "2. The Life of a Samurai",
+      "page_type": "body",
+      "headings": [
+        "Poetry"
+      ],
+      "body_paragraphs": [
+        "Samurai students spent many hours practicing with brushes dipped in ink. Even when they grew up, samurai practiced the art of writing beautifully. They worked on it all their lives.",
+        "Samurai children and adults read a lot of poetry, especially short poems called *waka* and *haiku*. Men and women often wrote their own poems and had contests to choose the best.",
+        "Here is a haiku by the famous poet Basho, who came from a samurai family.",
+        "*An old pond:*\n*a frog jumps in—*\n*the sound of water.*"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Small square black-and-white ink-brush-style illustration of a frog next to Basho's haiku.",
+      "pdf_page": 38,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p039.png"
+    },
+    {
+      "book_page": 40,
+      "printed_folio": null,
+      "chapter": "2. The Life of a Samurai",
+      "page_type": "body",
+      "headings": [
+        "Tea Ceremony"
+      ],
+      "body_paragraphs": [
+        "Samurai sometimes invited friends for tea ceremonies in their gardens. They sat on straw mats in a simple hut. The"
+      ],
+      "sidebars": [],
+      "captions": [
+        "Jack: This teahouse is in the old city of Kyoto."
+      ],
+      "illustration_notes": "Black-and-white photograph of a traditional thatched-roof Japanese teahouse nestled in a wooded garden hillside in Kyoto. Above the photo is a handwritten-style caption with a small portrait icon of Jack.",
+      "pdf_page": 41,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p040.png"
+    },
+    {
+      "book_page": 41,
+      "printed_folio": null,
+      "chapter": "2. The Life of a Samurai",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "tea ceremony was a time to feel peaceful, away from the cares of the world.",
+        "Learning the ceremony took years of study with a tea master. Every movement had a purpose and had to be done very, very slowly.",
+        "First the host prepared a special green tea in a bowl. Each guest bowed before taking just three sips. Then they wiped the tea bowl off and passed it on. During the ceremony, there was little talking. Everything and everyone was very calm."
+      ],
+      "sidebars": [
+        "Annie: A tea ceremony could last for four hours!"
+      ],
+      "captions": [
+        "Jack: Objects for a tea ceremony include a tea container and a brush to whisk the tea and water together."
+      ],
+      "illustration_notes": "Right margin note with a portrait icon of Annie. At the bottom, a black-and-white photograph of Japanese tea ceremony utensils (bamboo tea whisk, cylindrical containers, dark storage box, and ceramic tea bowl), with a handwritten-style caption and portrait icon of Jack above them.",
+      "pdf_page": 40,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p041.png"
+    },
+    {
+      "book_page": 42,
+      "printed_folio": 42,
+      "chapter": "2. The Life of a Samurai",
+      "page_type": "feature_box",
+      "headings": [
+        "Tests of Strength"
+      ],
+      "body_paragraphs": [
+        "Samurai teachers tested their students so they would be ready for the harsh life of a warrior.",
+        "To force them to be alert at all times, their sword masters surprised them by whacking them with the back of their swords if they looked too relaxed. Samurai were always supposed to be able to defend themselves with very little warning.",
+        "A student might have been ordered to walk miles barefoot in the snow or sit for a long time under a freezing waterfall. He also had to go days without eating or sleeping. It wasn't easy being a samurai!"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Left half of a cherry-blossom-bordered two-page spread ('Tests of Strength'). The title 'Tests of Strength' is set inside a decorative Japanese wooden roofed signboard. Flowing water ripples extend from the bottom-right toward the waterfall illustration on page 43.",
+      "pdf_page": 43,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p042.png"
+    },
+    {
+      "book_page": 43,
+      "printed_folio": null,
+      "chapter": "2. The Life of a Samurai",
+      "page_type": "illustration",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page black-and-white line illustration framed by cherry blossoms (right half of the 'Tests of Strength' spread): Jack, wearing his glasses and traditional Japanese kimono and hakama, sits cross-legged meditating on rocks directly underneath a rushing waterfall.",
+      "pdf_page": 42,
+      "swapped": true,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p043.png"
+    },
+    {
+      "book_page": 44,
+      "printed_folio": null,
+      "chapter": "3. Weapons",
+      "page_type": "illustration",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page black-and-white chapter-opener illustration facing Chapter 3: three armored samurai warriors standing in front of a mountain range resembling Mount Fuji. The left samurai holds a longbow (yumi) with a quiver of arrows on his back; the center samurai holds a sheathed sword (katana) and wears a vest over his armor; the right samurai wears a horned helmet and holds a long spear (yari).",
+      "pdf_page": 44,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p044.png"
+    },
+    {
+      "book_page": 45,
+      "printed_folio": 45,
+      "chapter": "3. Weapons",
+      "page_type": "chapter_start",
+      "headings": [
+        "3",
+        "Weapons"
+      ],
+      "body_paragraphs": [
+        "Samurai were experts at fighting on horseback and on the ground. To do this well, they needed different kinds of weapons. Early samurai used mainly bows and arrows.",
+        "By the eleventh century, the samurai had become experts with swords. In fact, they were probably the greatest swordsmen of all time! Several hundred years later, they added cannons and guns."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Decorative throwing star (shuriken) icon between the chapter number '3' and the title 'Weapons'. Edges of clouds/mountains and grass from the facing page 44 illustration bleed slightly into the top-left and bottom-left edges.",
+      "pdf_page": 45,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p045.png"
+    },
+    {
+      "book_page": 46,
+      "printed_folio": null,
+      "chapter": "3. Weapons",
+      "page_type": "body",
+      "headings": [
+        "Bows and Arrows"
+      ],
+      "body_paragraphs": [
+        "Warriors shot their arrows with the *yumi*, or longbow. They fired them from the back of galloping horses or on foot. Their bows were made of bamboo or wood.",
+        "It took a lot of strength to use a yumi, but the samurai could usually aim and hit their target from about 150 feet away."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Black-and-white reproduction of a traditional Japanese woodblock print/painting showing an armored samurai archer on a galloping horse holding a longbow (yumi) with a full quiver of arrows on his back.",
+      "pdf_page": 46,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p046.png"
+    },
+    {
+      "book_page": 47,
+      "printed_folio": 47,
+      "chapter": "3. Weapons",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "A samurai had to practice for years before he could shoot well from the back of a galloping horse. He had to drop his horse's reins and grab one arrow after"
+      ],
+      "sidebars": [
+        "Annie: The rider controlled his horse with his knees."
+      ],
+      "captions": [
+        "Jack: Yumi were usually over six feet long!"
+      ],
+      "illustration_notes": "Black-and-white reproduction of a traditional Japanese artwork depicting six samurai archers on foot drawing tall longbows (yumi). Below is a handwritten-style caption with Jack's portrait icon, and in the lower-right margin is a note with Annie's portrait icon.",
+      "pdf_page": 47,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p047.png"
+    },
+    {
+      "book_page": 48,
+      "printed_folio": 48,
+      "chapter": "3. Weapons",
+      "page_type": "body",
+      "headings": [
+        "Spears"
+      ],
+      "body_paragraphs": [
+        "another from his quiver. He brought the bow up to his ear and fired off the arrows with deadly aim.",
+        "There were many kinds of arrows. Before a battle, soldiers sent out signal arrows that sounded like whistles. They used them to send messages or to alert the enemy that it was time for the battle to begin. There were also arrows shaped like open scissors to cut through armor. Other arrows sent balls of fire into the air. The most deadly arrows had hooks or barbs on the end of them.",
+        "Spears, or *yari*, were other important weapons. Some were short for close-up fighting. Others were long for fighting at a distance.",
+        "Samurai charged the enemy with"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 48,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p048.png"
+    },
+    {
+      "book_page": 49,
+      "printed_folio": 49,
+      "chapter": "3. Weapons",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "their spears. If the enemy attacked, they formed a wall of spears for protection.",
+        "Their spears had flat blades that could be between six inches and three feet long. Some spears had such long wooden handles that a samurai on the ground could"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Black-and-white reproduction of a traditional Japanese woodblock print showing a samurai standing over a fallen enemy, holding a long spear in one hand and a sword in the other.",
+      "pdf_page": 49,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p049.png"
+    },
+    {
+      "book_page": 50,
+      "printed_folio": null,
+      "chapter": "3. Weapons",
+      "page_type": "body",
+      "headings": [
+        "Swords"
+      ],
+      "body_paragraphs": [
+        "bring down a soldier on horseback from twenty feet away!",
+        "Samurai used swords along with the bow and arrow. Eventually it became the custom to always carry two swords. The most deadly sword was the longer one, called the *katana*. The smaller was the *wakizashi*."
+      ],
+      "sidebars": [
+        "Jack: The two swords together were called daisho, which means big and small."
+      ],
+      "captions": [],
+      "illustration_notes": "Left margin note with Jack's portrait icon (with 'daisho' and 'big and small.' underlined). Bottom half shows a black-and-white reproduction of a traditional Japanese woodblock print of a fierce armored samurai raising a sword above his head while holding a spear, with Japanese calligraphy in the upper right.",
+      "pdf_page": 50,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p050.png"
+    },
+    {
+      "book_page": 51,
+      "printed_folio": 51,
+      "chapter": "3. Weapons",
+      "page_type": "body",
+      "headings": [
+        "Soul in the Sword"
+      ],
+      "body_paragraphs": [
+        "Samurai were the only people allowed to have these swords. A samurai thought it was an insult when someone touched his sword without asking permission. If he got really mad, he might even kill that person on the spot!",
+        "A sword was not just a weapon to a samurai. It was a magical symbol of all that he stood for. Some even believed that their souls lived in their swords. Losing a sword was a terrible thing.",
+        "When a samurai boy was born, a small sword was placed in his room. He got his first real sword when he was about thirteen. During his life, he slept with his sword under his pillow. When an old samurai died, his sword was beside his bed."
+      ],
+      "sidebars": [
+        "Annie: Samurai practiced with their weapons all of their lives.",
+        "Jack: Samurai even gave their swords special names."
+      ],
+      "captions": [],
+      "illustration_notes": "Two right-margin notes accompanied by small portrait icons of Annie (top) and Jack (middle).",
+      "pdf_page": 51,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p051.png"
+    },
+    {
+      "book_page": 52,
+      "printed_folio": null,
+      "chapter": "3. Weapons",
+      "page_type": "body",
+      "headings": [
+        "Sword Makers"
+      ],
+      "body_paragraphs": [
+        "Japanese sword makers created the most amazing weapons in history! For them, making a sword was a sacred duty. Before they began work, they fasted and prayed. Making a sword could take many months."
+      ],
+      "sidebars": [
+        "Annie: While sword makers worked, they wore white robes like Buddhist priests."
+      ],
+      "captions": [],
+      "illustration_notes": "Left margin note with Annie's portrait icon. Below is the left half of a two-page black-and-white line illustration of a traditional swordsmith's workshop: a young apprentice in white robes and sandals stands beside a glowing charcoal forge and water bucket, swinging a long-handled hammer over an anvil.",
+      "pdf_page": 52,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p052.png"
+    },
+    {
+      "book_page": 53,
+      "printed_folio": null,
+      "chapter": "3. Weapons",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "The sword makers' job was to make blades that stayed sharp and wouldn't break. To do this, they hammered layers of soft and hard steel together into thin sheets."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Right half of the two-page black-and-white line illustration of a swordsmith's workshop: a master sword maker wearing white ceremonial robes and a traditional eboshi cap kneels on straw mats, holding tongs in his left hand and raising a heavy mallet in his right hand to hammer glowing steel.",
+      "pdf_page": 53,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p053.png"
+    },
+    {
+      "book_page": 54,
+      "printed_folio": 54,
+      "chapter": "3. Weapons",
+      "page_type": "body",
+      "headings": [
+        "Matchlock Guns"
+      ],
+      "body_paragraphs": [
+        "The inside was soft enough that it wouldn't snap. The outside was hard enough to remain sharp. Samurai passed their swords down to their sons as family treasures.",
+        "In 1543, sailors from Portugal were shipwrecked on a Japanese island. They showed people their matchlock guns. The Japanese"
+      ],
+      "sidebars": [],
+      "captions": [
+        "Jack: When they finished, the sword had thousands of very, very thin layers!"
+      ],
+      "illustration_notes": "Top of page shows a black-and-white photograph of traditional Japanese swords (katana and wakizashi) with their scabbards, accompanied below by a handwritten-style caption and Jack's portrait icon.",
+      "pdf_page": 54,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p054.png"
+    },
+    {
+      "book_page": 55,
+      "printed_folio": 55,
+      "chapter": "3. Weapons",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "began making these, and soon samurai were fighting with them. Owning a gun was a sign of importance. Warriors often painted their family crests on them. The matchlock was popular for over 300 years.",
+        "A short time after matchlocks, cannons were added to their lists of weapons. Guns and cannons changed Japanese warfare forever. Instead of fighting face to face, samurai could now fight from a distance."
+      ],
+      "sidebars": [],
+      "captions": [
+        "Matchlock gun"
+      ],
+      "illustration_notes": "Black-and-white photograph of a long traditional Japanese matchlock gun placed diagonally across the middle of the page, with a boxed handwritten-style label 'Matchlock gun'.",
+      "pdf_page": 55,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p055.png"
+    },
+    {
+      "book_page": 56,
+      "printed_folio": 56,
+      "chapter": "3. Weapons",
+      "page_type": "feature_box",
+      "headings": [
+        "War Fans"
+      ],
+      "body_paragraphs": [
+        "On hot days, samurai cooled off with fans called *gunsen*, which hung from their belts. They had other kinds of fans that they used as weapons or as signals.",
+        "At home or when meeting a person of higher rank, a samurai usually didn't carry a sword with him. To be safe, he kept a heavy iron folding fan called a *tessen* at his fingertips.",
+        "A tessen was handy for several things. It could act as a shield to ward off arrows or spears. If used as a hand flipper, it made a good swimming aid as well. And if a samurai really needed to, he could throw it at anyone who threatened him. Getting bashed in the head by a heavy iron fan was really painful!"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Left half of a cherry-blossom-bordered two-page feature spread ('War Fans'). The title 'War Fans' is set inside a decorative Japanese wooden roofed signboard.",
+      "pdf_page": 56,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p056.png"
+    },
+    {
+      "book_page": 57,
+      "printed_folio": null,
+      "chapter": "3. Weapons",
+      "page_type": "feature_box",
+      "headings": [],
+      "body_paragraphs": [
+        "*Gumbai* were larger fans that didn't fold. They were made of big metal disks. The samurai used them as umbrellas and shields. Commanders also pointed with them to signal their troops."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Right half of the cherry-blossom-bordered 'War Fans' spread. Below the text is a framed black-and-white line illustration of an armored samurai wearing a horned helmet (kabuto) and two swords, holding an open folding war fan in front of his chest.",
+      "pdf_page": 57,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p057.png"
+    },
+    {
+      "book_page": 58,
+      "printed_folio": null,
+      "chapter": "4. Armor and Battles",
+      "page_type": "illustration_only",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page black-and-white illustration of mounted samurai in battle, wearing layered armor and helmets, carrying clan banners (sashimono), firing bows and swinging swords while arrows fly through the air. Left half of the Chapter 4 opening spread.",
+      "pdf_page": 59,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p058.png"
+    },
+    {
+      "book_page": 59,
+      "printed_folio": 59,
+      "chapter": "4. Armor and Battles",
+      "page_type": "chapter_opener",
+      "headings": [
+        "4",
+        "Armor and Battles"
+      ],
+      "body_paragraphs": [
+        "Medieval knights in Europe wore very heavy armor. They couldn't run and could hardly walk. Their helmets alone might have weighed over forty pounds!",
+        "In many ways, samurai armor worked better than the armor that knights wore. It was light enough to pack up neatly and carry around in a box. It weighed about twenty-five pounds. If need be, a samurai could put on his war gear quickly and race off to fight."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Top edge continues the battle illustration from page 58 with a distant mounted samurai; a shuriken/star ornament separates the chapter number '4' from the title 'Armor and Battles'.",
+      "pdf_page": 58,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p059.png"
+    },
+    {
+      "book_page": 60,
+      "printed_folio": null,
+      "chapter": "4. Armor and Battles",
+      "page_type": "content",
+      "headings": [
+        "Under the Armor"
+      ],
+      "body_paragraphs": [
+        "The first thing samurai put on when dressing for battle was a robe, or *kimono*. Then they pulled on baggy pants and thigh and shin guards. These acted as padding underneath the armor."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Black-and-white reproduction of a traditional Japanese woodblock print showing a standing samurai in a patterned kimono and wide hakama pants with two swords at his waist.",
+      "pdf_page": 60,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p060.png"
+    },
+    {
+      "book_page": 61,
+      "printed_folio": null,
+      "chapter": "4. Armor and Battles",
+      "page_type": "content",
+      "headings": [
+        "The Armor"
+      ],
+      "body_paragraphs": [
+        "Samurai armor was made up of small iron scales sewn together with silk cords. A warrior moved easily in it, but it still gave him good protection."
+      ],
+      "sidebars": [
+        "Armor label: neck guard",
+        "Armor label: helmet (metal or leather)",
+        "Armor label: shoulder armor (iron or leather)",
+        "Armor label: chest armor",
+        "Armor label: sleeve armor",
+        "Armor label: glove to protect hand",
+        "Armor label: thigh guard",
+        "Armor label: shin guard"
+      ],
+      "captions": [],
+      "illustration_notes": "Black-and-white photograph of a complete seated suit of samurai armor with horned helmet and face mask, annotated with handwritten labels and arrows pointing to each piece of armor.",
+      "pdf_page": 61,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p061.png"
+    },
+    {
+      "book_page": 62,
+      "printed_folio": null,
+      "chapter": "4. Armor and Battles",
+      "page_type": "content",
+      "headings": [
+        "Headgear"
+      ],
+      "body_paragraphs": [
+        "After taking off his thigh guards, the samurai was able to leap off his horse and climb over walls or wade through rice paddies. If an enemy's weapon cut his armor's silk cords, it could be easily mended.",
+        "Man-to-man combat in the days of the samurai was brutal. Samurai wore gloves and iron collars for protection from swords, spears, and arrows. They wore an iron face mask as well.",
+        "Helmets covered their heads and the back of"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Black-and-white photograph on the lower left showing an ornate samurai helmet topped with large curling octopus-like tentacles.",
+      "pdf_page": 62,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p062.png"
+    },
+    {
+      "book_page": 63,
+      "printed_folio": 63,
+      "chapter": "4. Armor and Battles",
+      "page_type": "content",
+      "headings": [
+        "Hair"
+      ],
+      "body_paragraphs": [
+        "their necks. Some helmets were amazing! They were shaped like devils, dragons, rhinoceros horns, and even eggplants!",
+        "To keep their heads cool under their heavy helmets, samurai wore their hair in a topknot called a *chomage*. Before a battle,"
+      ],
+      "sidebars": [
+        "Annie: The eggplant is a symbol of good luck in Japan.",
+        "Jack: Sometimes samurai burned incense in their helmets to make them smell good."
+      ],
+      "captions": [],
+      "illustration_notes": "Black-and-white photograph at top of an elaborate samurai helmet with large wing-like crests and vertical plumes; small portrait sketches of Annie and Jack appear in the right margin above their notes.",
+      "pdf_page": 63,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p063.png"
+    },
+    {
+      "book_page": 64,
+      "printed_folio": 64,
+      "chapter": "4. Armor and Battles",
+      "page_type": "content",
+      "headings": [
+        "Foot Soldiers"
+      ],
+      "body_paragraphs": [
+        "they shaved the tops of their heads and left their hair long on the sides.",
+        "At times, samurai dyed their teeth black before a battle because they thought white teeth were ugly. They wanted to look their best if they were killed!",
+        "When a daimyo decided to go to war, he had to make sure he had enough soldiers. Because of the feudal system, all men and boys under a daimyo's rule were supposed to fight for him if they were able."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Black-and-white photograph at top of a pointed conical samurai helmet adorned with large deer antlers.",
+      "pdf_page": 65,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p064.png"
+    },
+    {
+      "book_page": 65,
+      "printed_folio": 65,
+      "chapter": "4. Armor and Battles",
+      "page_type": "content",
+      "headings": [],
+      "body_paragraphs": [
+        "The men stopped their work in the fields or shops and signed on for training to be foot soldiers. Foot soldiers didn't ride horses or wear helmets like the"
+      ],
+      "sidebars": [
+        "Jack (speech bubble): All men from the ages of fifteen to seventeen must sign up for war. Even monkey handlers have to fight. If you have no spears, bring hoes and clubs!"
+      ],
+      "captions": [],
+      "illustration_notes": "Illustration of Jack dressed as a samurai official standing on a wooden veranda holding an open scroll and reading a proclamation aloud, while Annie stands beside him looking surprised. (A tiny cropped edge of a header line above the speech bubble is faintly visible at the very top of the scan.)",
+      "pdf_page": 64,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p065.png"
+    },
+    {
+      "book_page": 66,
+      "printed_folio": 66,
+      "chapter": "4. Armor and Battles",
+      "page_type": "content",
+      "headings": [
+        "A Battle Begins"
+      ],
+      "body_paragraphs": [
+        "samurai. Instead they wore cone-shaped metal hats and fought on the ground, using clubs, spears, bows and arrows, and different kinds of swords.",
+        "The samurai got all the glory, but the peasant foot soldiers helped win the wars!",
+        "Sometimes as many as 30,000 soldiers marched off to battle with their daimyo. The men had little flags sewn on their clothes with their daimyo's colors or symbol. The flags helped the soldiers see who was on their side.",
+        "The daimyo and his generals carried large banners so their men could find them. During the fighting, drums and conch shells sounded out calls to the troops telling them what to do.",
+        "Samurai preferred to fight in hand-to-"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 66,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p066.png"
+    },
+    {
+      "book_page": 67,
+      "printed_folio": null,
+      "chapter": "4. Armor and Battles",
+      "page_type": "content",
+      "headings": [],
+      "body_paragraphs": [
+        "hand combat with other samurai of the same rank.",
+        "When the samurai arrived on the battlefield, they stepped out one by one to announce how important their families were. Then a samurai from a family just as important as theirs galloped over for a fight."
+      ],
+      "sidebars": [
+        "Jack (speech bubble): I, Samurai Jack from a great family in Frog Creek, challenge any worthy opponent.",
+        "Annie (speech bubble): Because I, Annie, am from that same great family, we're not supposed to fight."
+      ],
+      "captions": [],
+      "illustration_notes": "Illustration of Jack and Annie dressed in full samurai armor with clan banners, bows, arrows, and swords, facing each other on horseback.",
+      "pdf_page": 67,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p067.png"
+    },
+    {
+      "book_page": 68,
+      "printed_folio": null,
+      "chapter": "4. Armor and Battles",
+      "page_type": "content",
+      "headings": [],
+      "body_paragraphs": [
+        "The daimyo stayed back from the fighting and sent messengers to his commanders. He could see arrows whizzing through the air. He could hear the yells of his men"
+      ],
+      "sidebars": [
+        "Jack: Messengers wore flags and huge cloaks called horos, which inflated like balloons when they ran or galloped on horseback."
+      ],
+      "captions": [],
+      "illustration_notes": "Portrait sketch of Jack beside his handwritten margin note (with 'horos' underlined); below is a black-and-white traditional Japanese woodblock print of an armored samurai messenger wearing a billowing horo cloak behind his helmet.",
+      "pdf_page": 68,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p068.png"
+    },
+    {
+      "book_page": 69,
+      "printed_folio": 69,
+      "chapter": "4. Armor and Battles",
+      "page_type": "content",
+      "headings": [],
+      "body_paragraphs": [
+        "as they fought. He could also hear the cries of the wounded and dying. At times, the daimyo himself came under attack and needed his bodyguards to protect him."
+      ],
+      "sidebars": [
+        "Turn the page to meet some famous samurai!"
+      ],
+      "captions": [],
+      "illustration_notes": "Illustration of Jack and Annie dressed as ninjas with swords strapped to their backs, creeping forward and pointing toward the right edge of the page.",
+      "pdf_page": 69,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p069.png"
+    },
+    {
+      "book_page": 70,
+      "printed_folio": 70,
+      "chapter": "4. Armor and Battles",
+      "page_type": "profile",
+      "headings": [
+        "Minamoto Yoshiie (1039-1106)"
+      ],
+      "body_paragraphs": [
+        "Minamoto Yoshiie was a famous samurai who went into battle when he was very young. There is a story that he once chased after an enemy warrior on horseback and dared the man to have a poetry contest with him as they galloped along!",
+        "Once Minamoto Yoshiie and his soldiers saw birds circling overhead. First the birds flew down to the ground. Then they quickly flew back up. This made the great warrior suspect that his enemies were hiding in that spot. He quickly ordered his soldiers to surround and attack them. They must have been shocked that he knew their hiding place!"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Decorative cherry-blossom border framing the top, left, and bottom edges of the page; the heading 'Minamoto Yoshiie (1039-1106)' is drawn inside a traditional Japanese tiled-roof banner frame.",
+      "pdf_page": 71,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p070.png"
+    },
+    {
+      "book_page": 71,
+      "printed_folio": null,
+      "chapter": "4. Armor and Battles",
+      "page_type": "illustration_only",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page traditional Japanese woodblock-style illustration of Minamoto Yoshiie in full samurai armor and horned helmet, seated on a camp stool draped with a fur pelt and holding a folding fan with a sun motif, framed by a cherry-blossom border along the top, right, and bottom edges.",
+      "pdf_page": 70,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p071.png"
+    },
+    {
+      "book_page": 72,
+      "printed_folio": 72,
+      "chapter": "4. Armor and Battles",
+      "page_type": "profile",
+      "headings": [
+        "Miyamoto Musashi (1584-1645)"
+      ],
+      "body_paragraphs": [
+        "Some said that Miyamoto Musashi was a very messy samurai who didn't like baths. But he was the greatest swordsman ever! He had a duel with another samurai when he was only thirteen. A duel is when two people agree to fight each other with weapons. Miyamoto Musashi had over sixty duels! He also began a school for sword fighters and tested his skills against other great swordsmen.",
+        "For one duel, Miyamoto Musashi quickly made a wooden sword out of a boat oar. After he killed his enemy, he leapt in a boat and rowed away to escape the man's angry friends.",
+        "The Yoshioka clan challenged Miyamoto"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Decorative cherry-blossom border framing the top, left, and bottom edges; heading 'Miyamoto Musashi (1584-1645)' inside a traditional Japanese tiled-roof banner frame.",
+      "pdf_page": 72,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p072.png"
+    },
+    {
+      "book_page": 73,
+      "printed_folio": null,
+      "chapter": "4. Armor and Battles",
+      "page_type": "profile",
+      "headings": [],
+      "body_paragraphs": [
+        "Musashi to a nighttime duel. He arrived at the meeting place early and hid. When the Yoshioka clan arrived, he jumped out and fought dozens of them with a sword in each hand! Then he cut his way through the rice fields and escaped into the darkness."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Cherry-blossom border along top, right, and bottom edges; black-and-white traditional Japanese woodblock print depicting Miyamoto Musashi wielding a sword, with Japanese calligraphy cartouches.",
+      "pdf_page": 73,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p073.png"
+    },
+    {
+      "book_page": 74,
+      "printed_folio": 74,
+      "chapter": "4. Armor and Battles",
+      "page_type": "profile",
+      "headings": [
+        "Tomoe Gozen (1157-1247)"
+      ],
+      "body_paragraphs": [
+        "There are stories about a brave samurai fighter named Tomoe Gozen. *Gozen* means *lady* in Japanese. Tomoe Gozen was a beautiful woman warrior!",
+        "Legend has it that Tomoe Gozen was a great rider, a skilled archer, and a deadly swordswoman.",
+        "She is famous for taking part in the Battle of Awazu in 1184. She fought alongside her husband, Minamoto no Yoshinaka, who was battling to control the shogunate. He'd appointed her his head captain. Tomoe Gozen is believed to have been a fierce warrior who cut off the head of at least one enemy.",
+        "Minamoto no Yoshinaka died during the battle. Some stories say that Tomoe later married again. Others claim that she be-"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Decorative cherry-blossom border framing the top, left, and bottom edges; heading 'Tomoe Gozen (1157-1247)' inside a traditional Japanese tiled-roof banner frame.",
+      "pdf_page": 74,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p074.png"
+    },
+    {
+      "book_page": 75,
+      "printed_folio": null,
+      "chapter": "4. Armor and Battles",
+      "page_type": "profile",
+      "headings": [],
+      "body_paragraphs": [
+        "came a Buddhist nun and withdrew from the world."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Cherry-blossom border along top, right, and bottom edges; black-and-white traditional Japanese woodblock print of Tomoe Gozen in full samurai armor riding a warhorse and wielding a weapon.",
+      "pdf_page": 75,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p075.png"
+    },
+    {
+      "book_page": 76,
+      "printed_folio": null,
+      "chapter": "5. Ninjas",
+      "page_type": "illustration_only",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page black-and-white illustration of two masked ninjas with swords strapped to their backs scaling a steep stone castle wall. Left half of the Chapter 5 opening spread.",
+      "pdf_page": 77,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p076.png"
+    },
+    {
+      "book_page": 77,
+      "printed_folio": 77,
+      "chapter": "5. The Shadow Warriors",
+      "page_type": "chapter_start",
+      "headings": [
+        "5",
+        "The Shadow Warriors"
+      ],
+      "body_paragraphs": [
+        "Around the 1400s, daimyos began to look for ways to defeat their enemies without using armies. They started hiring ninjas for jobs that they wanted to be kept secret. Unlike samurai, ninjas didn't devote themselves to just one master. They worked for whoever paid them.",
+        "Over the years, there have been folktales about the ninjas' magical powers. Some stories claimed that they were invisible or could turn into animals or fly."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Chapter 5 title ornament showing a six-pointed throwing star (shuriken) beneath the number 5; partial stone castle wall pattern at the top-left corner.",
+      "pdf_page": 76,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p077.png"
+    },
+    {
+      "book_page": 78,
+      "printed_folio": 78,
+      "chapter": "5. The Shadow Warriors",
+      "page_type": "content",
+      "headings": [
+        "Who Were the Ninjas?"
+      ],
+      "body_paragraphs": [
+        "These things aren't true. Over the years it has been hard to learn much about the real ninjas. Because they worked undercover, a big part of their story will probably remain a secret forever.",
+        "Ninjas weren't one single fighting group. They came from different clans of mountain people. The mountains cut them off from the rest of the world and kept them from being watched.",
+        "These tough mountain folk were close to the earth. They grew up knowing the ways of nature. All of this helped them in their work, especially in guerrilla warfare.",
+        "Ninjas went to training schools in their villages. There they learned the art of *ninjutsu*, or acting in secrecy. There"
+      ],
+      "sidebars": [
+        "Annie: The word *ninja* wasn't used much until about 1964. Traditionally, Japanese called ninjas *shinobi*, which meant *to do secretly*."
+      ],
+      "captions": [],
+      "illustration_notes": "Small portrait of Annie in the left margin above her fact note.",
+      "pdf_page": 78,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p078.png"
+    },
+    {
+      "book_page": 79,
+      "printed_folio": null,
+      "chapter": "5. The Shadow Warriors",
+      "page_type": "content",
+      "headings": [
+        "Ninjutsu"
+      ],
+      "body_paragraphs": [
+        "are stories of ninja girls being trained as well, but no one is sure if this is true.",
+        "As with the samurai, ninja children came from ninja families. They began to study the art of fighting ninja-style at five or six. At first, the boys played at wrestling and did things like walking across poles to learn balance."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Circular line drawing of a young ninja boy barefoot in a traditional tunic and trousers, arms outstretched, carefully balancing as he walks across a long horizontal bamboo pole.",
+      "pdf_page": 79,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p079.png"
+    },
+    {
+      "book_page": 80,
+      "printed_folio": 80,
+      "chapter": "5. The Shadow Warriors",
+      "page_type": "content",
+      "headings": [],
+      "body_paragraphs": [
+        "As they got older, their training got stricter. Ninjas didn't need super strength. What they needed was to control their bodies and move without making a sound.",
+        "To make their bodies strong and flexible, they did special exercises much like yoga or gymnastics.",
+        "Ninja students learned to fight with a wooden staff called a *bo*. They also worked hard at learning how to throw knives, swim, run, and climb ropes.",
+        "To practice breaking into buildings, young ninjas climbed high walls and crossed over roofs.",
+        "To learn self-control, these ninjas-in-training climbed tall trees and sat in them for a long time without moving.",
+        "But that wasn't all! They also learned"
+      ],
+      "sidebars": [
+        "Jack: Sometimes they wore special padded shoes that helped them walk quietly."
+      ],
+      "captions": [],
+      "illustration_notes": "Small portrait of Jack wearing glasses in the left margin above his fact note.",
+      "pdf_page": 80,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p080.png"
+    },
+    {
+      "book_page": 81,
+      "printed_folio": null,
+      "chapter": "5. The Shadow Warriors",
+      "page_type": "content",
+      "headings": [],
+      "body_paragraphs": [
+        "how to jump from one high place, such as a building or a tree, to another! And they learned how to make medicines, poison people, and blow someone up with explosives! Yikes!"
+      ],
+      "sidebars": [
+        "Annie: Ninja students practiced balance and strength by running up narrow boards that were propped against walls."
+      ],
+      "captions": [],
+      "illustration_notes": "Small portrait of Annie in the right margin above her fact note. Below the text is a large nighttime illustration showing a masked ninja in dark garb leaping through the air from a tall tree across to a tiled Japanese roof under a full moon.",
+      "pdf_page": 81,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p081.png"
+    },
+    {
+      "book_page": 82,
+      "printed_folio": 82,
+      "chapter": "5. The Shadow Warriors",
+      "page_type": "fact_box",
+      "headings": [
+        "Smoke and Light"
+      ],
+      "body_paragraphs": [
+        "In some movies, ninjas disappear in a puff of smoke. They really had special smoke pots, called *noroshis*. When they lit them, clouds of smoke filled the air, and no one could see what the ninjas were up to. At times, ninjas also set off explosives to distract people.",
+        "When ninjas needed light for a job, they carried a bucket with a candle in it. The candle was in a special holder that kept it upright no matter which way they turned the bucket.",
+        "If they turned the bucket on its side, the candle gave them enough light so they could set up explosives or draw maps.",
+        "If they heard someone coming, they could turn the bucket upside down so the light wouldn't be seen."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Special feature page framed by a cherry-blossom border along the left, top, and bottom edges, with the handwritten-style title 'Smoke and Light' inside a traditional Japanese tiled-roof banner.",
+      "pdf_page": 82,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p082.png"
+    },
+    {
+      "book_page": 83,
+      "printed_folio": null,
+      "chapter": "5. The Shadow Warriors",
+      "page_type": "illustration",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page illustration framed by a cherry-blossom border on the top, right, and bottom edges, continuing the 'Smoke and Light' spread. Two masked ninjas with swords strapped to their backs kneel outside a wooden fence below a tiered Japanese castle tower under a full moon; they shine a bucket turned on its side with a lit candle mounted in an upright gimbal holder onto a map spread on the ground.",
+      "pdf_page": 83,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p083.png"
+    },
+    {
+      "book_page": 84,
+      "printed_folio": null,
+      "chapter": "6. The Art of Being Sneaky",
+      "page_type": "illustration",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [
+        "Annie: Can you spot the ninja?"
+      ],
+      "captions": [],
+      "illustration_notes": "Full-page scene of a busy rural road beside rice fields and distant village houses, filled with feudal Japanese travelers, farmers, a horse-drawn cart, a monk, merchants, women, children, and porters—many carrying walking sticks or disguised items, with a small portrait of Annie on the left asking 'Can you spot the ninja?'",
+      "pdf_page": 84,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p084.png"
+    },
+    {
+      "book_page": 85,
+      "printed_folio": 85,
+      "chapter": "6. The Art of Being Sneaky",
+      "page_type": "chapter_start",
+      "headings": [
+        "6",
+        "The Art of Being Sneaky"
+      ],
+      "body_paragraphs": [
+        "Ninjas were experts at fooling people. They often used simple, everyday things for their work.",
+        "Sometimes they took a walking stick with them, as many other people did. But because the stick was hollow, they could hide poison darts or knives in it. It took just one quick flick of their wrist to send a deadly weapon on its way!"
+      ],
+      "sidebars": [
+        "Jack: Ninjas carried medicine boxes that held medicines for themselves and poisons for their enemies."
+      ],
+      "captions": [],
+      "illustration_notes": "Top illustration continuing the rural road scene from page 84 with two travelers carrying walking sticks; Chapter 6 title ornament showing a six-pointed throwing star (shuriken) beneath the number 6; small portrait of Jack wearing glasses in the right margin above his fact note.",
+      "pdf_page": 85,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p085.png"
+    },
+    {
+      "book_page": 86,
+      "printed_folio": 86,
+      "chapter": "6. The Art of Being Sneaky",
+      "page_type": "content",
+      "headings": [
+        "Straw Hats",
+        "Flutes"
+      ],
+      "body_paragraphs": [
+        "Japanese farmers often wore a large cone-shaped hat called a *kasa*. These hats were great hiding places for a ninja's knife or arrows. They also hid his face from view.",
+        "Wandering flute players were also normal sights in feudal Japan. They played long"
+      ],
+      "sidebars": [],
+      "captions": [
+        "Kasas"
+      ],
+      "illustration_notes": "Black-and-white photograph at the top of the page displaying several traditional woven cone-shaped straw hats (kasas) hanging on a wall, labeled 'Kasas'.",
+      "pdf_page": 86,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p086.png"
+    },
+    {
+      "book_page": 87,
+      "printed_folio": null,
+      "chapter": "6. The Art of Being Sneaky",
+      "page_type": "content",
+      "headings": [],
+      "body_paragraphs": [
+        "bamboo flutes called *shakuhachis* (shock-ooh-hah-chees). Ninjas usually didn't make"
+      ],
+      "sidebars": [
+        "Annie: Some Japanese monks who played flutes wore hats like these, and the samurai wore ones made of leather or iron."
+      ],
+      "captions": [],
+      "illustration_notes": "Small portrait of Annie beside her handwritten-style note above a black-and-white photograph of two Japanese komuso monks wearing deep woven basket hats covering their heads and playing shakuhachi flutes.",
+      "pdf_page": 87,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p087.png"
+    },
+    {
+      "book_page": 88,
+      "printed_folio": 88,
+      "chapter": "6. The Art of Being Sneaky",
+      "page_type": "content",
+      "headings": [],
+      "body_paragraphs": [
+        "music with them. They used them for blowguns that shot poison darts. Or they banged someone over the head with them!"
+      ],
+      "sidebars": [],
+      "captions": [
+        "Shakuhachis"
+      ],
+      "illustration_notes": "Black-and-white photograph filling the top two-thirds of the page showing two traditional bamboo shakuhachi flutes lying diagonally, labeled 'Shakuhachis'.",
+      "pdf_page": 88,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p088.png"
+    },
+    {
+      "book_page": 89,
+      "printed_folio": null,
+      "chapter": "6. The Art of Being Sneaky",
+      "page_type": "content",
+      "headings": [
+        "Chalk and Rice"
+      ],
+      "body_paragraphs": [
+        "If a ninja wanted to leave a message for another ninja, he wrote it on a wall with a piece of chalk. After the other ninja read the message, he could easily erase it.",
+        "Ninjas could also let other ninjas know where they were going by dropping colored rice on the ground to make trails."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Line illustration of Jack and Annie dressed as masked ninjas outside a Japanese sliding-screen (shoji) wall and courtyard tree; Annie in front holds a small pouch and drops grains of rice along the ground while Jack (wearing glasses under his hood) follows the trail behind her.",
+      "pdf_page": 89,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p089.png"
+    },
+    {
+      "book_page": 90,
+      "printed_folio": 90,
+      "chapter": "6. The Art of Being Sneaky",
+      "page_type": "content",
+      "headings": [
+        "Hiding in Plain Sight",
+        "Trees"
+      ],
+      "body_paragraphs": [
+        "Often a ninja's job was to spy on the enemy and report back to the person who hired him.",
+        "When ninjas spied, they had to stay out of sight. Because they were so limber, ninjas could hide in very small spaces. They often curled up into a ball and slowed down their breathing so no one could hear them. They called this quail hiding, because they looked like quails resting on the ground.",
+        "Trees also made good hiding places. Ninjas would sit high up in the branches, hidden among the leaves, and stay there for hours. There are some stories that they tied their long sashes between the"
+      ],
+      "sidebars": [
+        "Jack: Some stories say that ninjas prepared for quail hiding by eating quail eggs!"
+      ],
+      "captions": [],
+      "illustration_notes": "Small portrait of Jack wearing glasses in the left margin above his fact note.",
+      "pdf_page": 90,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p090.png"
+    },
+    {
+      "book_page": 91,
+      "printed_folio": null,
+      "chapter": "6. The Art of Being Sneaky",
+      "page_type": "content",
+      "headings": [
+        "Underwater Spying"
+      ],
+      "body_paragraphs": [
+        "branches to make hammocks where they could rest without being seen.",
+        "Hiding underwater isn't easy. When ninjas needed to hide or spy, they sometimes hid in the water.",
+        "They gathered up a water plant called duckweed and covered the surface of the"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Illustration at the bottom of the page showing a pond surrounded by trees with a snow-capped mountain (resembling Mount Fuji) in the distance; Jack (with glasses) and Annie are submerged up to their eyes in the water, with hoods covered in duckweed.",
+      "pdf_page": 91,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p091.png"
+    },
+    {
+      "book_page": 92,
+      "printed_folio": 92,
+      "chapter": "6. The Art of Being Sneaky",
+      "page_type": "content",
+      "headings": [
+        "Disguises"
+      ],
+      "body_paragraphs": [
+        "water with it. The weeds hid their heads while they were in the water.",
+        "Then ninjas could check on their enemies if they happened to pass by. All people saw was a pond covered in weeds. They didn't know a ninja's eyes were watching their every move.",
+        "Ninjas often wore disguises. Sometimes they looked like Buddhist monks or priests.",
+        "Or sometimes they dressed up like women or farmers or flute players. Sometimes they seemed to be merchants with things to sell. If people met a man gathering wood in the forest . . . well, that could be a ninja, too. You just never knew who was a ninja!"
+      ],
+      "sidebars": [
+        "Annie: Loose priest robes hid their weapons."
+      ],
+      "captions": [],
+      "illustration_notes": "Small portrait of Annie in the left margin above her fact note.",
+      "pdf_page": 92,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p092.png"
+    },
+    {
+      "book_page": 93,
+      "printed_folio": 93,
+      "chapter": "6. The Art of Being Sneaky",
+      "page_type": "content",
+      "headings": [
+        "The Lantern Trick"
+      ],
+      "body_paragraphs": [
+        "In 1558, a group of forty-eight ninjas got into Sawayama Castle by carrying lanterns they'd made to look just like the ones that soldiers in the castle used. Everyone was so confused that it gave the ninjas time to set fire to the castle and escape."
+      ],
+      "sidebars": [
+        "Jack (speech bubble): Annie, is that you?"
+      ],
+      "captions": [],
+      "illustration_notes": "Illustration at the top of the page showing Jack disguised as a woodcutter wearing a wide straw hat and carrying a bundle of logs on a pole over his shoulder, pointing and asking 'Annie, is that you?' to Annie, who is disguised as a wandering komuso monk wearing a deep woven basket hat over her head and playing a shakuhachi flute.",
+      "pdf_page": 93,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p093.png"
+    },
+    {
+      "book_page": 94,
+      "printed_folio": 94,
+      "chapter": "6. The Art of Being Sneaky",
+      "page_type": "fact_box",
+      "headings": [
+        "Ninja Business"
+      ],
+      "body_paragraphs": [
+        "Ninja families formed guilds, or groups. Each family lived in a certain area and had its own ninja business. Depending on what they did, members of a ninja family had different ranks.",
+        "A head ninja, or *jonin*, decided which ninjas should be hired and for what job. He gave orders to his assistants, who planned how the work should be done.",
+        "The ninjas who went on the missions were the *genin*. They were the lowest-ranking ninjas and usually came from poor farming families.",
+        "At times, the jonin sent his ninjas out to work in teams. They used special codes and passwords to communicate with each other. If the team climbed walls, they made"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Special feature page framed by a cherry-blossom border along the left, top, and bottom edges, with the handwritten-style title 'Ninja Business' inside a traditional Japanese tiled-roof banner.",
+      "pdf_page": 94,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p094.png"
+    },
+    {
+      "book_page": 95,
+      "printed_folio": null,
+      "chapter": "6. The Art of Being Sneaky",
+      "page_type": "fact_box",
+      "headings": [],
+      "body_paragraphs": [
+        "a human ladder with their backs or by standing on each other's shoulders. If one ninja was dangerous, think how scary a team of ninjas could be!"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Special feature page framed by a cherry-blossom border on the top, right, and bottom edges, continuing 'Ninja Business'. Below the text is a humorous illustration of Annie and Jack dressed in ninja outfits with swords on their backs, standing behind the counter of a wooden Japanese booth/shop covered in signs reading 'J & A NINJA', 'CAN HIDE LIKE A QUAIL', 'WILL BLOW UP ANYTHING', 'CAN CLIMB ANY WALL', and 'NINJAS FOR HIRE'.",
+      "pdf_page": 95,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p095.png"
+    },
+    {
+      "book_page": 96,
+      "printed_folio": null,
+      "chapter": "7. Ninja Fighting",
+      "page_type": "illustration",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page illustration of a masked ninja in dark garb crouching inside a Japanese building in front of sliding lattice doors, raising a four-pointed throwing star (shuriken) in his right hand and holding a drawn sword in his left.",
+      "pdf_page": 96,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p096.png"
+    },
+    {
+      "book_page": 97,
+      "printed_folio": 97,
+      "chapter": "7. Ninja Fighting",
+      "page_type": "chapter_start",
+      "headings": [
+        "7",
+        "Ninja Fighting"
+      ],
+      "body_paragraphs": [
+        "Ninjas didn't fight like the samurai. They didn't have a set of rules to follow. They never fought anyone face to face unless there was no choice.",
+        "Ninjas struck people from behind by throwing knives or darts from their hiding places. Often their victims didn't know what hit them!"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Partial sliding-door frame continuing from page 96 at top left; Chapter 7 title ornament showing a six-pointed throwing star beneath the number 7; circular black-and-white photograph on the right showing a six-pointed metal throwing star (shuriken) embedded in a wooden surface.",
+      "pdf_page": 97,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p097.png"
+    },
+    {
+      "book_page": 98,
+      "printed_folio": 98,
+      "chapter": "7. Ninja Fighting",
+      "page_type": "content",
+      "headings": [
+        "Chigiriki"
+      ],
+      "body_paragraphs": [
+        "The *chigiriki* was a hollow stick about two feet long with a chain at the end. The chain had spikes on its tip or a ball with lots of sharp points.",
+        "Ninjas used their chigiriki to tangle up their enemy's weapons. They could also hit someone with it and then quickly fit the chain back into the hollow stick. No one knew that a deadly weapon was hidden inside a plain old stick."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Detailed line drawing at the bottom of the page showing a chigiriki: a hollow segmented bamboo-like stick with a wrapped handle and a metal chain extending from one end attached to a spiked iron ball.",
+      "pdf_page": 98,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p098.png"
+    },
+    {
+      "book_page": 99,
+      "printed_folio": 99,
+      "chapter": "7. Ninja Fighting",
+      "page_type": "content",
+      "headings": [
+        "Shuriken"
+      ],
+      "body_paragraphs": [
+        "*Shuriken* were sharp pieces of metal that came in different shapes. They made good tools for digging, cutting rope, or removing nails.",
+        "Shuriken could be used as weapons, too. Ninjas could slash someone with their shuriken or throw them to distract people or slow them down. They may have also dipped them in poison and buried them in hopes that an enemy might step on one."
+      ],
+      "sidebars": [
+        "Jack: Shuriken are also known as throwing stars."
+      ],
+      "captions": [],
+      "illustration_notes": "Small portrait of Jack wearing glasses in the right margin above his fact note. Below the text are line drawings of three differently shaped metal shuriken: a six-pointed star, a curved three-pointed blade, and a four-pointed cross-shaped star.",
+      "pdf_page": 99,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p099.png"
+    },
+    {
+      "book_page": 100,
+      "printed_folio": 100,
+      "chapter": "7. Ninja Fighting",
+      "page_type": "content",
+      "headings": [
+        "Fukiya"
+      ],
+      "body_paragraphs": [
+        "A *fukiya* was a blowgun about three feet long. Ninjas used them to shoot darts at their victims. Some of the darts were tipped with poison.",
+        "It took a lot of practice to use the fukiya. Ninjas worked to be strong enough to hold the gun up for long periods of"
+      ],
+      "sidebars": [
+        "Annie: Today in Japan there are fukiya clubs where people practice it as a sport."
+      ],
+      "captions": [],
+      "illustration_notes": "Circular illustration at the top of the page showing a hooded ninja crouching behind a wooden wall aiming a long bamboo blowgun (fukiya), with the silhouette of a Japanese building roof in the background; small portrait of Annie in the left margin above her fact note.",
+      "pdf_page": 100,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p100.png"
+    },
+    {
+      "book_page": 101,
+      "printed_folio": 101,
+      "chapter": "7. Ninja Fighting",
+      "page_type": "content",
+      "headings": [],
+      "body_paragraphs": [
+        "time. They also learned to control their breath so they could make sure the dart went the right distance. The harder they breathed out, the farther the dart went.",
+        "There are stories that ninjas used their blowguns as snorkels when they hid underwater or in the snow.",
+        "Ninjas also used the same weapons that regular soldiers used. They were skillful with short swords, knives, bows, battle-axes, and spears. But if they were spotted carrying weapons of any kind, their secret was out!"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 101,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p101.png"
+    },
+    {
+      "book_page": 102,
+      "printed_folio": 102,
+      "chapter": "7. Ninja Fighting",
+      "page_type": "fact_box",
+      "headings": [
+        "Nightingale Floors"
+      ],
+      "body_paragraphs": [
+        "No one was ever really safe in feudal Japan, even people who lived in the most protected castles. For extra security, they hid weapons all over the place.",
+        "To feel safer, people put special floors called nightingale floors in some of their palaces. The floors had nails and hinges that rubbed together when someone walked over them. The rubbing created chirping noises that sounded like birds. The sounds alerted people in the castle when someone was there. Nijo Castle was built nearly 400 years ago. Its nightingale floors are still chirping away today."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Special feature page framed by a cherry-blossom border along the left, top, and bottom edges, with the handwritten-style title 'Nightingale Floors' inside a traditional Japanese tiled-roof banner.",
+      "pdf_page": 102,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p102.png"
+    },
+    {
+      "book_page": 103,
+      "printed_folio": null,
+      "chapter": "7. Ninja Fighting",
+      "page_type": "illustration",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page illustration framed by a cherry-blossom border on the top, right, and bottom edges, continuing the 'Nightingale Floors' spread. A startled masked ninja crawls on hands and knees across wooden castle floorboards while musical notes and squeak lines burst out beneath his hands and knees.",
+      "pdf_page": 103,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p103.png"
+    },
+    {
+      "book_page": 104,
+      "printed_folio": null,
+      "chapter": "8. The End of Ninjas and Samurai",
+      "page_type": "illustration_only",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page black-and-white line drawing of modern Tokyo's skyscraper skyline (including the twin towers of the Tokyo Metropolitan Government Building and Mode Gakuen Cocoon Tower) with snow-capped Mount Fuji and clouds in the background, and a commercial passenger jet flying overhead.",
+      "pdf_page": 104,
+      "swapped": false,
+      "rotation_ccw": 270,
+      "scan_file": "scans_fixed/book_p104.png"
+    },
+    {
+      "book_page": 105,
+      "printed_folio": 105,
+      "chapter": "8. The End of Ninjas and Samurai",
+      "page_type": "chapter_start",
+      "headings": [
+        "8",
+        "The End of Ninjas and Samurai"
+      ],
+      "body_paragraphs": [
+        "Everything comes to an end. For the ninjas, their end came after a battle over control of their lands. For the samurai, Japan itself changed and became a new nation.",
+        "Ninjas began to fade away long before the samurai. They had lived for many years in their mountain villages without control from daimyos or shoguns.",
+        "One of the most important ninja clans was the Iga. In 1579, a warlord named Oda"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Small six-pointed shuriken (throwing star) ornament between the chapter number '8' and the chapter title.",
+      "pdf_page": 105,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p105.png"
+    },
+    {
+      "book_page": 106,
+      "printed_folio": 106,
+      "chapter": "8. The End of Ninjas and Samurai",
+      "page_type": "photo_and_text",
+      "headings": [],
+      "body_paragraphs": [
+        "Nobunaga wanted to rule the Iga ninjas and their lands. But these ninjas heard about his plan. They attacked his castle and burned it down to the ground."
+      ],
+      "sidebars": [],
+      "captions": [
+        "Jack: This print shows another of Oda Nobunaga's great battles."
+      ],
+      "illustration_notes": "Top half features a black-and-white reproduction of a historical Japanese woodblock print depicting a dramatic battle scene from Oda Nobunaga's campaigns, with a small portrait of Jack beside his handwritten caption below the print.",
+      "pdf_page": 106,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p106.png"
+    },
+    {
+      "book_page": 107,
+      "printed_folio": 107,
+      "chapter": "8. The End of Ninjas and Samurai",
+      "page_type": "text_with_sidebar",
+      "headings": [
+        "End of the Samurai"
+      ],
+      "body_paragraphs": [
+        "To punish them, in 1581, Oda Nobunaga led 40,000 warriors to fight 4,000 Iga ninjas in their hilltop fort. He and his army attacked from all directions. Though the ninjas fought bravely, the huge army was too much for them.",
+        "Oda Nobunaga captured the fort and killed many ninjas and their families. The ninjas who escaped made their way to other parts of Japan. This battle ended a time when ninjas were free to rule over themselves. From then on, the ninja way of life gradually disappeared.",
+        "The samurai lasted longer than the ninjas. But over 400 years ago, Japan began to change. Cities grew, and many people left the countryside to work in them. The"
+      ],
+      "sidebars": [
+        "Annie: Oda Nobunaga paid ninjas from another clan to fight with him."
+      ],
+      "captions": [],
+      "illustration_notes": "Small portrait of Annie in the upper right margin above her fact note.",
+      "pdf_page": 107,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p107.png"
+    },
+    {
+      "book_page": 108,
+      "printed_folio": 108,
+      "chapter": "8. The End of Ninjas and Samurai",
+      "page_type": "text_with_sidebar",
+      "headings": [
+        "Samurai Today"
+      ],
+      "body_paragraphs": [
+        "samurai began to work in government offices rather than on the battlefield, although their military skills were still important to them.",
+        "About 150 years ago, as it became easier to be in touch with other countries, there were many changes in Japan. The shoguns and daimyos lost power. In 1868, the government took away their lands.",
+        "With the end of the daimyos, the samurai lost their jobs. In 1876, a new law said that they could no longer carry their precious swords with them. Japan had entered a new world, and it didn't include samurai warriors.",
+        "As the years passed, men from samurai families often became top business and"
+      ],
+      "sidebars": [
+        "Jack: During this time, the emperor became more powerful than the daimyos."
+      ],
+      "captions": [],
+      "illustration_notes": "Small portrait of Jack in the upper left margin above his fact note.",
+      "pdf_page": 108,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p108.png"
+    },
+    {
+      "book_page": 109,
+      "printed_folio": 109,
+      "chapter": "8. The End of Ninjas and Samurai",
+      "page_type": "photo_and_text",
+      "headings": [],
+      "body_paragraphs": [
+        "government leaders. Today, many Japanese honor their samurai ancestors. They continue to think that honor, hard work, self-control, and respect are the most important things in life.",
+        "Some Japanese still perform tea ceremonies and practice many of the old skills like sword fighting and archery. And for"
+      ],
+      "sidebars": [],
+      "captions": [
+        "Annie: Many people celebrate samurai heritage at the Autumn Festival in Japan."
+      ],
+      "illustration_notes": "Top half shows a black-and-white photograph of modern Japanese festival participants marching in traditional samurai armor and striped garments at the Autumn Festival, with a small portrait of Annie beside her handwritten caption below the photo.",
+      "pdf_page": 109,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p109.png"
+    },
+    {
+      "book_page": 110,
+      "printed_folio": 110,
+      "chapter": "8. The End of Ninjas and Samurai",
+      "page_type": "text_only",
+      "headings": [],
+      "body_paragraphs": [
+        "fun, Japanese kids watch TV shows and movies about samurai and ninjas.",
+        "There are places in Japan today that help people imagine what life was like so long ago. Many samurai castles and teahouses are still standing. They remind us of a time when warriors fought without any fear of death. And they also remind us of a time when ninjas carried out dangerous secret missions in a world that was often at war."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 110,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p110.png"
+    },
+    {
+      "book_page": 111,
+      "printed_folio": null,
+      "chapter": "8. The End of Ninjas and Samurai",
+      "page_type": "photo_only",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page black-and-white photograph of two young Japanese children washing their hands with a wooden ladle at a stone water purification basin outside a traditional Japanese temple or shrine lined with stone lanterns.",
+      "pdf_page": 111,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p111.png"
+    },
+    {
+      "book_page": 112,
+      "printed_folio": 112,
+      "chapter": "Doing More Research",
+      "page_type": "backmatter",
+      "headings": [
+        "Doing More Research",
+        "Books"
+      ],
+      "body_paragraphs": [
+        "There's a lot more you can learn about ninjas and samurai. The fun of research is seeing how many different sources you can explore.",
+        "Most libraries and bookstores have books about ninjas and samurai.",
+        "Here are some things to remember when you're using books for research:",
+        "1. You don't have to read the whole book. Check the table of contents and the index to find the topics you're interested in."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Small line drawing of an open book next to the 'Books' heading.",
+      "pdf_page": 112,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p112.png"
+    },
+    {
+      "book_page": 113,
+      "printed_folio": 113,
+      "chapter": "Doing More Research",
+      "page_type": "backmatter",
+      "headings": [],
+      "body_paragraphs": [
+        "2. Write down the name of the book. When you take notes, make sure you write down the name of the book in your notebook so you can find it again.",
+        "3. Never copy exactly from a book. When you learn something new from a book, put it in your own words.",
+        "4. Make sure the book is nonfiction. Some books tell make-believe stories about ninjas and samurai. Make-believe stories are called *fiction*. They're fun to read, but not good for research.",
+        "Research books have facts and tell true stories. They are called *nonfiction*. A librarian or teacher can help you make sure the books you use for research are nonfiction."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 113,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p113.png"
+    },
+    {
+      "book_page": 114,
+      "printed_folio": 114,
+      "chapter": "Doing More Research",
+      "page_type": "backmatter",
+      "headings": [
+        "Here are some good nonfiction books about ninjas and samurai:"
+      ],
+      "body_paragraphs": [
+        "• *Life in Ancient Japan*, Peoples of the Ancient World series, by Hazel Richardson",
+        "• *Ninja*, History's Greatest Warriors series, by Sean McDaniel",
+        "• *Ninjas: Masters of Stealth and Secrecy*, Way of the Warrior series, by Joanne Mattern",
+        "• *Real Ninja* by Stephen Turnbull",
+        "• *Real Samurai* by Stephen Turnbull",
+        "• *You Wouldn't Want to Be a Samurai!* by Fiona Macdonald"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 114,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p114.png"
+    },
+    {
+      "book_page": 115,
+      "printed_folio": 115,
+      "chapter": "Doing More Research",
+      "page_type": "backmatter",
+      "headings": [
+        "Museums and Japanese Gardens"
+      ],
+      "body_paragraphs": [
+        "Many museums and gardens can help you learn more about ancient Japanese culture.",
+        "When you go to a museum or garden:",
+        "1. Be sure to take your notebook! Write down anything that catches your interest. Draw pictures, too!",
+        "2. Ask questions. There are almost always people at museums and gardens who can help you find what you're looking for.",
+        "3. Check the calendar. Many museums and Japanese gardens have"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Small line drawing of a museum building with a 'MUSEUM' banner next to the 'Museums and Japanese Gardens' heading.",
+      "pdf_page": 115,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p115.png"
+    },
+    {
+      "book_page": 116,
+      "printed_folio": 116,
+      "chapter": "Doing More Research",
+      "page_type": "backmatter",
+      "headings": [
+        "Here are some museums and gardens that will help you get to know about ninjas, samurai, and ancient Japan:"
+      ],
+      "body_paragraphs": [
+        "special events and activities just for kids!",
+        "• Ann and Gabriel Barbier-Mueller Museum (Dallas)",
+        "• Asian Art Museum (San Francisco)",
+        "• Cranbrook Institute of Science (Bloomfield Hills, Michigan)",
+        "• George Walter Vincent Smith Art Museum (Springfield, Massachusetts)",
+        "• Metropolitan Museum of Art (New York)",
+        "• Museum of Fine Arts (Boston)",
+        "• Portland Japanese Garden (Oregon)"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 116,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p116.png"
+    },
+    {
+      "book_page": 117,
+      "printed_folio": 117,
+      "chapter": "Doing More Research",
+      "page_type": "backmatter",
+      "headings": [
+        "DVDs"
+      ],
+      "body_paragraphs": [
+        "There are some great nonfiction DVDs about ninjas and samurai. As with books, make sure the DVDs you watch for research are nonfiction!",
+        "Check your library or video store for these and other nonfiction titles about ninjas and samurai:",
+        "• *Japan: Memoirs of a Secret Empire* from PBS",
+        "• *Secrets of the Samurai Sword* from NOVA"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Small line drawing of a DVD disc next to the 'DVDs' heading.",
+      "pdf_page": 117,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p117.png"
+    },
+    {
+      "book_page": 118,
+      "printed_folio": 118,
+      "chapter": "Doing More Research",
+      "page_type": "backmatter",
+      "headings": [
+        "The Internet"
+      ],
+      "body_paragraphs": [
+        "Many websites have lots of facts about ninjas and samurai. Some also have games and activities that can help make learning about ninjas and samurai even more fun.",
+        "Ask your teacher or your parents to help you find more websites like these:",
+        "• encyclopedia.kids.net.au/page/bu/Bushido",
+        "• factmonster.com/encyclopedia/1japhist.html",
+        "• samuraikids.com.au/samuraifacts.html",
+        "• web-japan.org/kidsweb/explore/history/index.html"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Small line drawing of a desktop computer, monitor, keyboard, and mouse next to the 'The Internet' heading.",
+      "pdf_page": 118,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p118.png"
+    },
+    {
+      "book_page": 119,
+      "printed_folio": 119,
+      "chapter": "Doing More Research",
+      "page_type": "illustration_with_heading",
+      "headings": [
+        "Good luck!"
+      ],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page line drawing of Annie and Jack standing side by side wearing backpacks, T-shirts, shorts, and sneakers. Annie holds a camera at her chest, and Jack wears a camera around his neck while holding a pencil and his notebook.",
+      "pdf_page": 119,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p119.png"
+    },
+    {
+      "book_page": 120,
+      "printed_folio": 120,
+      "chapter": "Index",
+      "page_type": "index",
+      "headings": [
+        "Index"
+      ],
+      "body_paragraphs": [
+        "archery, 26, 34, 45, 46–48, 50, 56, 62, 66, 68, 74, 86, 101, 109",
+        "assassins, 14",
+        "Autumn Festival, 109",
+        "Awazu, Battle of, 74",
+        "Basho, 39",
+        "battle-axes, 101",
+        "blowguns, 88, 100–101",
+        "bo staffs, 80",
+        "bows and arrows, 26, 34, 45, 46–48, 50, 56, 62, 66, 68, 74, 86, 101, 109",
+        "Buddhism, 52, 75, 92",
+        "bushido, 30",
+        "cannons, 45, 55",
+        "castles, 19, 21, 23, 26–27, 29, 93, 102, 106, 110",
+        "chalk, 89",
+        "chigiriki, 98",
+        "China, 14, 18, 36–37",
+        "chomage, 63",
+        "clans, 14, 16, 72–73, 78, 105–107",
+        "daimyos, 19–21, 23, 30, 64, 66–69, 77, 105, 108",
+        "daisho, 50",
+        "duels, 72–73",
+        "eggplants, 63",
+        "emperors, 16–17, 108",
+        "explosives, 14, 23, 81, 82",
+        "fans, 56–57"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 120,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p120.png"
+    },
+    {
+      "book_page": 121,
+      "printed_folio": 121,
+      "chapter": "Index",
+      "page_type": "index",
+      "headings": [],
+      "body_paragraphs": [
+        "feudal system, 20–21, 64, 86, 102",
+        "flutes, 86–88, 92",
+        "foot soldiers, 64–66",
+        "fukiya, 100–101",
+        "genin, 94",
+        "guilds, 94",
+        "gumbai, 57",
+        "guns, 26, 45, 54–55",
+        "gunsen, 56",
+        "haiku, 39",
+        "Himeji Castle, 26–27",
+        "Hojo Soun, 36",
+        "horos, 68",
+        "Iga clan, 105–107",
+        "Japan",
+        "  children in, 32–33, 110",
+        "  islands of, 14–15, 54",
+        "  names in, 18",
+        "  writing in, 36–39",
+        "jonin, 94",
+        "jujitsu, 35",
+        "kasas, 86",
+        "katana, 50",
+        "Katsushika Hokusai, 24",
+        "kendo, 33",
+        "kimono, 60",
+        "knights, in Europe, 21, 23, 59",
+        "knives, 80, 85, 86, 97, 101",
+        "koku, 20",
+        "Korea, 14",
+        "Kyoto, 17, 40",
+        "lantern trick, 93"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 121,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p121.png"
+    },
+    {
+      "book_page": 122,
+      "printed_folio": 122,
+      "chapter": "Index",
+      "page_type": "index",
+      "headings": [],
+      "body_paragraphs": [
+        "matchlock guns, 54–55",
+        "Minamoto no Yoshinaka, 74",
+        "Minamoto Yoritomo, 17, 18",
+        "Minamoto Yoshiie, 70",
+        "Miyamoto Musashi, 72–73",
+        "monks and priests, 52, 87, 92",
+        "nightingale floors, 102",
+        "Nijo Castle, 102",
+        "ninjas, 13–14, 23–25, 77–102",
+        "  clothing and disguises of, 23–24, 80, 85–93",
+        "  codes of, 94",
+        "  end of, 105–107, 110",
+        "  families of, 94–95, 107",
+        "  hiding and spying by, 23, 90–92, 97, 101",
+        "  training of, 78–81",
+        "  weapons of, 85, 97–101",
+        "ninjutsu, 25, 78, 79",
+        "noroshis, 82",
+        "Oda Nobunaga, 105–107",
+        "poetry, 21, 36, 39, 70",
+        "poison, 81, 85, 88, 99, 100",
+        "quail hiding, 90",
+        "rice, 20, 89",
+        "samurai, 13–17, 19, 21–23, 25, 26, 29–75, 77, 79, 87, 97",
+        "  armor of, 59–63",
+        "  clothing of, 60",
+        "  end of, 105, 107–110"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 122,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p122.png"
+    },
+    {
+      "book_page": 123,
+      "printed_folio": 123,
+      "chapter": "Index",
+      "page_type": "index",
+      "headings": [],
+      "body_paragraphs": [
+        "  families of, 31–33, 36, 39, 67, 108",
+        "  hair of, 36, 63–64",
+        "  helmets of, 61, 62–63, 65",
+        "  horses and, 13, 34, 36, 45, 46–48, 50, 62, 65, 70",
+        "  rules of, 30, 31–33, 36, 97, 109",
+        "  teeth of, 64",
+        "  training of, 29, 33–35, 39, 42, 72",
+        "  translation of, 22",
+        "  weapons of, 45–57",
+        "Sawayama Castle, 93",
+        "shakuhachis, 86–88",
+        "shinobi, 78",
+        "shoguns, 16–19, 30, 74, 105, 108",
+        "shuriken, 99",
+        "smoke pots, 82",
+        "spears, 35, 48–50, 56, 62, 65, 66, 101",
+        "swords, 13, 33, 34, 42, 45, 50–54, 56, 62, 66, 72–73, 74, 101, 108, 109",
+        "tea ceremonies, 40–41, 109",
+        "teahouses, 40, 110",
+        "tessen, 56",
+        "throwing stars, 99",
+        "Tomoe Gozen, 74–75",
+        "waka, 39",
+        "wakizashi, 50",
+        "war fans, 56–57",
+        "women and girls, 33, 39, 74–75, 79, 92",
+        "yari, 48",
+        "Yoshioka clan, 72–73",
+        "yumi, 46–47"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 123,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p123.png"
+    },
+    {
+      "book_page": 124,
+      "printed_folio": null,
+      "chapter": "Photo Credits",
+      "page_type": "credits",
+      "headings": [
+        "*Photographs courtesy of:*"
+      ],
+      "body_paragraphs": [
+        "AFP/Getty Images (p. 63), © age fotostock Spain, S.L./Alamy cx (p. 109), Album/Art Resource, NY (p. 17), © Rossella Apostoli/Alamy (cover), De Agostini Picture Library/A. Dagli Orti/Bridgeman Images (p. 62), De Agostini Picture Library/A. Dagli Orti/Getty Images (p. 64), © Danita Delimont/Alamy (p. 40), © directphoto.bz/Alamy (p. 111), Fitzwilliam Museum, University of Cambridge, UK/Bridgeman Images (p. 49), © Heritage Image Partnership Ltd/Alamy (p. 61), © INTERFOTO/Alamy (p. 55), © Japan Art Collection (JAC)/Alamy (pp. 19, 75), JTB Photo/SuperStock (p. 88), © christian kober/Alamy (p. 32), © John Lander/Alamy (p. 86), © LCM NW/Alamy (p. 73), © Lebrecht/Lebrecht Music & Arts/CORBIS (p. 50), Mead Art Museum, Amherst College, MA/Gift of William Green/Bridgeman Images (p. 60), © Michael Maslan Historic Photographs/CORBIS (p. 87), Peter Newark Military Pictures/Bridgeman Images (pp. 46, 71), © Prisma Bildagentur AG/Alamy (p. 31), Arthur M. Sackler Gallery, Smithsonian Institution, USA/The Anne van Biema Collection/Bridgeman Images (p. 22), © Shade1012/Dreamstime (p. 97), © The Trustees of the British Museum. All rights reserved (pp. 24, 37, 39, 41, 47, 54, 68), V&A Images/The Art Archive at Art Resource, NY (p. 106)."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 124,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p124.png"
+    },
+    {
+      "book_page": 125,
+      "printed_folio": null,
+      "chapter": "Backmatter Advertisement",
+      "page_type": "promo",
+      "headings": [
+        "Don't miss",
+        "Magic Tree House® #5",
+        "*NIGHT OF THE NINJAS*"
+      ],
+      "body_paragraphs": [
+        "When the magic tree house whisks Jack and Annie to ancient Japan, they find themselves in the cave of a ninja master. Will they learn the secrets of the ninja? Or will the samurai warriors get them first?"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Black-and-white reproduction of the book cover for *Magic Tree House #5: Night of the Ninjas* by Mary Pope Osborne, showing a ninja warrior with Jack and Annie on either side and the banner '#1 NEW YORK TIMES BESTSELLING SERIES' at the bottom.",
+      "pdf_page": 125,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p125.png"
+    }
+  ]
+}
