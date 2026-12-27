@@ -1,5 +1,5 @@
 {
-  "total_scenes": 487,
+  "total_scenes": 502,
   "scenes": [
     {
       "scene_id": "s001",
@@ -193,8 +193,20 @@
       "image": "assets/scenes/s013.jpg"
     },
     {
-      "scene_id": "s014",
+      "scene_id": "s_p012",
       "index": 14,
+      "book_page": 12,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "text": "[Chapter 1 Opener] A silent ninja climbs a rope beside a stone castle wall while proud armored samurai gallop across the countryside beneath Mount Fuji.",
+      "characters": [],
+      "background": "",
+      "camera_angle": "wide_panoramic",
+      "camera_desc": "sweeping wide panoramic establishing shot",
+      "image": "assets/scenes/s_p012.jpg"
+    },
+    {
+      "scene_id": "s014",
+      "index": 15,
       "book_page": 13,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "If you had lived in Japan hundreds of years ago, you would have seen some amazing sights.",
@@ -208,7 +220,7 @@
     },
     {
       "scene_id": "s015",
-      "index": 15,
+      "index": 16,
       "book_page": 13,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Proud samurai warriors with razor-sharp swords glinting in the sun could have galloped by on their horses as you walked down a dusty country road.",
@@ -222,7 +234,7 @@
     },
     {
       "scene_id": "s016",
-      "index": 16,
+      "index": 17,
       "book_page": 13,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "And at night, on a narrow village street, maybe you would have spotted a silent ninja climbing up a wall.",
@@ -236,7 +248,7 @@
     },
     {
       "scene_id": "s017",
-      "index": 17,
+      "index": 18,
       "book_page": 13,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Who were these",
@@ -250,7 +262,7 @@
     },
     {
       "scene_id": "s018",
-      "index": 18,
+      "index": 19,
       "book_page": 14,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "people?",
@@ -264,7 +276,7 @@
     },
     {
       "scene_id": "s019",
-      "index": 19,
+      "index": 20,
       "book_page": 14,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "And why are they so important in Japanese history?",
@@ -278,7 +290,7 @@
     },
     {
       "scene_id": "s020",
-      "index": 20,
+      "index": 21,
       "book_page": 14,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Ninjas and samurai were some of the most famous fighters the world has ever known.",
@@ -293,7 +305,7 @@
     },
     {
       "scene_id": "s021",
-      "index": 21,
+      "index": 22,
       "book_page": 14,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "They lived in a time when noble Japanese families, or clans, often fought bloody wars for power and wealth.",
@@ -307,7 +319,7 @@
     },
     {
       "scene_id": "s022",
-      "index": 22,
+      "index": 23,
       "book_page": 14,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Samurai warriors led the clans’ armies into battle.",
@@ -321,7 +333,7 @@
     },
     {
       "scene_id": "s023",
-      "index": 23,
+      "index": 24,
       "book_page": 14,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Ninjas acted as spies, *assassins*, and explosives experts.",
@@ -335,7 +347,7 @@
     },
     {
       "scene_id": "s024",
-      "index": 24,
+      "index": 25,
       "book_page": 14,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Japan is a country made up of 6,852 islands, but people live on only 437 of them.",
@@ -349,7 +361,7 @@
     },
     {
       "scene_id": "s025",
-      "index": 25,
+      "index": 26,
       "book_page": 14,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "The island nation spreads out in a 1,500-mile arc in the Pacific Ocean.",
@@ -363,7 +375,7 @@
     },
     {
       "scene_id": "s026",
-      "index": 26,
+      "index": 27,
       "book_page": 14,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Volcanic mountains cover much of the land.",
@@ -377,7 +389,7 @@
     },
     {
       "scene_id": "s027",
-      "index": 27,
+      "index": 28,
       "book_page": 14,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Because of the mountains, there aren’t many places in Japan where",
@@ -391,7 +403,7 @@
     },
     {
       "scene_id": "s028",
-      "index": 28,
+      "index": 29,
       "book_page": 15,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "people can grow crops or live.",
@@ -405,7 +417,7 @@
     },
     {
       "scene_id": "s029",
-      "index": 29,
+      "index": 30,
       "book_page": 15,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "In the days of the samurai, people usually lived in small fishing or farming villages.",
@@ -419,7 +431,7 @@
     },
     {
       "scene_id": "s030",
-      "index": 30,
+      "index": 31,
       "book_page": 16,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Except for a few rich families, ancient Japanese people were poor.",
@@ -433,7 +445,7 @@
     },
     {
       "scene_id": "s031",
-      "index": 31,
+      "index": 32,
       "book_page": 16,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Owning land in a country without much of it meant power and wealth.",
@@ -447,7 +459,7 @@
     },
     {
       "scene_id": "s032",
-      "index": 32,
+      "index": 33,
       "book_page": 16,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "The more land people owned, the richer and more powerful they became.",
@@ -461,7 +473,7 @@
     },
     {
       "scene_id": "s033",
-      "index": 33,
+      "index": 34,
       "book_page": 16,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Wars between different clans over land and power sometimes lasted for many years.",
@@ -475,7 +487,7 @@
     },
     {
       "scene_id": "s034",
-      "index": 34,
+      "index": 35,
       "book_page": 16,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "For over twelve centuries, Japan has had an emperor.",
@@ -489,7 +501,7 @@
     },
     {
       "scene_id": "s035",
-      "index": 35,
+      "index": 36,
       "book_page": 16,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "During the age of the samurai, the emperor wasn’t often the true leader of the country.",
@@ -504,7 +516,7 @@
     },
     {
       "scene_id": "s036",
-      "index": 36,
+      "index": 37,
       "book_page": 16,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "He was a ruler in name only and had little power.",
@@ -518,7 +530,7 @@
     },
     {
       "scene_id": "s037",
-      "index": 37,
+      "index": 38,
       "book_page": 16,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "In his place, warriors called *shoguns* (SHOW-guns) ruled the land.",
@@ -532,7 +544,7 @@
     },
     {
       "scene_id": "s038",
-      "index": 38,
+      "index": 39,
       "book_page": 16,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Shoguns took power in the late 1100s.",
@@ -546,7 +558,7 @@
     },
     {
       "scene_id": "s039",
-      "index": 39,
+      "index": 40,
       "book_page": 16,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "By this time, the rule of the emperors",
@@ -560,7 +572,7 @@
     },
     {
       "scene_id": "s040",
-      "index": 40,
+      "index": 41,
       "book_page": 17,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "had grown weak.",
@@ -574,7 +586,7 @@
     },
     {
       "scene_id": "s041",
-      "index": 41,
+      "index": 42,
       "book_page": 17,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "As the emperors lost power, the military grew stronger.",
@@ -588,7 +600,7 @@
     },
     {
       "scene_id": "s042",
-      "index": 42,
+      "index": 43,
       "book_page": 17,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "In 1192, the emperor gave a samurai, Minamoto Yoritomo, the title of shogun, or general.",
@@ -603,7 +615,7 @@
     },
     {
       "scene_id": "s043",
-      "index": 43,
+      "index": 44,
       "book_page": 17,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "He asked him to run a separate warrior government.",
@@ -617,7 +629,7 @@
     },
     {
       "scene_id": "s044",
-      "index": 44,
+      "index": 45,
       "book_page": 17,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "The new shogun set up his headquarters far away from the emperor’s court in Kyoto.",
@@ -632,7 +644,7 @@
     },
     {
       "scene_id": "s045",
-      "index": 45,
+      "index": 46,
       "book_page": 18,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "For many of the next 700 years, shoguns were the most powerful leaders in Japan.",
@@ -646,7 +658,7 @@
     },
     {
       "scene_id": "s046",
-      "index": 46,
+      "index": 47,
       "book_page": 18,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "When a shogun died, his son became the next shogun.",
@@ -660,7 +672,7 @@
     },
     {
       "scene_id": "s047",
-      "index": 47,
+      "index": 48,
       "book_page": 19,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "While a shogun ran the government, samurai warlords called *daimyos* (DIME-yohz) ruled much of the countryside.",
@@ -675,7 +687,7 @@
     },
     {
       "scene_id": "s048",
-      "index": 48,
+      "index": 49,
       "book_page": 19,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Warlords were military leaders with large land holdings.",
@@ -689,7 +701,7 @@
     },
     {
       "scene_id": "s049",
-      "index": 49,
+      "index": 50,
       "book_page": 19,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Beginning in the 1300s, there were times when some daimyos had even more power than the shoguns.",
@@ -704,7 +716,7 @@
     },
     {
       "scene_id": "s050",
-      "index": 50,
+      "index": 51,
       "book_page": 19,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "The richest daimyos lived in hilltop castles or forts surrounded by villages and",
@@ -718,7 +730,7 @@
     },
     {
       "scene_id": "s051",
-      "index": 51,
+      "index": 52,
       "book_page": 20,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "farms.",
@@ -732,7 +744,7 @@
     },
     {
       "scene_id": "s052",
-      "index": 52,
+      "index": 53,
       "book_page": 20,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Down in the villages, merchants and craftsmen worked in their shops.",
@@ -746,7 +758,7 @@
     },
     {
       "scene_id": "s053",
-      "index": 53,
+      "index": 54,
       "book_page": 20,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Out in the fields, farmers grew rice, wheat, millet, and barley.",
@@ -760,7 +772,7 @@
     },
     {
       "scene_id": "s054",
-      "index": 54,
+      "index": 55,
       "book_page": 20,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "For use of the daimyo’s land, farmers gave him most of what they grew.",
@@ -775,7 +787,7 @@
     },
     {
       "scene_id": "s055",
-      "index": 55,
+      "index": 56,
       "book_page": 20,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Rice was a big part of everyone’s diet, and people often paid the daimyo with a *koku* of rice instead of money.",
@@ -789,7 +801,7 @@
     },
     {
       "scene_id": "s056",
-      "index": 56,
+      "index": 57,
       "book_page": 21,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "The practice of landowners letting farmers use their land in return for crops and loyalty is part of what is called the *feudal* (FYOO-dull) system.",
@@ -803,7 +815,7 @@
     },
     {
       "scene_id": "s057",
-      "index": 57,
+      "index": 58,
       "book_page": 21,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "The richest daimyos had their own armies.",
@@ -817,7 +829,7 @@
     },
     {
       "scene_id": "s058",
-      "index": 58,
+      "index": 59,
       "book_page": 21,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "High-ranking samurai served the daimyos by fighting for them.",
@@ -832,7 +844,7 @@
     },
     {
       "scene_id": "s059",
-      "index": 59,
+      "index": 60,
       "book_page": 21,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "For their work, the daimyos rewarded them with houses, land, and crops.",
@@ -846,7 +858,7 @@
     },
     {
       "scene_id": "s060",
-      "index": 60,
+      "index": 61,
       "book_page": 21,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "The most-trusted samurai got to live closest to the castle.",
@@ -860,7 +872,7 @@
     },
     {
       "scene_id": "s061",
-      "index": 61,
+      "index": 62,
       "book_page": 21,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Even though there were a lot of wars, at times there were long periods of peace.",
@@ -874,7 +886,7 @@
     },
     {
       "scene_id": "s062",
-      "index": 62,
+      "index": 63,
       "book_page": 21,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "When the samurai weren’t at war, they looked after their estates and enjoyed poetry, painting, drama, gardening, and music.",
@@ -887,8 +899,20 @@
       "image": "assets/scenes/s062.jpg"
     },
     {
+      "scene_id": "s_p022",
+      "index": 64,
+      "book_page": 22,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "text": "In Japanese, the word *samurai* originally meant *one who serves*.",
+      "characters": [],
+      "background": "",
+      "camera_angle": "low_angle_heroic",
+      "camera_desc": "dramatic low-angle heroic shot looking upward",
+      "image": "assets/scenes/s_p022.jpg"
+    },
+    {
       "scene_id": "s063",
-      "index": 63,
+      "index": 65,
       "book_page": 23,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Samurai were like knights in Europe who lived in the age of castles and kings.",
@@ -902,7 +926,7 @@
     },
     {
       "scene_id": "s064",
-      "index": 64,
+      "index": 66,
       "book_page": 23,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Like knights, they were devoted to their masters.",
@@ -916,7 +940,7 @@
     },
     {
       "scene_id": "s065",
-      "index": 65,
+      "index": 67,
       "book_page": 23,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "And like the knights, they vowed to fight and die for them.",
@@ -930,7 +954,7 @@
     },
     {
       "scene_id": "s066",
-      "index": 66,
+      "index": 68,
       "book_page": 23,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "By the 1400s, ninjas had become secret fighters for the daimyos.",
@@ -945,7 +969,7 @@
     },
     {
       "scene_id": "s067",
-      "index": 67,
+      "index": 69,
       "book_page": 23,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Most ninjas came from farms and villages in the mountains.",
@@ -959,7 +983,7 @@
     },
     {
       "scene_id": "s068",
-      "index": 68,
+      "index": 70,
       "book_page": 23,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Daimyos hired them to spy on their enemies.",
@@ -974,7 +998,7 @@
     },
     {
       "scene_id": "s069",
-      "index": 69,
+      "index": 71,
       "book_page": 23,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "They also used them as weapons and explosives experts.",
@@ -988,7 +1012,7 @@
     },
     {
       "scene_id": "s070",
-      "index": 70,
+      "index": 72,
       "book_page": 23,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Ninjas were skilled at getting into places without being seen or heard.",
@@ -1002,7 +1026,7 @@
     },
     {
       "scene_id": "s071",
-      "index": 71,
+      "index": 73,
       "book_page": 23,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "They often sneaked out at night while people were sleeping to steal food and weapons or set fires.",
@@ -1016,7 +1040,7 @@
     },
     {
       "scene_id": "s072",
-      "index": 72,
+      "index": 74,
       "book_page": 23,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Ninjas didn’t wear black clothes like",
@@ -1030,7 +1054,7 @@
     },
     {
       "scene_id": "s073",
-      "index": 73,
+      "index": 75,
       "book_page": 24,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "you see in movies or books.",
@@ -1044,7 +1068,7 @@
     },
     {
       "scene_id": "s074",
-      "index": 74,
+      "index": 76,
       "book_page": 24,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "In order not to stand out, they dressed like simple farmers or wore disguises.",
@@ -1058,7 +1082,7 @@
     },
     {
       "scene_id": "s075",
-      "index": 75,
+      "index": 77,
       "book_page": 24,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Even though ninjas wore regular clothes, Japanese art sometimes shows them in dark clothes to give people the idea that they were hard to see.",
@@ -1072,7 +1096,7 @@
     },
     {
       "scene_id": "s076",
-      "index": 76,
+      "index": 78,
       "book_page": 24,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "That image remains a popular one today.",
@@ -1086,7 +1110,7 @@
     },
     {
       "scene_id": "s077",
-      "index": 77,
+      "index": 79,
       "book_page": 25,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "The age of the samurai and ninjas is a famous chapter in the story of Japan that lasted about 400 years.",
@@ -1101,7 +1125,7 @@
     },
     {
       "scene_id": "s078",
-      "index": 78,
+      "index": 80,
       "book_page": 25,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "It was a time when some farmers left their fields to practice *ninjutsu*, the art of secret warfare.",
@@ -1115,7 +1139,7 @@
     },
     {
       "scene_id": "s079",
-      "index": 79,
+      "index": 81,
       "book_page": 25,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "It was a time when samurai warriors were willing to die in hand-to-hand combat for the lords they served.",
@@ -1130,7 +1154,7 @@
     },
     {
       "scene_id": "s080",
-      "index": 80,
+      "index": 82,
       "book_page": 26,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Himeji Castle is a hilltop castle built in 1326 and enlarged in 1600.",
@@ -1144,7 +1168,7 @@
     },
     {
       "scene_id": "s081",
-      "index": 81,
+      "index": 83,
       "book_page": 26,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "It’s called the White Heron because its white walls and peaked roofs make it look like a watchful bird.",
@@ -1158,7 +1182,7 @@
     },
     {
       "scene_id": "s082",
-      "index": 82,
+      "index": 84,
       "book_page": 26,
       "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
       "text": "Over 3,000 samurai served their lord at this castle.",
@@ -1172,8 +1196,32 @@
       "image": "assets/scenes/s082.jpg"
     },
     {
+      "scene_id": "s_p027",
+      "index": 85,
+      "book_page": 27,
+      "chapter": "Chapter 1: Ninjas and Samurai in Ancient Japan",
+      "text": "[Himeji Castle Architecture] Soaring white walls, curved dark roof tiles with decorative fish finials, loopholes, stone drops, and massive sloped stone foundations.",
+      "characters": [],
+      "background": "",
+      "camera_angle": "low_angle_heroic",
+      "camera_desc": "dramatic low-angle architectural shot",
+      "image": "assets/scenes/s_p027.jpg"
+    },
+    {
+      "scene_id": "s_p028",
+      "index": 86,
+      "book_page": 28,
+      "chapter": "2. The Life of a Samurai",
+      "text": "[Chapter 2 Opener] Inside a traditional samurai home with tatami mats and shoji screens, a samurai father, wife, and young son share a formal family meal.",
+      "characters": [],
+      "background": "",
+      "camera_angle": "medium_three_quarter",
+      "camera_desc": "cinematic medium three-quarter interior shot",
+      "image": "assets/scenes/s_p028.jpg"
+    },
+    {
       "scene_id": "s083",
-      "index": 83,
+      "index": 87,
       "book_page": 29,
       "chapter": "2. The Life of a Samurai",
       "text": "To be a samurai, you had to be born into a samurai family.",
@@ -1187,7 +1235,7 @@
     },
     {
       "scene_id": "s084",
-      "index": 84,
+      "index": 88,
       "book_page": 29,
       "chapter": "2. The Life of a Samurai",
       "text": "Warfare was a samurai's life, so samurai boys began military training when they were very young.",
@@ -1202,7 +1250,7 @@
     },
     {
       "scene_id": "s085",
-      "index": 85,
+      "index": 89,
       "book_page": 29,
       "chapter": "2. The Life of a Samurai",
       "text": "Since the fighting was so brutal, they needed all the skills they could get to survive.",
@@ -1216,7 +1264,7 @@
     },
     {
       "scene_id": "s086",
-      "index": 86,
+      "index": 90,
       "book_page": 29,
       "chapter": "2. The Life of a Samurai",
       "text": "Samurai generals and their armies attacked villages, burned down castles, and killed thousands of people.",
@@ -1230,7 +1278,7 @@
     },
     {
       "scene_id": "s087",
-      "index": 87,
+      "index": 91,
       "book_page": 29,
       "chapter": "2. The Life of a Samurai",
       "text": "Much of the fighting was violent hand-to-hand combat.",
@@ -1244,7 +1292,7 @@
     },
     {
       "scene_id": "s088",
-      "index": 88,
+      "index": 92,
       "book_page": 30,
       "chapter": "2. The Life of a Samurai",
       "text": "It was important for a warrior to live and die with honor.",
@@ -1258,7 +1306,7 @@
     },
     {
       "scene_id": "s089",
-      "index": 89,
+      "index": 93,
       "book_page": 30,
       "chapter": "2. The Life of a Samurai",
       "text": "The code of the samurai later came to be called *bushido*, or *the way of the warrior*.",
@@ -1272,7 +1320,7 @@
     },
     {
       "scene_id": "s090",
-      "index": 90,
+      "index": 94,
       "book_page": 30,
       "chapter": "2. The Life of a Samurai",
       "text": "The word *bushi* means *warrior*.",
@@ -1286,7 +1334,7 @@
     },
     {
       "scene_id": "s091",
-      "index": 91,
+      "index": 95,
       "book_page": 30,
       "chapter": "2. The Life of a Samurai",
       "text": "Strict rules guided every moment of a samurai's day.",
@@ -1300,7 +1348,7 @@
     },
     {
       "scene_id": "s092",
-      "index": 92,
+      "index": 96,
       "book_page": 30,
       "chapter": "2. The Life of a Samurai",
       "text": "Some were simple.",
@@ -1314,7 +1362,7 @@
     },
     {
       "scene_id": "s093",
-      "index": 93,
+      "index": 97,
       "book_page": 30,
       "chapter": "2. The Life of a Samurai",
       "text": "Samurai were expected to get up early, dress neatly, never complain, and have perfect manners.",
@@ -1328,7 +1376,7 @@
     },
     {
       "scene_id": "s094",
-      "index": 94,
+      "index": 98,
       "book_page": 30,
       "chapter": "2. The Life of a Samurai",
       "text": "Higher-class warriors also had to learn to read, write, and enjoy the arts.",
@@ -1342,7 +1390,7 @@
     },
     {
       "scene_id": "s095",
-      "index": 95,
+      "index": 99,
       "book_page": 30,
       "chapter": "2. The Life of a Samurai",
       "text": "A samurai's loyalty to his daimyo or shogun was key.",
@@ -1357,7 +1405,7 @@
     },
     {
       "scene_id": "s096",
-      "index": 96,
+      "index": 100,
       "book_page": 30,
       "chapter": "2. The Life of a Samurai",
       "text": "He had to put his lord above everyone, including his family and himself.",
@@ -1371,7 +1419,7 @@
     },
     {
       "scene_id": "s097",
-      "index": 97,
+      "index": 101,
       "book_page": 30,
       "chapter": "2. The Life of a Samurai",
       "text": "The code of bushido prepared samurai to die without fear.",
@@ -1385,7 +1433,7 @@
     },
     {
       "scene_id": "s098",
-      "index": 98,
+      "index": 102,
       "book_page": 30,
       "chapter": "2. The Life of a Samurai",
       "text": "For them a death in battle was the best death of all.",
@@ -1399,7 +1447,7 @@
     },
     {
       "scene_id": "s099",
-      "index": 99,
+      "index": 103,
       "book_page": 31,
       "chapter": "2. The Life of a Samurai",
       "text": "Everyone in a samurai family followed strict rules.",
@@ -1413,7 +1461,7 @@
     },
     {
       "scene_id": "s100",
-      "index": 100,
+      "index": 104,
       "book_page": 31,
       "chapter": "2. The Life of a Samurai",
       "text": "Fathers were the heads of the house.",
@@ -1427,7 +1475,7 @@
     },
     {
       "scene_id": "s101",
-      "index": 101,
+      "index": 105,
       "book_page": 32,
       "chapter": "2. The Life of a Samurai",
       "text": "They taught their children to obey and respect them and all the other adults in the family.",
@@ -1441,7 +1489,7 @@
     },
     {
       "scene_id": "s102",
-      "index": 102,
+      "index": 106,
       "book_page": 33,
       "chapter": "2. The Life of a Samurai",
       "text": "Japanese children had to bow when they greeted adults.",
@@ -1455,7 +1503,7 @@
     },
     {
       "scene_id": "s103",
-      "index": 103,
+      "index": 107,
       "book_page": 33,
       "chapter": "2. The Life of a Samurai",
       "text": "Today, many still do.",
@@ -1469,7 +1517,7 @@
     },
     {
       "scene_id": "s104",
-      "index": 104,
+      "index": 108,
       "book_page": 33,
       "chapter": "2. The Life of a Samurai",
       "text": "Wives of the samurai played an important part in the samurai way of life.",
@@ -1484,7 +1532,7 @@
     },
     {
       "scene_id": "s105",
-      "index": 105,
+      "index": 109,
       "book_page": 33,
       "chapter": "2. The Life of a Samurai",
       "text": "They took care of the family when the men were away and were ready to defend their family if anyone attacked the house.",
@@ -1498,7 +1546,7 @@
     },
     {
       "scene_id": "s106",
-      "index": 106,
+      "index": 110,
       "book_page": 33,
       "chapter": "2. The Life of a Samurai",
       "text": "Samurai mothers were proudest of their sons and daughters when they were brave.",
@@ -1513,7 +1561,7 @@
     },
     {
       "scene_id": "s107",
-      "index": 107,
+      "index": 111,
       "book_page": 33,
       "chapter": "2. The Life of a Samurai",
       "text": "Samurai kids learned self-control and manners at a very early age.",
@@ -1528,7 +1576,7 @@
     },
     {
       "scene_id": "s108",
-      "index": 108,
+      "index": 112,
       "book_page": 33,
       "chapter": "2. The Life of a Samurai",
       "text": "They weren't allowed to whine or cry.",
@@ -1542,7 +1590,7 @@
     },
     {
       "scene_id": "s109",
-      "index": 109,
+      "index": 113,
       "book_page": 33,
       "chapter": "2. The Life of a Samurai",
       "text": "They even had to treat their brothers and sisters with respect!",
@@ -1556,7 +1604,7 @@
     },
     {
       "scene_id": "s110",
-      "index": 110,
+      "index": 114,
       "book_page": 33,
       "chapter": "2. The Life of a Samurai",
       "text": "Before they were five, samurai boys and girls practiced play fighting with wooden swords.",
@@ -1571,7 +1619,7 @@
     },
     {
       "scene_id": "s111",
-      "index": 111,
+      "index": 115,
       "book_page": 33,
       "chapter": "2. The Life of a Samurai",
       "text": "Girls learned basic sword fighting, or *kendo*, not for war but to protect their homes.",
@@ -1586,7 +1634,7 @@
     },
     {
       "scene_id": "s112",
-      "index": 112,
+      "index": 116,
       "book_page": 34,
       "chapter": "2. The Life of a Samurai",
       "text": "When boys were around the age of five, their fathers sent them away to study with",
@@ -1600,7 +1648,7 @@
     },
     {
       "scene_id": "s113",
-      "index": 113,
+      "index": 117,
       "book_page": 35,
       "chapter": "2. The Life of a Samurai",
       "text": "expert teachers to learn the fighting skills they would need.",
@@ -1614,7 +1662,7 @@
     },
     {
       "scene_id": "s114",
-      "index": 114,
+      "index": 118,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "Hojo Soun was a samurai who lived over 500 years ago.",
@@ -1629,7 +1677,7 @@
     },
     {
       "scene_id": "s115",
-      "index": 115,
+      "index": 119,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "Like other samurai fathers, he had rules for his house.",
@@ -1643,7 +1691,7 @@
     },
     {
       "scene_id": "s116",
-      "index": 116,
+      "index": 120,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "Here are some of them:",
@@ -1657,7 +1705,7 @@
     },
     {
       "scene_id": "s117",
-      "index": 117,
+      "index": 121,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "1.",
@@ -1671,7 +1719,7 @@
     },
     {
       "scene_id": "s118",
-      "index": 118,
+      "index": 122,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "Go to sleep early and wake up early.",
@@ -1685,7 +1733,7 @@
     },
     {
       "scene_id": "s119",
-      "index": 119,
+      "index": 123,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "2.",
@@ -1699,7 +1747,7 @@
     },
     {
       "scene_id": "s120",
-      "index": 120,
+      "index": 124,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "Wash in the morning.",
@@ -1713,7 +1761,7 @@
     },
     {
       "scene_id": "s121",
-      "index": 121,
+      "index": 125,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "Don't make a lot of noise, and don't waste water!",
@@ -1727,7 +1775,7 @@
     },
     {
       "scene_id": "s122",
-      "index": 122,
+      "index": 126,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "3.",
@@ -1741,7 +1789,7 @@
     },
     {
       "scene_id": "s123",
-      "index": 123,
+      "index": 127,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "Show respect to all adults.",
@@ -1755,7 +1803,7 @@
     },
     {
       "scene_id": "s124",
-      "index": 124,
+      "index": 128,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "4.",
@@ -1769,7 +1817,7 @@
     },
     {
       "scene_id": "s125",
-      "index": 125,
+      "index": 129,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "Practice reading, writing, poetry, and horseback riding.",
@@ -1783,7 +1831,7 @@
     },
     {
       "scene_id": "s126",
-      "index": 126,
+      "index": 130,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "5.",
@@ -1797,7 +1845,7 @@
     },
     {
       "scene_id": "s127",
-      "index": 127,
+      "index": 131,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "Dress neatly, and fix your hair as soon as you get up. (You never know who's coming to visit.)",
@@ -1811,7 +1859,7 @@
     },
     {
       "scene_id": "s128",
-      "index": 128,
+      "index": 132,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "6.",
@@ -1825,7 +1873,7 @@
     },
     {
       "scene_id": "s129",
-      "index": 129,
+      "index": 133,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "Tell the truth, and clean up your room!",
@@ -1839,7 +1887,7 @@
     },
     {
       "scene_id": "s130",
-      "index": 130,
+      "index": 134,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "Samurai boys and sometimes girls learned to read and write.",
@@ -1854,7 +1902,7 @@
     },
     {
       "scene_id": "s131",
-      "index": 131,
+      "index": 135,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "This wasn't easy!",
@@ -1868,7 +1916,7 @@
     },
     {
       "scene_id": "s132",
-      "index": 132,
+      "index": 136,
       "book_page": 36,
       "chapter": "2. The Life of a Samurai",
       "text": "Japanese writing came from the Chinese script.",
@@ -1882,7 +1930,7 @@
     },
     {
       "scene_id": "s133",
-      "index": 133,
+      "index": 137,
       "book_page": 37,
       "chapter": "2. The Life of a Samurai",
       "text": "The Japanese also have their own letters that are simpler versions of Chinese characters, or symbols.",
@@ -1896,7 +1944,7 @@
     },
     {
       "scene_id": "s134",
-      "index": 134,
+      "index": 138,
       "book_page": 38,
       "chapter": "2. The Life of a Samurai",
       "text": "In order to read Japanese, students must memorize hundreds and hundreds of different characters.",
@@ -1910,7 +1958,7 @@
     },
     {
       "scene_id": "s135",
-      "index": 135,
+      "index": 139,
       "book_page": 39,
       "chapter": "2. The Life of a Samurai",
       "text": "Samurai students spent many hours practicing with brushes dipped in ink.",
@@ -1925,7 +1973,7 @@
     },
     {
       "scene_id": "s136",
-      "index": 136,
+      "index": 140,
       "book_page": 39,
       "chapter": "2. The Life of a Samurai",
       "text": "Even when they grew up, samurai practiced the art of writing beautifully.",
@@ -1939,7 +1987,7 @@
     },
     {
       "scene_id": "s137",
-      "index": 137,
+      "index": 141,
       "book_page": 39,
       "chapter": "2. The Life of a Samurai",
       "text": "They worked on it all their lives.",
@@ -1953,7 +2001,7 @@
     },
     {
       "scene_id": "s138",
-      "index": 138,
+      "index": 142,
       "book_page": 39,
       "chapter": "2. The Life of a Samurai",
       "text": "Samurai children and adults read a lot of poetry, especially short poems called *waka* and *haiku*.",
@@ -1968,7 +2016,7 @@
     },
     {
       "scene_id": "s139",
-      "index": 139,
+      "index": 143,
       "book_page": 39,
       "chapter": "2. The Life of a Samurai",
       "text": "Men and women often wrote their own poems and had contests to choose the best.",
@@ -1982,7 +2030,7 @@
     },
     {
       "scene_id": "s140",
-      "index": 140,
+      "index": 144,
       "book_page": 39,
       "chapter": "2. The Life of a Samurai",
       "text": "Here is a haiku by the famous poet Basho, who came from a samurai family.",
@@ -1997,7 +2045,7 @@
     },
     {
       "scene_id": "s141",
-      "index": 141,
+      "index": 145,
       "book_page": 39,
       "chapter": "2. The Life of a Samurai",
       "text": "*An old pond:* *a frog jumps in—* *the sound of water.*",
@@ -2012,7 +2060,7 @@
     },
     {
       "scene_id": "s142",
-      "index": 142,
+      "index": 146,
       "book_page": 40,
       "chapter": "2. The Life of a Samurai",
       "text": "Samurai sometimes invited friends for tea ceremonies in their gardens.",
@@ -2026,7 +2074,7 @@
     },
     {
       "scene_id": "s143",
-      "index": 143,
+      "index": 147,
       "book_page": 40,
       "chapter": "2. The Life of a Samurai",
       "text": "They sat on straw mats in a simple hut.",
@@ -2040,7 +2088,7 @@
     },
     {
       "scene_id": "s144",
-      "index": 144,
+      "index": 148,
       "book_page": 40,
       "chapter": "2. The Life of a Samurai",
       "text": "The",
@@ -2054,7 +2102,7 @@
     },
     {
       "scene_id": "s145",
-      "index": 145,
+      "index": 149,
       "book_page": 41,
       "chapter": "2. The Life of a Samurai",
       "text": "tea ceremony was a time to feel peaceful, away from the cares of the world.",
@@ -2068,7 +2116,7 @@
     },
     {
       "scene_id": "s146",
-      "index": 146,
+      "index": 150,
       "book_page": 41,
       "chapter": "2. The Life of a Samurai",
       "text": "Learning the ceremony took years of study with a tea master.",
@@ -2082,7 +2130,7 @@
     },
     {
       "scene_id": "s147",
-      "index": 147,
+      "index": 151,
       "book_page": 41,
       "chapter": "2. The Life of a Samurai",
       "text": "Every movement had a purpose and had to be done very, very slowly.",
@@ -2096,7 +2144,7 @@
     },
     {
       "scene_id": "s148",
-      "index": 148,
+      "index": 152,
       "book_page": 41,
       "chapter": "2. The Life of a Samurai",
       "text": "First the host prepared a special green tea in a bowl.",
@@ -2110,7 +2158,7 @@
     },
     {
       "scene_id": "s149",
-      "index": 149,
+      "index": 153,
       "book_page": 41,
       "chapter": "2. The Life of a Samurai",
       "text": "Each guest bowed before taking just three sips.",
@@ -2124,7 +2172,7 @@
     },
     {
       "scene_id": "s150",
-      "index": 150,
+      "index": 154,
       "book_page": 41,
       "chapter": "2. The Life of a Samurai",
       "text": "Then they wiped the tea bowl off and passed it on.",
@@ -2138,7 +2186,7 @@
     },
     {
       "scene_id": "s151",
-      "index": 151,
+      "index": 155,
       "book_page": 41,
       "chapter": "2. The Life of a Samurai",
       "text": "During the ceremony, there was little talking.",
@@ -2152,7 +2200,7 @@
     },
     {
       "scene_id": "s152",
-      "index": 152,
+      "index": 156,
       "book_page": 41,
       "chapter": "2. The Life of a Samurai",
       "text": "Everything and everyone was very calm.",
@@ -2166,7 +2214,7 @@
     },
     {
       "scene_id": "s153",
-      "index": 153,
+      "index": 157,
       "book_page": 42,
       "chapter": "2. The Life of a Samurai",
       "text": "Samurai teachers tested their students so they would be ready for the harsh life of a warrior.",
@@ -2181,7 +2229,7 @@
     },
     {
       "scene_id": "s154",
-      "index": 154,
+      "index": 158,
       "book_page": 42,
       "chapter": "2. The Life of a Samurai",
       "text": "To force them to be alert at all times, their sword masters surprised them by whacking them with the back of their swords if they looked too relaxed.",
@@ -2196,7 +2244,7 @@
     },
     {
       "scene_id": "s155",
-      "index": 155,
+      "index": 159,
       "book_page": 42,
       "chapter": "2. The Life of a Samurai",
       "text": "Samurai were always supposed to be able to defend themselves with very little warning.",
@@ -2210,7 +2258,7 @@
     },
     {
       "scene_id": "s156",
-      "index": 156,
+      "index": 160,
       "book_page": 42,
       "chapter": "2. The Life of a Samurai",
       "text": "A student might have been ordered to walk miles barefoot in the snow or sit for a long time under a freezing waterfall.",
@@ -2224,7 +2272,7 @@
     },
     {
       "scene_id": "s157",
-      "index": 157,
+      "index": 161,
       "book_page": 42,
       "chapter": "2. The Life of a Samurai",
       "text": "He also had to go days without eating or sleeping.",
@@ -2238,7 +2286,7 @@
     },
     {
       "scene_id": "s158",
-      "index": 158,
+      "index": 162,
       "book_page": 42,
       "chapter": "2. The Life of a Samurai",
       "text": "It wasn't easy being a samurai!",
@@ -2251,8 +2299,32 @@
       "image": "assets/scenes/s158.jpg"
     },
     {
+      "scene_id": "s_p043",
+      "index": 163,
+      "book_page": 43,
+      "chapter": "2. The Life of a Samurai",
+      "text": "[Tests of Strength] Meditating calmly beneath a freezing mountain waterfall to build endurance and warrior self-control.",
+      "characters": [],
+      "background": "",
+      "camera_angle": "high_angle_overhead",
+      "camera_desc": "elevated high-angle shot looking down",
+      "image": "assets/scenes/s_p043.jpg"
+    },
+    {
+      "scene_id": "s_p044",
+      "index": 164,
+      "book_page": 44,
+      "chapter": "3. Weapons",
+      "text": "[Chapter 3 Opener] Three armored Sengoku samurai warriors standing ready with an asymmetric yumi longbow, katana sword, and long yari spear.",
+      "characters": [],
+      "background": "",
+      "camera_angle": "low_angle_heroic",
+      "camera_desc": "dramatic low-angle heroic shot looking upward",
+      "image": "assets/scenes/s_p044.jpg"
+    },
+    {
       "scene_id": "s159",
-      "index": 159,
+      "index": 165,
       "book_page": 45,
       "chapter": "3. Weapons",
       "text": "Samurai were experts at fighting on horseback and on the ground.",
@@ -2266,7 +2338,7 @@
     },
     {
       "scene_id": "s160",
-      "index": 160,
+      "index": 166,
       "book_page": 45,
       "chapter": "3. Weapons",
       "text": "To do this well, they needed different kinds of weapons.",
@@ -2280,7 +2352,7 @@
     },
     {
       "scene_id": "s161",
-      "index": 161,
+      "index": 167,
       "book_page": 45,
       "chapter": "3. Weapons",
       "text": "Early samurai used mainly bows and arrows.",
@@ -2294,7 +2366,7 @@
     },
     {
       "scene_id": "s162",
-      "index": 162,
+      "index": 168,
       "book_page": 45,
       "chapter": "3. Weapons",
       "text": "By the eleventh century, the samurai had become experts with swords.",
@@ -2308,7 +2380,7 @@
     },
     {
       "scene_id": "s163",
-      "index": 163,
+      "index": 169,
       "book_page": 45,
       "chapter": "3. Weapons",
       "text": "In fact, they were probably the greatest swordsmen of all time!",
@@ -2322,7 +2394,7 @@
     },
     {
       "scene_id": "s164",
-      "index": 164,
+      "index": 170,
       "book_page": 45,
       "chapter": "3. Weapons",
       "text": "Several hundred years later, they added cannons and guns.",
@@ -2336,7 +2408,7 @@
     },
     {
       "scene_id": "s165",
-      "index": 165,
+      "index": 171,
       "book_page": 46,
       "chapter": "3. Weapons",
       "text": "Warriors shot their arrows with the *yumi*, or longbow.",
@@ -2350,7 +2422,7 @@
     },
     {
       "scene_id": "s166",
-      "index": 166,
+      "index": 172,
       "book_page": 46,
       "chapter": "3. Weapons",
       "text": "They fired them from the back of galloping horses or on foot.",
@@ -2364,7 +2436,7 @@
     },
     {
       "scene_id": "s167",
-      "index": 167,
+      "index": 173,
       "book_page": 46,
       "chapter": "3. Weapons",
       "text": "Their bows were made of bamboo or wood.",
@@ -2378,7 +2450,7 @@
     },
     {
       "scene_id": "s168",
-      "index": 168,
+      "index": 174,
       "book_page": 46,
       "chapter": "3. Weapons",
       "text": "It took a lot of strength to use a yumi, but the samurai could usually aim and hit their target from about 150 feet away.",
@@ -2392,7 +2464,7 @@
     },
     {
       "scene_id": "s169",
-      "index": 169,
+      "index": 175,
       "book_page": 47,
       "chapter": "3. Weapons",
       "text": "A samurai had to practice for years before he could shoot well from the back of a galloping horse.",
@@ -2406,7 +2478,7 @@
     },
     {
       "scene_id": "s170",
-      "index": 170,
+      "index": 176,
       "book_page": 47,
       "chapter": "3. Weapons",
       "text": "He had to drop his horse's reins and grab one arrow after",
@@ -2420,7 +2492,7 @@
     },
     {
       "scene_id": "s171",
-      "index": 171,
+      "index": 177,
       "book_page": 48,
       "chapter": "3. Weapons",
       "text": "another from his quiver.",
@@ -2434,7 +2506,7 @@
     },
     {
       "scene_id": "s172",
-      "index": 172,
+      "index": 178,
       "book_page": 48,
       "chapter": "3. Weapons",
       "text": "He brought the bow up to his ear and fired off the arrows with deadly aim.",
@@ -2448,7 +2520,7 @@
     },
     {
       "scene_id": "s173",
-      "index": 173,
+      "index": 179,
       "book_page": 48,
       "chapter": "3. Weapons",
       "text": "There were many kinds of arrows.",
@@ -2462,7 +2534,7 @@
     },
     {
       "scene_id": "s174",
-      "index": 174,
+      "index": 180,
       "book_page": 48,
       "chapter": "3. Weapons",
       "text": "Before a battle, soldiers sent out signal arrows that sounded like whistles.",
@@ -2477,7 +2549,7 @@
     },
     {
       "scene_id": "s175",
-      "index": 175,
+      "index": 181,
       "book_page": 48,
       "chapter": "3. Weapons",
       "text": "They used them to send messages or to alert the enemy that it was time for the battle to begin.",
@@ -2491,7 +2563,7 @@
     },
     {
       "scene_id": "s176",
-      "index": 176,
+      "index": 182,
       "book_page": 48,
       "chapter": "3. Weapons",
       "text": "There were also arrows shaped like open scissors to cut through armor.",
@@ -2505,7 +2577,7 @@
     },
     {
       "scene_id": "s177",
-      "index": 177,
+      "index": 183,
       "book_page": 48,
       "chapter": "3. Weapons",
       "text": "Other arrows sent balls of fire into the air.",
@@ -2519,7 +2591,7 @@
     },
     {
       "scene_id": "s178",
-      "index": 178,
+      "index": 184,
       "book_page": 48,
       "chapter": "3. Weapons",
       "text": "The most deadly arrows had hooks or barbs on the end of them.",
@@ -2533,7 +2605,7 @@
     },
     {
       "scene_id": "s179",
-      "index": 179,
+      "index": 185,
       "book_page": 48,
       "chapter": "3. Weapons",
       "text": "Spears, or *yari*, were other important weapons.",
@@ -2547,7 +2619,7 @@
     },
     {
       "scene_id": "s180",
-      "index": 180,
+      "index": 186,
       "book_page": 48,
       "chapter": "3. Weapons",
       "text": "Some were short for close-up fighting.",
@@ -2561,7 +2633,7 @@
     },
     {
       "scene_id": "s181",
-      "index": 181,
+      "index": 187,
       "book_page": 48,
       "chapter": "3. Weapons",
       "text": "Others were long for fighting at a distance.",
@@ -2575,7 +2647,7 @@
     },
     {
       "scene_id": "s182",
-      "index": 182,
+      "index": 188,
       "book_page": 48,
       "chapter": "3. Weapons",
       "text": "Samurai charged the enemy with",
@@ -2589,7 +2661,7 @@
     },
     {
       "scene_id": "s183",
-      "index": 183,
+      "index": 189,
       "book_page": 49,
       "chapter": "3. Weapons",
       "text": "their spears.",
@@ -2603,7 +2675,7 @@
     },
     {
       "scene_id": "s184",
-      "index": 184,
+      "index": 190,
       "book_page": 49,
       "chapter": "3. Weapons",
       "text": "If the enemy attacked, they formed a wall of spears for protection.",
@@ -2617,7 +2689,7 @@
     },
     {
       "scene_id": "s185",
-      "index": 185,
+      "index": 191,
       "book_page": 49,
       "chapter": "3. Weapons",
       "text": "Their spears had flat blades that could be between six inches and three feet long.",
@@ -2631,7 +2703,7 @@
     },
     {
       "scene_id": "s186",
-      "index": 186,
+      "index": 192,
       "book_page": 49,
       "chapter": "3. Weapons",
       "text": "Some spears had such long wooden handles that a samurai on the ground could",
@@ -2645,7 +2717,7 @@
     },
     {
       "scene_id": "s187",
-      "index": 187,
+      "index": 193,
       "book_page": 50,
       "chapter": "3. Weapons",
       "text": "bring down a soldier on horseback from twenty feet away!",
@@ -2659,7 +2731,7 @@
     },
     {
       "scene_id": "s188",
-      "index": 188,
+      "index": 194,
       "book_page": 50,
       "chapter": "3. Weapons",
       "text": "Samurai used swords along with the bow and arrow.",
@@ -2673,7 +2745,7 @@
     },
     {
       "scene_id": "s189",
-      "index": 189,
+      "index": 195,
       "book_page": 50,
       "chapter": "3. Weapons",
       "text": "Eventually it became the custom to always carry two swords.",
@@ -2687,7 +2759,7 @@
     },
     {
       "scene_id": "s190",
-      "index": 190,
+      "index": 196,
       "book_page": 50,
       "chapter": "3. Weapons",
       "text": "The most deadly sword was the longer one, called the *katana*.",
@@ -2701,7 +2773,7 @@
     },
     {
       "scene_id": "s191",
-      "index": 191,
+      "index": 197,
       "book_page": 50,
       "chapter": "3. Weapons",
       "text": "The smaller was the *wakizashi*.",
@@ -2715,7 +2787,7 @@
     },
     {
       "scene_id": "s192",
-      "index": 192,
+      "index": 198,
       "book_page": 51,
       "chapter": "3. Weapons",
       "text": "Samurai were the only people allowed to have these swords.",
@@ -2729,7 +2801,7 @@
     },
     {
       "scene_id": "s193",
-      "index": 193,
+      "index": 199,
       "book_page": 51,
       "chapter": "3. Weapons",
       "text": "A samurai thought it was an insult when someone touched his sword without asking permission.",
@@ -2743,7 +2815,7 @@
     },
     {
       "scene_id": "s194",
-      "index": 194,
+      "index": 200,
       "book_page": 51,
       "chapter": "3. Weapons",
       "text": "If he got really mad, he might even kill that person on the spot!",
@@ -2757,7 +2829,7 @@
     },
     {
       "scene_id": "s195",
-      "index": 195,
+      "index": 201,
       "book_page": 51,
       "chapter": "3. Weapons",
       "text": "A sword was not just a weapon to a samurai.",
@@ -2771,7 +2843,7 @@
     },
     {
       "scene_id": "s196",
-      "index": 196,
+      "index": 202,
       "book_page": 51,
       "chapter": "3. Weapons",
       "text": "It was a magical symbol of all that he stood for.",
@@ -2785,7 +2857,7 @@
     },
     {
       "scene_id": "s197",
-      "index": 197,
+      "index": 203,
       "book_page": 51,
       "chapter": "3. Weapons",
       "text": "Some even believed that their souls lived in their swords.",
@@ -2799,7 +2871,7 @@
     },
     {
       "scene_id": "s198",
-      "index": 198,
+      "index": 204,
       "book_page": 51,
       "chapter": "3. Weapons",
       "text": "Losing a sword was a terrible thing.",
@@ -2813,7 +2885,7 @@
     },
     {
       "scene_id": "s199",
-      "index": 199,
+      "index": 205,
       "book_page": 51,
       "chapter": "3. Weapons",
       "text": "When a samurai boy was born, a small sword was placed in his room.",
@@ -2828,7 +2900,7 @@
     },
     {
       "scene_id": "s200",
-      "index": 200,
+      "index": 206,
       "book_page": 51,
       "chapter": "3. Weapons",
       "text": "He got his first real sword when he was about thirteen.",
@@ -2842,7 +2914,7 @@
     },
     {
       "scene_id": "s201",
-      "index": 201,
+      "index": 207,
       "book_page": 51,
       "chapter": "3. Weapons",
       "text": "During his life, he slept with his sword under his pillow.",
@@ -2856,7 +2928,7 @@
     },
     {
       "scene_id": "s202",
-      "index": 202,
+      "index": 208,
       "book_page": 51,
       "chapter": "3. Weapons",
       "text": "When an old samurai died, his sword was beside his bed.",
@@ -2870,7 +2942,7 @@
     },
     {
       "scene_id": "s203",
-      "index": 203,
+      "index": 209,
       "book_page": 52,
       "chapter": "3. Weapons",
       "text": "Japanese sword makers created the most amazing weapons in history!",
@@ -2885,7 +2957,7 @@
     },
     {
       "scene_id": "s204",
-      "index": 204,
+      "index": 210,
       "book_page": 52,
       "chapter": "3. Weapons",
       "text": "For them, making a sword was a sacred duty.",
@@ -2899,7 +2971,7 @@
     },
     {
       "scene_id": "s205",
-      "index": 205,
+      "index": 211,
       "book_page": 52,
       "chapter": "3. Weapons",
       "text": "Before they began work, they fasted and prayed.",
@@ -2913,7 +2985,7 @@
     },
     {
       "scene_id": "s206",
-      "index": 206,
+      "index": 212,
       "book_page": 52,
       "chapter": "3. Weapons",
       "text": "Making a sword could take many months.",
@@ -2927,7 +2999,7 @@
     },
     {
       "scene_id": "s207",
-      "index": 207,
+      "index": 213,
       "book_page": 53,
       "chapter": "3. Weapons",
       "text": "The sword makers' job was to make blades that stayed sharp and wouldn't break.",
@@ -2942,7 +3014,7 @@
     },
     {
       "scene_id": "s208",
-      "index": 208,
+      "index": 214,
       "book_page": 53,
       "chapter": "3. Weapons",
       "text": "To do this, they hammered layers of soft and hard steel together into thin sheets.",
@@ -2956,7 +3028,7 @@
     },
     {
       "scene_id": "s209",
-      "index": 209,
+      "index": 215,
       "book_page": 54,
       "chapter": "3. Weapons",
       "text": "The inside was soft enough that it wouldn't snap.",
@@ -2970,7 +3042,7 @@
     },
     {
       "scene_id": "s210",
-      "index": 210,
+      "index": 216,
       "book_page": 54,
       "chapter": "3. Weapons",
       "text": "The outside was hard enough to remain sharp.",
@@ -2984,7 +3056,7 @@
     },
     {
       "scene_id": "s211",
-      "index": 211,
+      "index": 217,
       "book_page": 54,
       "chapter": "3. Weapons",
       "text": "Samurai passed their swords down to their sons as family treasures.",
@@ -2998,7 +3070,7 @@
     },
     {
       "scene_id": "s212",
-      "index": 212,
+      "index": 218,
       "book_page": 54,
       "chapter": "3. Weapons",
       "text": "In 1543, sailors from Portugal were shipwrecked on a Japanese island.",
@@ -3012,7 +3084,7 @@
     },
     {
       "scene_id": "s213",
-      "index": 213,
+      "index": 219,
       "book_page": 54,
       "chapter": "3. Weapons",
       "text": "They showed people their matchlock guns.",
@@ -3026,7 +3098,7 @@
     },
     {
       "scene_id": "s214",
-      "index": 214,
+      "index": 220,
       "book_page": 54,
       "chapter": "3. Weapons",
       "text": "The Japanese",
@@ -3040,7 +3112,7 @@
     },
     {
       "scene_id": "s215",
-      "index": 215,
+      "index": 221,
       "book_page": 55,
       "chapter": "3. Weapons",
       "text": "began making these, and soon samurai were fighting with them.",
@@ -3054,7 +3126,7 @@
     },
     {
       "scene_id": "s216",
-      "index": 216,
+      "index": 222,
       "book_page": 55,
       "chapter": "3. Weapons",
       "text": "Owning a gun was a sign of importance.",
@@ -3068,7 +3140,7 @@
     },
     {
       "scene_id": "s217",
-      "index": 217,
+      "index": 223,
       "book_page": 55,
       "chapter": "3. Weapons",
       "text": "Warriors often painted their family crests on them.",
@@ -3082,7 +3154,7 @@
     },
     {
       "scene_id": "s218",
-      "index": 218,
+      "index": 224,
       "book_page": 55,
       "chapter": "3. Weapons",
       "text": "The matchlock was popular for over 300 years.",
@@ -3096,7 +3168,7 @@
     },
     {
       "scene_id": "s219",
-      "index": 219,
+      "index": 225,
       "book_page": 55,
       "chapter": "3. Weapons",
       "text": "A short time after matchlocks, cannons were added to their lists of weapons.",
@@ -3110,7 +3182,7 @@
     },
     {
       "scene_id": "s220",
-      "index": 220,
+      "index": 226,
       "book_page": 55,
       "chapter": "3. Weapons",
       "text": "Guns and cannons changed Japanese warfare forever.",
@@ -3124,7 +3196,7 @@
     },
     {
       "scene_id": "s221",
-      "index": 221,
+      "index": 227,
       "book_page": 55,
       "chapter": "3. Weapons",
       "text": "Instead of fighting face to face, samurai could now fight from a distance.",
@@ -3138,7 +3210,7 @@
     },
     {
       "scene_id": "s222",
-      "index": 222,
+      "index": 228,
       "book_page": 56,
       "chapter": "3. Weapons",
       "text": "On hot days, samurai cooled off with fans called *gunsen*, which hung from their belts.",
@@ -3152,7 +3224,7 @@
     },
     {
       "scene_id": "s223",
-      "index": 223,
+      "index": 229,
       "book_page": 56,
       "chapter": "3. Weapons",
       "text": "They had other kinds of fans that they used as weapons or as signals.",
@@ -3166,7 +3238,7 @@
     },
     {
       "scene_id": "s224",
-      "index": 224,
+      "index": 230,
       "book_page": 56,
       "chapter": "3. Weapons",
       "text": "At home or when meeting a person of higher rank, a samurai usually didn't carry a sword with him.",
@@ -3180,7 +3252,7 @@
     },
     {
       "scene_id": "s225",
-      "index": 225,
+      "index": 231,
       "book_page": 56,
       "chapter": "3. Weapons",
       "text": "To be safe, he kept a heavy iron folding fan called a *tessen* at his fingertips.",
@@ -3194,7 +3266,7 @@
     },
     {
       "scene_id": "s226",
-      "index": 226,
+      "index": 232,
       "book_page": 56,
       "chapter": "3. Weapons",
       "text": "A tessen was handy for several things.",
@@ -3208,7 +3280,7 @@
     },
     {
       "scene_id": "s227",
-      "index": 227,
+      "index": 233,
       "book_page": 56,
       "chapter": "3. Weapons",
       "text": "It could act as a shield to ward off arrows or spears.",
@@ -3222,7 +3294,7 @@
     },
     {
       "scene_id": "s228",
-      "index": 228,
+      "index": 234,
       "book_page": 56,
       "chapter": "3. Weapons",
       "text": "If used as a hand flipper, it made a good swimming aid as well.",
@@ -3236,7 +3308,7 @@
     },
     {
       "scene_id": "s229",
-      "index": 229,
+      "index": 235,
       "book_page": 56,
       "chapter": "3. Weapons",
       "text": "And if a samurai really needed to, he could throw it at anyone who threatened him.",
@@ -3250,7 +3322,7 @@
     },
     {
       "scene_id": "s230",
-      "index": 230,
+      "index": 236,
       "book_page": 56,
       "chapter": "3. Weapons",
       "text": "Getting bashed in the head by a heavy iron fan was really painful!",
@@ -3264,7 +3336,7 @@
     },
     {
       "scene_id": "s231",
-      "index": 231,
+      "index": 237,
       "book_page": 57,
       "chapter": "3. Weapons",
       "text": "*Gumbai* were larger fans that didn't fold.",
@@ -3278,7 +3350,7 @@
     },
     {
       "scene_id": "s232",
-      "index": 232,
+      "index": 238,
       "book_page": 57,
       "chapter": "3. Weapons",
       "text": "They were made of big metal disks.",
@@ -3292,7 +3364,7 @@
     },
     {
       "scene_id": "s233",
-      "index": 233,
+      "index": 239,
       "book_page": 57,
       "chapter": "3. Weapons",
       "text": "The samurai used them as umbrellas and shields.",
@@ -3306,7 +3378,7 @@
     },
     {
       "scene_id": "s234",
-      "index": 234,
+      "index": 240,
       "book_page": 57,
       "chapter": "3. Weapons",
       "text": "Commanders also pointed with them to signal their troops.",
@@ -3319,8 +3391,20 @@
       "image": "assets/scenes/s234.jpg"
     },
     {
+      "scene_id": "s_p058",
+      "index": 241,
+      "book_page": 58,
+      "chapter": "4. Armor and Battles",
+      "text": "[Chapter 4 Opener] Armored samurai on horseback and foot soldiers clash beneath fluttering clan banners on a misty feudal battlefield.",
+      "characters": [],
+      "background": "",
+      "camera_angle": "dynamic_diagonal_action",
+      "camera_desc": "dynamic diagonal action-tracking shot",
+      "image": "assets/scenes/s_p058.jpg"
+    },
+    {
       "scene_id": "s235",
-      "index": 235,
+      "index": 242,
       "book_page": 59,
       "chapter": "4. Armor and Battles",
       "text": "Medieval knights in Europe wore very heavy armor.",
@@ -3334,7 +3418,7 @@
     },
     {
       "scene_id": "s236",
-      "index": 236,
+      "index": 243,
       "book_page": 59,
       "chapter": "4. Armor and Battles",
       "text": "They couldn't run and could hardly walk.",
@@ -3348,7 +3432,7 @@
     },
     {
       "scene_id": "s237",
-      "index": 237,
+      "index": 244,
       "book_page": 59,
       "chapter": "4. Armor and Battles",
       "text": "Their helmets alone might have weighed over forty pounds!",
@@ -3362,7 +3446,7 @@
     },
     {
       "scene_id": "s238",
-      "index": 238,
+      "index": 245,
       "book_page": 59,
       "chapter": "4. Armor and Battles",
       "text": "In many ways, samurai armor worked better than the armor that knights wore.",
@@ -3376,7 +3460,7 @@
     },
     {
       "scene_id": "s239",
-      "index": 239,
+      "index": 246,
       "book_page": 59,
       "chapter": "4. Armor and Battles",
       "text": "It was light enough to pack up neatly and carry around in a box.",
@@ -3390,7 +3474,7 @@
     },
     {
       "scene_id": "s240",
-      "index": 240,
+      "index": 247,
       "book_page": 59,
       "chapter": "4. Armor and Battles",
       "text": "It weighed about twenty-five pounds.",
@@ -3404,7 +3488,7 @@
     },
     {
       "scene_id": "s241",
-      "index": 241,
+      "index": 248,
       "book_page": 59,
       "chapter": "4. Armor and Battles",
       "text": "If need be, a samurai could put on his war gear quickly and race off to fight.",
@@ -3418,7 +3502,7 @@
     },
     {
       "scene_id": "s242",
-      "index": 242,
+      "index": 249,
       "book_page": 60,
       "chapter": "4. Armor and Battles",
       "text": "The first thing samurai put on when dressing for battle was a robe, or *kimono*.",
@@ -3432,7 +3516,7 @@
     },
     {
       "scene_id": "s243",
-      "index": 243,
+      "index": 250,
       "book_page": 60,
       "chapter": "4. Armor and Battles",
       "text": "Then they pulled on baggy pants and thigh and shin guards.",
@@ -3446,7 +3530,7 @@
     },
     {
       "scene_id": "s244",
-      "index": 244,
+      "index": 251,
       "book_page": 60,
       "chapter": "4. Armor and Battles",
       "text": "These acted as padding underneath the armor.",
@@ -3460,7 +3544,7 @@
     },
     {
       "scene_id": "s245",
-      "index": 245,
+      "index": 252,
       "book_page": 61,
       "chapter": "4. Armor and Battles",
       "text": "Samurai armor was made up of small iron scales sewn together with silk cords.",
@@ -3474,7 +3558,7 @@
     },
     {
       "scene_id": "s246",
-      "index": 246,
+      "index": 253,
       "book_page": 61,
       "chapter": "4. Armor and Battles",
       "text": "A warrior moved easily in it, but it still gave him good protection.",
@@ -3488,7 +3572,7 @@
     },
     {
       "scene_id": "s247",
-      "index": 247,
+      "index": 254,
       "book_page": 62,
       "chapter": "4. Armor and Battles",
       "text": "After taking off his thigh guards, the samurai was able to leap off his horse and climb over walls or wade through rice paddies.",
@@ -3502,7 +3586,7 @@
     },
     {
       "scene_id": "s248",
-      "index": 248,
+      "index": 255,
       "book_page": 62,
       "chapter": "4. Armor and Battles",
       "text": "If an enemy's weapon cut his armor's silk cords, it could be easily mended.",
@@ -3516,7 +3600,7 @@
     },
     {
       "scene_id": "s249",
-      "index": 249,
+      "index": 256,
       "book_page": 62,
       "chapter": "4. Armor and Battles",
       "text": "Man-to-man combat in the days of the samurai was brutal.",
@@ -3530,7 +3614,7 @@
     },
     {
       "scene_id": "s250",
-      "index": 250,
+      "index": 257,
       "book_page": 62,
       "chapter": "4. Armor and Battles",
       "text": "Samurai wore gloves and iron collars for protection from swords, spears, and arrows.",
@@ -3544,7 +3628,7 @@
     },
     {
       "scene_id": "s251",
-      "index": 251,
+      "index": 258,
       "book_page": 62,
       "chapter": "4. Armor and Battles",
       "text": "They wore an iron face mask as well.",
@@ -3558,7 +3642,7 @@
     },
     {
       "scene_id": "s252",
-      "index": 252,
+      "index": 259,
       "book_page": 62,
       "chapter": "4. Armor and Battles",
       "text": "Helmets covered their heads and the back of",
@@ -3572,7 +3656,7 @@
     },
     {
       "scene_id": "s253",
-      "index": 253,
+      "index": 260,
       "book_page": 63,
       "chapter": "4. Armor and Battles",
       "text": "their necks.",
@@ -3586,7 +3670,7 @@
     },
     {
       "scene_id": "s254",
-      "index": 254,
+      "index": 261,
       "book_page": 63,
       "chapter": "4. Armor and Battles",
       "text": "Some helmets were amazing!",
@@ -3600,7 +3684,7 @@
     },
     {
       "scene_id": "s255",
-      "index": 255,
+      "index": 262,
       "book_page": 63,
       "chapter": "4. Armor and Battles",
       "text": "They were shaped like devils, dragons, rhinoceros horns, and even eggplants!",
@@ -3614,7 +3698,7 @@
     },
     {
       "scene_id": "s256",
-      "index": 256,
+      "index": 263,
       "book_page": 63,
       "chapter": "4. Armor and Battles",
       "text": "To keep their heads cool under their heavy helmets, samurai wore their hair in a topknot called a *chomage*.",
@@ -3628,7 +3712,7 @@
     },
     {
       "scene_id": "s257",
-      "index": 257,
+      "index": 264,
       "book_page": 63,
       "chapter": "4. Armor and Battles",
       "text": "Before a battle,",
@@ -3642,7 +3726,7 @@
     },
     {
       "scene_id": "s258",
-      "index": 258,
+      "index": 265,
       "book_page": 64,
       "chapter": "4. Armor and Battles",
       "text": "they shaved the tops of their heads and left their hair long on the sides.",
@@ -3656,7 +3740,7 @@
     },
     {
       "scene_id": "s259",
-      "index": 259,
+      "index": 266,
       "book_page": 64,
       "chapter": "4. Armor and Battles",
       "text": "At times, samurai dyed their teeth black before a battle because they thought white teeth were ugly.",
@@ -3670,7 +3754,7 @@
     },
     {
       "scene_id": "s260",
-      "index": 260,
+      "index": 267,
       "book_page": 64,
       "chapter": "4. Armor and Battles",
       "text": "They wanted to look their best if they were killed!",
@@ -3684,7 +3768,7 @@
     },
     {
       "scene_id": "s261",
-      "index": 261,
+      "index": 268,
       "book_page": 64,
       "chapter": "4. Armor and Battles",
       "text": "When a daimyo decided to go to war, he had to make sure he had enough soldiers.",
@@ -3698,7 +3782,7 @@
     },
     {
       "scene_id": "s262",
-      "index": 262,
+      "index": 269,
       "book_page": 64,
       "chapter": "4. Armor and Battles",
       "text": "Because of the feudal system, all men and boys under a daimyo's rule were supposed to fight for him if they were able.",
@@ -3712,7 +3796,7 @@
     },
     {
       "scene_id": "s263",
-      "index": 263,
+      "index": 270,
       "book_page": 65,
       "chapter": "4. Armor and Battles",
       "text": "The men stopped their work in the fields or shops and signed on for training to be foot soldiers.",
@@ -3726,7 +3810,7 @@
     },
     {
       "scene_id": "s264",
-      "index": 264,
+      "index": 271,
       "book_page": 65,
       "chapter": "4. Armor and Battles",
       "text": "Foot soldiers didn't ride horses or wear helmets like the",
@@ -3741,7 +3825,7 @@
     },
     {
       "scene_id": "s265",
-      "index": 265,
+      "index": 272,
       "book_page": 66,
       "chapter": "4. Armor and Battles",
       "text": "samurai.",
@@ -3755,7 +3839,7 @@
     },
     {
       "scene_id": "s266",
-      "index": 266,
+      "index": 273,
       "book_page": 66,
       "chapter": "4. Armor and Battles",
       "text": "Instead they wore cone-shaped metal hats and fought on the ground, using clubs, spears, bows and arrows, and different kinds of swords.",
@@ -3770,7 +3854,7 @@
     },
     {
       "scene_id": "s267",
-      "index": 267,
+      "index": 274,
       "book_page": 66,
       "chapter": "4. Armor and Battles",
       "text": "The samurai got all the glory, but the peasant foot soldiers helped win the wars!",
@@ -3785,7 +3869,7 @@
     },
     {
       "scene_id": "s268",
-      "index": 268,
+      "index": 275,
       "book_page": 66,
       "chapter": "4. Armor and Battles",
       "text": "Sometimes as many as 30,000 soldiers marched off to battle with their daimyo.",
@@ -3800,7 +3884,7 @@
     },
     {
       "scene_id": "s269",
-      "index": 269,
+      "index": 276,
       "book_page": 66,
       "chapter": "4. Armor and Battles",
       "text": "The men had little flags sewn on their clothes with their daimyo's colors or symbol.",
@@ -3814,7 +3898,7 @@
     },
     {
       "scene_id": "s270",
-      "index": 270,
+      "index": 277,
       "book_page": 66,
       "chapter": "4. Armor and Battles",
       "text": "The flags helped the soldiers see who was on their side.",
@@ -3828,7 +3912,7 @@
     },
     {
       "scene_id": "s271",
-      "index": 271,
+      "index": 278,
       "book_page": 66,
       "chapter": "4. Armor and Battles",
       "text": "The daimyo and his generals carried large banners so their men could find them.",
@@ -3842,7 +3926,7 @@
     },
     {
       "scene_id": "s272",
-      "index": 272,
+      "index": 279,
       "book_page": 66,
       "chapter": "4. Armor and Battles",
       "text": "During the fighting, drums and conch shells sounded out calls to the troops telling them what to do.",
@@ -3856,7 +3940,7 @@
     },
     {
       "scene_id": "s273",
-      "index": 273,
+      "index": 280,
       "book_page": 66,
       "chapter": "4. Armor and Battles",
       "text": "Samurai preferred to fight in hand-to-",
@@ -3870,7 +3954,7 @@
     },
     {
       "scene_id": "s274",
-      "index": 274,
+      "index": 281,
       "book_page": 67,
       "chapter": "4. Armor and Battles",
       "text": "hand combat with other samurai of the same rank.",
@@ -3884,7 +3968,7 @@
     },
     {
       "scene_id": "s275",
-      "index": 275,
+      "index": 282,
       "book_page": 67,
       "chapter": "4. Armor and Battles",
       "text": "When the samurai arrived on the battlefield, they stepped out one by one to announce how important their families were.",
@@ -3898,7 +3982,7 @@
     },
     {
       "scene_id": "s276",
-      "index": 276,
+      "index": 283,
       "book_page": 67,
       "chapter": "4. Armor and Battles",
       "text": "Then a samurai from a family just as important as theirs galloped over for a fight.",
@@ -3912,7 +3996,7 @@
     },
     {
       "scene_id": "s277",
-      "index": 277,
+      "index": 284,
       "book_page": 68,
       "chapter": "4. Armor and Battles",
       "text": "The daimyo stayed back from the fighting and sent messengers to his commanders.",
@@ -3927,7 +4011,7 @@
     },
     {
       "scene_id": "s278",
-      "index": 278,
+      "index": 285,
       "book_page": 68,
       "chapter": "4. Armor and Battles",
       "text": "He could see arrows whizzing through the air.",
@@ -3941,7 +4025,7 @@
     },
     {
       "scene_id": "s279",
-      "index": 279,
+      "index": 286,
       "book_page": 68,
       "chapter": "4. Armor and Battles",
       "text": "He could hear the yells of his men",
@@ -3955,7 +4039,7 @@
     },
     {
       "scene_id": "s280",
-      "index": 280,
+      "index": 287,
       "book_page": 69,
       "chapter": "4. Armor and Battles",
       "text": "as they fought.",
@@ -3969,7 +4053,7 @@
     },
     {
       "scene_id": "s281",
-      "index": 281,
+      "index": 288,
       "book_page": 69,
       "chapter": "4. Armor and Battles",
       "text": "He could also hear the cries of the wounded and dying.",
@@ -3983,7 +4067,7 @@
     },
     {
       "scene_id": "s282",
-      "index": 282,
+      "index": 289,
       "book_page": 69,
       "chapter": "4. Armor and Battles",
       "text": "At times, the daimyo himself came under attack and needed his bodyguards to protect him.",
@@ -3997,7 +4081,7 @@
     },
     {
       "scene_id": "s283",
-      "index": 283,
+      "index": 290,
       "book_page": 70,
       "chapter": "4. Armor and Battles",
       "text": "Minamoto Yoshiie was a famous samurai who went into battle when he was very young.",
@@ -4012,7 +4096,7 @@
     },
     {
       "scene_id": "s284",
-      "index": 284,
+      "index": 291,
       "book_page": 70,
       "chapter": "4. Armor and Battles",
       "text": "There is a story that he once chased after an enemy warrior on horseback and dared the man to have a poetry contest with him as they galloped along!",
@@ -4026,7 +4110,7 @@
     },
     {
       "scene_id": "s285",
-      "index": 285,
+      "index": 292,
       "book_page": 70,
       "chapter": "4. Armor and Battles",
       "text": "Once Minamoto Yoshiie and his soldiers saw birds circling overhead.",
@@ -4040,7 +4124,7 @@
     },
     {
       "scene_id": "s286",
-      "index": 286,
+      "index": 293,
       "book_page": 70,
       "chapter": "4. Armor and Battles",
       "text": "First the birds flew down to the ground.",
@@ -4054,7 +4138,7 @@
     },
     {
       "scene_id": "s287",
-      "index": 287,
+      "index": 294,
       "book_page": 70,
       "chapter": "4. Armor and Battles",
       "text": "Then they quickly flew back up.",
@@ -4068,7 +4152,7 @@
     },
     {
       "scene_id": "s288",
-      "index": 288,
+      "index": 295,
       "book_page": 70,
       "chapter": "4. Armor and Battles",
       "text": "This made the great warrior suspect that his enemies were hiding in that spot.",
@@ -4082,7 +4166,7 @@
     },
     {
       "scene_id": "s289",
-      "index": 289,
+      "index": 296,
       "book_page": 70,
       "chapter": "4. Armor and Battles",
       "text": "He quickly ordered his soldiers to surround and attack them.",
@@ -4096,7 +4180,7 @@
     },
     {
       "scene_id": "s290",
-      "index": 290,
+      "index": 297,
       "book_page": 70,
       "chapter": "4. Armor and Battles",
       "text": "They must have been shocked that he knew their hiding place!",
@@ -4109,8 +4193,20 @@
       "image": "assets/scenes/s290.jpg"
     },
     {
+      "scene_id": "s_p071",
+      "index": 298,
+      "book_page": 71,
+      "chapter": "4. Armor and Battles",
+      "text": "[Famous Samurai: Minamoto Yoshiie] The legendary 11th-century warrior commander in laced Heian o-yoroi armor.",
+      "characters": [],
+      "background": "",
+      "camera_angle": "medium_three_quarter",
+      "camera_desc": "cinematic medium three-quarter heroic portrait",
+      "image": "assets/scenes/s_p071.jpg"
+    },
+    {
       "scene_id": "s291",
-      "index": 291,
+      "index": 299,
       "book_page": 72,
       "chapter": "4. Armor and Battles",
       "text": "Some said that Miyamoto Musashi was a very messy samurai who didn't like baths.",
@@ -4125,7 +4221,7 @@
     },
     {
       "scene_id": "s292",
-      "index": 292,
+      "index": 300,
       "book_page": 72,
       "chapter": "4. Armor and Battles",
       "text": "But he was the greatest swordsman ever!",
@@ -4139,7 +4235,7 @@
     },
     {
       "scene_id": "s293",
-      "index": 293,
+      "index": 301,
       "book_page": 72,
       "chapter": "4. Armor and Battles",
       "text": "He had a duel with another samurai when he was only thirteen.",
@@ -4153,7 +4249,7 @@
     },
     {
       "scene_id": "s294",
-      "index": 294,
+      "index": 302,
       "book_page": 72,
       "chapter": "4. Armor and Battles",
       "text": "A duel is when two people agree to fight each other with weapons.",
@@ -4167,7 +4263,7 @@
     },
     {
       "scene_id": "s295",
-      "index": 295,
+      "index": 303,
       "book_page": 72,
       "chapter": "4. Armor and Battles",
       "text": "Miyamoto Musashi had over sixty duels!",
@@ -4181,7 +4277,7 @@
     },
     {
       "scene_id": "s296",
-      "index": 296,
+      "index": 304,
       "book_page": 72,
       "chapter": "4. Armor and Battles",
       "text": "He also began a school for sword fighters and tested his skills against other great swordsmen.",
@@ -4195,7 +4291,7 @@
     },
     {
       "scene_id": "s297",
-      "index": 297,
+      "index": 305,
       "book_page": 72,
       "chapter": "4. Armor and Battles",
       "text": "For one duel, Miyamoto Musashi quickly made a wooden sword out of a boat oar.",
@@ -4210,7 +4306,7 @@
     },
     {
       "scene_id": "s298",
-      "index": 298,
+      "index": 306,
       "book_page": 72,
       "chapter": "4. Armor and Battles",
       "text": "After he killed his enemy, he leapt in a boat and rowed away to escape the man's angry friends.",
@@ -4224,7 +4320,7 @@
     },
     {
       "scene_id": "s299",
-      "index": 299,
+      "index": 307,
       "book_page": 72,
       "chapter": "4. Armor and Battles",
       "text": "The Yoshioka clan challenged Miyamoto",
@@ -4238,7 +4334,7 @@
     },
     {
       "scene_id": "s300",
-      "index": 300,
+      "index": 308,
       "book_page": 73,
       "chapter": "4. Armor and Battles",
       "text": "Musashi to a nighttime duel.",
@@ -4252,7 +4348,7 @@
     },
     {
       "scene_id": "s301",
-      "index": 301,
+      "index": 309,
       "book_page": 73,
       "chapter": "4. Armor and Battles",
       "text": "He arrived at the meeting place early and hid.",
@@ -4266,7 +4362,7 @@
     },
     {
       "scene_id": "s302",
-      "index": 302,
+      "index": 310,
       "book_page": 73,
       "chapter": "4. Armor and Battles",
       "text": "When the Yoshioka clan arrived, he jumped out and fought dozens of them with a sword in each hand!",
@@ -4281,7 +4377,7 @@
     },
     {
       "scene_id": "s303",
-      "index": 303,
+      "index": 311,
       "book_page": 73,
       "chapter": "4. Armor and Battles",
       "text": "Then he cut his way through the rice fields and escaped into the darkness.",
@@ -4295,7 +4391,7 @@
     },
     {
       "scene_id": "s304",
-      "index": 304,
+      "index": 312,
       "book_page": 74,
       "chapter": "4. Armor and Battles",
       "text": "There are stories about a brave samurai fighter named Tomoe Gozen.",
@@ -4310,7 +4406,7 @@
     },
     {
       "scene_id": "s305",
-      "index": 305,
+      "index": 313,
       "book_page": 74,
       "chapter": "4. Armor and Battles",
       "text": "*Gozen* means *lady* in Japanese.",
@@ -4324,7 +4420,7 @@
     },
     {
       "scene_id": "s306",
-      "index": 306,
+      "index": 314,
       "book_page": 74,
       "chapter": "4. Armor and Battles",
       "text": "Tomoe Gozen was a beautiful woman warrior!",
@@ -4339,7 +4435,7 @@
     },
     {
       "scene_id": "s307",
-      "index": 307,
+      "index": 315,
       "book_page": 74,
       "chapter": "4. Armor and Battles",
       "text": "Legend has it that Tomoe Gozen was a great rider, a skilled archer, and a deadly swordswoman.",
@@ -4354,7 +4450,7 @@
     },
     {
       "scene_id": "s308",
-      "index": 308,
+      "index": 316,
       "book_page": 74,
       "chapter": "4. Armor and Battles",
       "text": "She is famous for taking part in the Battle of Awazu in 1184.",
@@ -4369,7 +4465,7 @@
     },
     {
       "scene_id": "s309",
-      "index": 309,
+      "index": 317,
       "book_page": 74,
       "chapter": "4. Armor and Battles",
       "text": "She fought alongside her husband, Minamoto no Yoshinaka, who was battling to control the shogunate.",
@@ -4384,7 +4480,7 @@
     },
     {
       "scene_id": "s310",
-      "index": 310,
+      "index": 318,
       "book_page": 74,
       "chapter": "4. Armor and Battles",
       "text": "He'd appointed her his head captain.",
@@ -4398,7 +4494,7 @@
     },
     {
       "scene_id": "s311",
-      "index": 311,
+      "index": 319,
       "book_page": 74,
       "chapter": "4. Armor and Battles",
       "text": "Tomoe Gozen is believed to have been a fierce warrior who cut off the head of at least one enemy.",
@@ -4413,7 +4509,7 @@
     },
     {
       "scene_id": "s312",
-      "index": 312,
+      "index": 320,
       "book_page": 74,
       "chapter": "4. Armor and Battles",
       "text": "Minamoto no Yoshinaka died during the battle.",
@@ -4428,7 +4524,7 @@
     },
     {
       "scene_id": "s313",
-      "index": 313,
+      "index": 321,
       "book_page": 74,
       "chapter": "4. Armor and Battles",
       "text": "Some stories say that Tomoe later married again.",
@@ -4442,7 +4538,7 @@
     },
     {
       "scene_id": "s314",
-      "index": 314,
+      "index": 322,
       "book_page": 74,
       "chapter": "4. Armor and Battles",
       "text": "Others claim that she be-",
@@ -4456,7 +4552,7 @@
     },
     {
       "scene_id": "s315",
-      "index": 315,
+      "index": 323,
       "book_page": 75,
       "chapter": "4. Armor and Battles",
       "text": "came a Buddhist nun and withdrew from the world.",
@@ -4469,8 +4565,20 @@
       "image": "assets/scenes/s315.jpg"
     },
     {
+      "scene_id": "s_p076",
+      "index": 324,
+      "book_page": 76,
+      "chapter": "5. The Shadow Warriors",
+      "text": "[Chapter 5 Opener] Two agile shinobi scale a sheer interlocking stone castle wall under moonlight.",
+      "characters": [],
+      "background": "",
+      "camera_angle": "high_angle_overhead",
+      "camera_desc": "elevated high-angle vertigo shot looking down",
+      "image": "assets/scenes/s_p076.jpg"
+    },
+    {
       "scene_id": "s316",
-      "index": 316,
+      "index": 325,
       "book_page": 77,
       "chapter": "5. The Shadow Warriors",
       "text": "Around the 1400s, daimyos began to look for ways to defeat their enemies without using armies.",
@@ -4484,7 +4592,7 @@
     },
     {
       "scene_id": "s317",
-      "index": 317,
+      "index": 326,
       "book_page": 77,
       "chapter": "5. The Shadow Warriors",
       "text": "They started hiring ninjas for jobs that they wanted to be kept secret.",
@@ -4498,7 +4606,7 @@
     },
     {
       "scene_id": "s318",
-      "index": 318,
+      "index": 327,
       "book_page": 77,
       "chapter": "5. The Shadow Warriors",
       "text": "Unlike samurai, ninjas didn't devote themselves to just one master.",
@@ -4513,7 +4621,7 @@
     },
     {
       "scene_id": "s319",
-      "index": 319,
+      "index": 328,
       "book_page": 77,
       "chapter": "5. The Shadow Warriors",
       "text": "They worked for whoever paid them.",
@@ -4527,7 +4635,7 @@
     },
     {
       "scene_id": "s320",
-      "index": 320,
+      "index": 329,
       "book_page": 77,
       "chapter": "5. The Shadow Warriors",
       "text": "Over the years, there have been folktales about the ninjas' magical powers.",
@@ -4541,7 +4649,7 @@
     },
     {
       "scene_id": "s321",
-      "index": 321,
+      "index": 330,
       "book_page": 77,
       "chapter": "5. The Shadow Warriors",
       "text": "Some stories claimed that they were invisible or could turn into animals or fly.",
@@ -4555,7 +4663,7 @@
     },
     {
       "scene_id": "s322",
-      "index": 322,
+      "index": 331,
       "book_page": 78,
       "chapter": "5. The Shadow Warriors",
       "text": "These things aren't true.",
@@ -4569,7 +4677,7 @@
     },
     {
       "scene_id": "s323",
-      "index": 323,
+      "index": 332,
       "book_page": 78,
       "chapter": "5. The Shadow Warriors",
       "text": "Over the years it has been hard to learn much about the real ninjas.",
@@ -4583,7 +4691,7 @@
     },
     {
       "scene_id": "s324",
-      "index": 324,
+      "index": 333,
       "book_page": 78,
       "chapter": "5. The Shadow Warriors",
       "text": "Because they worked undercover, a big part of their story will probably remain a secret forever.",
@@ -4597,7 +4705,7 @@
     },
     {
       "scene_id": "s325",
-      "index": 325,
+      "index": 334,
       "book_page": 78,
       "chapter": "5. The Shadow Warriors",
       "text": "Ninjas weren't one single fighting group.",
@@ -4611,7 +4719,7 @@
     },
     {
       "scene_id": "s326",
-      "index": 326,
+      "index": 335,
       "book_page": 78,
       "chapter": "5. The Shadow Warriors",
       "text": "They came from different clans of mountain people.",
@@ -4625,7 +4733,7 @@
     },
     {
       "scene_id": "s327",
-      "index": 327,
+      "index": 336,
       "book_page": 78,
       "chapter": "5. The Shadow Warriors",
       "text": "The mountains cut them off from the rest of the world and kept them from being watched.",
@@ -4639,7 +4747,7 @@
     },
     {
       "scene_id": "s328",
-      "index": 328,
+      "index": 337,
       "book_page": 78,
       "chapter": "5. The Shadow Warriors",
       "text": "These tough mountain folk were close to the earth.",
@@ -4653,7 +4761,7 @@
     },
     {
       "scene_id": "s329",
-      "index": 329,
+      "index": 338,
       "book_page": 78,
       "chapter": "5. The Shadow Warriors",
       "text": "They grew up knowing the ways of nature.",
@@ -4667,7 +4775,7 @@
     },
     {
       "scene_id": "s330",
-      "index": 330,
+      "index": 339,
       "book_page": 78,
       "chapter": "5. The Shadow Warriors",
       "text": "All of this helped them in their work, especially in guerrilla warfare.",
@@ -4681,7 +4789,7 @@
     },
     {
       "scene_id": "s331",
-      "index": 331,
+      "index": 340,
       "book_page": 78,
       "chapter": "5. The Shadow Warriors",
       "text": "Ninjas went to training schools in their villages.",
@@ -4695,7 +4803,7 @@
     },
     {
       "scene_id": "s332",
-      "index": 332,
+      "index": 341,
       "book_page": 78,
       "chapter": "5. The Shadow Warriors",
       "text": "There they learned the art of *ninjutsu*, or acting in secrecy.",
@@ -4709,7 +4817,7 @@
     },
     {
       "scene_id": "s333",
-      "index": 333,
+      "index": 342,
       "book_page": 78,
       "chapter": "5. The Shadow Warriors",
       "text": "There",
@@ -4723,7 +4831,7 @@
     },
     {
       "scene_id": "s334",
-      "index": 334,
+      "index": 343,
       "book_page": 79,
       "chapter": "5. The Shadow Warriors",
       "text": "are stories of ninja girls being trained as well, but no one is sure if this is true.",
@@ -4738,7 +4846,7 @@
     },
     {
       "scene_id": "s335",
-      "index": 335,
+      "index": 344,
       "book_page": 79,
       "chapter": "5. The Shadow Warriors",
       "text": "As with the samurai, ninja children came from ninja families.",
@@ -4753,7 +4861,7 @@
     },
     {
       "scene_id": "s336",
-      "index": 336,
+      "index": 345,
       "book_page": 79,
       "chapter": "5. The Shadow Warriors",
       "text": "They began to study the art of fighting ninja-style at five or six.",
@@ -4768,7 +4876,7 @@
     },
     {
       "scene_id": "s337",
-      "index": 337,
+      "index": 346,
       "book_page": 79,
       "chapter": "5. The Shadow Warriors",
       "text": "At first, the boys played at wrestling and did things like walking across poles to learn balance.",
@@ -4782,7 +4890,7 @@
     },
     {
       "scene_id": "s338",
-      "index": 338,
+      "index": 347,
       "book_page": 80,
       "chapter": "5. The Shadow Warriors",
       "text": "As they got older, their training got stricter.",
@@ -4796,7 +4904,7 @@
     },
     {
       "scene_id": "s339",
-      "index": 339,
+      "index": 348,
       "book_page": 80,
       "chapter": "5. The Shadow Warriors",
       "text": "Ninjas didn't need super strength.",
@@ -4810,7 +4918,7 @@
     },
     {
       "scene_id": "s340",
-      "index": 340,
+      "index": 349,
       "book_page": 80,
       "chapter": "5. The Shadow Warriors",
       "text": "What they needed was to control their bodies and move without making a sound.",
@@ -4824,7 +4932,7 @@
     },
     {
       "scene_id": "s341",
-      "index": 341,
+      "index": 350,
       "book_page": 80,
       "chapter": "5. The Shadow Warriors",
       "text": "To make their bodies strong and flexible, they did special exercises much like yoga or gymnastics.",
@@ -4838,7 +4946,7 @@
     },
     {
       "scene_id": "s342",
-      "index": 342,
+      "index": 351,
       "book_page": 80,
       "chapter": "5. The Shadow Warriors",
       "text": "Ninja students learned to fight with a wooden staff called a *bo*.",
@@ -4853,7 +4961,7 @@
     },
     {
       "scene_id": "s343",
-      "index": 343,
+      "index": 352,
       "book_page": 80,
       "chapter": "5. The Shadow Warriors",
       "text": "They also worked hard at learning how to throw knives, swim, run, and climb ropes.",
@@ -4867,7 +4975,7 @@
     },
     {
       "scene_id": "s344",
-      "index": 344,
+      "index": 353,
       "book_page": 80,
       "chapter": "5. The Shadow Warriors",
       "text": "To practice breaking into buildings, young ninjas climbed high walls and crossed over roofs.",
@@ -4882,7 +4990,7 @@
     },
     {
       "scene_id": "s345",
-      "index": 345,
+      "index": 354,
       "book_page": 80,
       "chapter": "5. The Shadow Warriors",
       "text": "To learn self-control, these ninjas-in-training climbed tall trees and sat in them for a long time without moving.",
@@ -4896,7 +5004,7 @@
     },
     {
       "scene_id": "s346",
-      "index": 346,
+      "index": 355,
       "book_page": 80,
       "chapter": "5. The Shadow Warriors",
       "text": "But that wasn't all!",
@@ -4910,7 +5018,7 @@
     },
     {
       "scene_id": "s347",
-      "index": 347,
+      "index": 356,
       "book_page": 80,
       "chapter": "5. The Shadow Warriors",
       "text": "They also learned",
@@ -4924,7 +5032,7 @@
     },
     {
       "scene_id": "s348",
-      "index": 348,
+      "index": 357,
       "book_page": 81,
       "chapter": "5. The Shadow Warriors",
       "text": "how to jump from one high place, such as a building or a tree, to another!",
@@ -4938,7 +5046,7 @@
     },
     {
       "scene_id": "s349",
-      "index": 349,
+      "index": 358,
       "book_page": 81,
       "chapter": "5. The Shadow Warriors",
       "text": "And they learned how to make medicines, poison people, and blow someone up with explosives!",
@@ -4952,7 +5060,7 @@
     },
     {
       "scene_id": "s350",
-      "index": 350,
+      "index": 359,
       "book_page": 81,
       "chapter": "5. The Shadow Warriors",
       "text": "Yikes!",
@@ -4966,7 +5074,7 @@
     },
     {
       "scene_id": "s351",
-      "index": 351,
+      "index": 360,
       "book_page": 82,
       "chapter": "5. The Shadow Warriors",
       "text": "In some movies, ninjas disappear in a puff of smoke.",
@@ -4980,7 +5088,7 @@
     },
     {
       "scene_id": "s352",
-      "index": 352,
+      "index": 361,
       "book_page": 82,
       "chapter": "5. The Shadow Warriors",
       "text": "They really had special smoke pots, called *noroshis*.",
@@ -4994,7 +5102,7 @@
     },
     {
       "scene_id": "s353",
-      "index": 353,
+      "index": 362,
       "book_page": 82,
       "chapter": "5. The Shadow Warriors",
       "text": "When they lit them, clouds of smoke filled the air, and no one could see what the ninjas were up to.",
@@ -5008,7 +5116,7 @@
     },
     {
       "scene_id": "s354",
-      "index": 354,
+      "index": 363,
       "book_page": 82,
       "chapter": "5. The Shadow Warriors",
       "text": "At times, ninjas also set off explosives to distract people.",
@@ -5022,7 +5130,7 @@
     },
     {
       "scene_id": "s355",
-      "index": 355,
+      "index": 364,
       "book_page": 82,
       "chapter": "5. The Shadow Warriors",
       "text": "When ninjas needed light for a job, they carried a bucket with a candle in it.",
@@ -5036,7 +5144,7 @@
     },
     {
       "scene_id": "s356",
-      "index": 356,
+      "index": 365,
       "book_page": 82,
       "chapter": "5. The Shadow Warriors",
       "text": "The candle was in a special holder that kept it upright no matter which way they turned the bucket.",
@@ -5050,7 +5158,7 @@
     },
     {
       "scene_id": "s357",
-      "index": 357,
+      "index": 366,
       "book_page": 82,
       "chapter": "5. The Shadow Warriors",
       "text": "If they turned the bucket on its side, the candle gave them enough light so they could set up explosives or draw maps.",
@@ -5064,7 +5172,7 @@
     },
     {
       "scene_id": "s358",
-      "index": 358,
+      "index": 367,
       "book_page": 82,
       "chapter": "5. The Shadow Warriors",
       "text": "If they heard someone coming, they could turn the bucket upside down so the light wouldn't be seen.",
@@ -5077,8 +5185,32 @@
       "image": "assets/scenes/s358.jpg"
     },
     {
+      "scene_id": "s_p083",
+      "index": 368,
+      "book_page": 83,
+      "chapter": "5. The Shadow Warriors",
+      "text": "[Smoke and Light] Two shinobi kneel in the moonlit castle courtyard using a shielded candle inside a wooden bucket to read a secret map.",
+      "characters": [],
+      "background": "",
+      "camera_angle": "over_the_shoulder",
+      "camera_desc": "cinematic over-the-shoulder nocturnal shot",
+      "image": "assets/scenes/s_p083.jpg"
+    },
+    {
+      "scene_id": "s_p084",
+      "index": 369,
+      "book_page": 84,
+      "chapter": "6. The Art of Being Sneaky",
+      "text": "Can you spot the ninja? Along a busy feudal country road, disguised shinobi blend seamlessly among farmers, woodcutters, and wandering monks.",
+      "characters": [],
+      "background": "",
+      "camera_angle": "wide_panoramic",
+      "camera_desc": "sweeping wide panoramic establishing shot",
+      "image": "assets/scenes/s_p084.jpg"
+    },
+    {
       "scene_id": "s359",
-      "index": 359,
+      "index": 370,
       "book_page": 85,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Ninjas were experts at fooling people.",
@@ -5092,7 +5224,7 @@
     },
     {
       "scene_id": "s360",
-      "index": 360,
+      "index": 371,
       "book_page": 85,
       "chapter": "6. The Art of Being Sneaky",
       "text": "They often used simple, everyday things for their work.",
@@ -5106,7 +5238,7 @@
     },
     {
       "scene_id": "s361",
-      "index": 361,
+      "index": 372,
       "book_page": 85,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Sometimes they took a walking stick with them, as many other people did.",
@@ -5120,7 +5252,7 @@
     },
     {
       "scene_id": "s362",
-      "index": 362,
+      "index": 373,
       "book_page": 85,
       "chapter": "6. The Art of Being Sneaky",
       "text": "But because the stick was hollow, they could hide poison darts or knives in it.",
@@ -5134,7 +5266,7 @@
     },
     {
       "scene_id": "s363",
-      "index": 363,
+      "index": 374,
       "book_page": 85,
       "chapter": "6. The Art of Being Sneaky",
       "text": "It took just one quick flick of their wrist to send a deadly weapon on its way!",
@@ -5148,7 +5280,7 @@
     },
     {
       "scene_id": "s364",
-      "index": 364,
+      "index": 375,
       "book_page": 86,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Japanese farmers often wore a large cone-shaped hat called a *kasa*.",
@@ -5162,7 +5294,7 @@
     },
     {
       "scene_id": "s365",
-      "index": 365,
+      "index": 376,
       "book_page": 86,
       "chapter": "6. The Art of Being Sneaky",
       "text": "These hats were great hiding places for a ninja's knife or arrows.",
@@ -5176,7 +5308,7 @@
     },
     {
       "scene_id": "s366",
-      "index": 366,
+      "index": 377,
       "book_page": 86,
       "chapter": "6. The Art of Being Sneaky",
       "text": "They also hid his face from view.",
@@ -5190,7 +5322,7 @@
     },
     {
       "scene_id": "s367",
-      "index": 367,
+      "index": 378,
       "book_page": 86,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Wandering flute players were also normal sights in feudal Japan.",
@@ -5204,7 +5336,7 @@
     },
     {
       "scene_id": "s368",
-      "index": 368,
+      "index": 379,
       "book_page": 86,
       "chapter": "6. The Art of Being Sneaky",
       "text": "They played long",
@@ -5218,7 +5350,7 @@
     },
     {
       "scene_id": "s369",
-      "index": 369,
+      "index": 380,
       "book_page": 87,
       "chapter": "6. The Art of Being Sneaky",
       "text": "bamboo flutes called *shakuhachis* (shock-ooh-hah-chees).",
@@ -5232,7 +5364,7 @@
     },
     {
       "scene_id": "s370",
-      "index": 370,
+      "index": 381,
       "book_page": 87,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Ninjas usually didn't make",
@@ -5246,7 +5378,7 @@
     },
     {
       "scene_id": "s371",
-      "index": 371,
+      "index": 382,
       "book_page": 88,
       "chapter": "6. The Art of Being Sneaky",
       "text": "music with them.",
@@ -5260,7 +5392,7 @@
     },
     {
       "scene_id": "s372",
-      "index": 372,
+      "index": 383,
       "book_page": 88,
       "chapter": "6. The Art of Being Sneaky",
       "text": "They used them for blowguns that shot poison darts.",
@@ -5275,7 +5407,7 @@
     },
     {
       "scene_id": "s373",
-      "index": 373,
+      "index": 384,
       "book_page": 88,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Or they banged someone over the head with them!",
@@ -5289,7 +5421,7 @@
     },
     {
       "scene_id": "s374",
-      "index": 374,
+      "index": 385,
       "book_page": 89,
       "chapter": "6. The Art of Being Sneaky",
       "text": "If a ninja wanted to leave a message for another ninja, he wrote it on a wall with a piece of chalk.",
@@ -5303,7 +5435,7 @@
     },
     {
       "scene_id": "s375",
-      "index": 375,
+      "index": 386,
       "book_page": 89,
       "chapter": "6. The Art of Being Sneaky",
       "text": "After the other ninja read the message, he could easily erase it.",
@@ -5317,7 +5449,7 @@
     },
     {
       "scene_id": "s376",
-      "index": 376,
+      "index": 387,
       "book_page": 89,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Ninjas could also let other ninjas know where they were going by dropping colored rice on the ground to make trails.",
@@ -5331,7 +5463,7 @@
     },
     {
       "scene_id": "s377",
-      "index": 377,
+      "index": 388,
       "book_page": 90,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Often a ninja's job was to spy on the enemy and report back to the person who hired him.",
@@ -5345,7 +5477,7 @@
     },
     {
       "scene_id": "s378",
-      "index": 378,
+      "index": 389,
       "book_page": 90,
       "chapter": "6. The Art of Being Sneaky",
       "text": "When ninjas spied, they had to stay out of sight.",
@@ -5359,7 +5491,7 @@
     },
     {
       "scene_id": "s379",
-      "index": 379,
+      "index": 390,
       "book_page": 90,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Because they were so limber, ninjas could hide in very small spaces.",
@@ -5373,7 +5505,7 @@
     },
     {
       "scene_id": "s380",
-      "index": 380,
+      "index": 391,
       "book_page": 90,
       "chapter": "6. The Art of Being Sneaky",
       "text": "They often curled up into a ball and slowed down their breathing so no one could hear them.",
@@ -5387,7 +5519,7 @@
     },
     {
       "scene_id": "s381",
-      "index": 381,
+      "index": 392,
       "book_page": 90,
       "chapter": "6. The Art of Being Sneaky",
       "text": "They called this quail hiding, because they looked like quails resting on the ground.",
@@ -5401,7 +5533,7 @@
     },
     {
       "scene_id": "s382",
-      "index": 382,
+      "index": 393,
       "book_page": 90,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Trees also made good hiding places.",
@@ -5415,7 +5547,7 @@
     },
     {
       "scene_id": "s383",
-      "index": 383,
+      "index": 394,
       "book_page": 90,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Ninjas would sit high up in the branches, hidden among the leaves, and stay there for hours.",
@@ -5429,7 +5561,7 @@
     },
     {
       "scene_id": "s384",
-      "index": 384,
+      "index": 395,
       "book_page": 90,
       "chapter": "6. The Art of Being Sneaky",
       "text": "There are some stories that they tied their long sashes between the",
@@ -5443,7 +5575,7 @@
     },
     {
       "scene_id": "s385",
-      "index": 385,
+      "index": 396,
       "book_page": 91,
       "chapter": "6. The Art of Being Sneaky",
       "text": "branches to make hammocks where they could rest without being seen.",
@@ -5457,7 +5589,7 @@
     },
     {
       "scene_id": "s386",
-      "index": 386,
+      "index": 397,
       "book_page": 91,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Hiding underwater isn't easy.",
@@ -5471,7 +5603,7 @@
     },
     {
       "scene_id": "s387",
-      "index": 387,
+      "index": 398,
       "book_page": 91,
       "chapter": "6. The Art of Being Sneaky",
       "text": "When ninjas needed to hide or spy, they sometimes hid in the water.",
@@ -5485,7 +5617,7 @@
     },
     {
       "scene_id": "s388",
-      "index": 388,
+      "index": 399,
       "book_page": 91,
       "chapter": "6. The Art of Being Sneaky",
       "text": "They gathered up a water plant called duckweed and covered the surface of the",
@@ -5499,7 +5631,7 @@
     },
     {
       "scene_id": "s389",
-      "index": 389,
+      "index": 400,
       "book_page": 92,
       "chapter": "6. The Art of Being Sneaky",
       "text": "water with it.",
@@ -5513,7 +5645,7 @@
     },
     {
       "scene_id": "s390",
-      "index": 390,
+      "index": 401,
       "book_page": 92,
       "chapter": "6. The Art of Being Sneaky",
       "text": "The weeds hid their heads while they were in the water.",
@@ -5527,7 +5659,7 @@
     },
     {
       "scene_id": "s391",
-      "index": 391,
+      "index": 402,
       "book_page": 92,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Then ninjas could check on their enemies if they happened to pass by.",
@@ -5541,7 +5673,7 @@
     },
     {
       "scene_id": "s392",
-      "index": 392,
+      "index": 403,
       "book_page": 92,
       "chapter": "6. The Art of Being Sneaky",
       "text": "All people saw was a pond covered in weeds.",
@@ -5555,7 +5687,7 @@
     },
     {
       "scene_id": "s393",
-      "index": 393,
+      "index": 404,
       "book_page": 92,
       "chapter": "6. The Art of Being Sneaky",
       "text": "They didn't know a ninja's eyes were watching their every move.",
@@ -5569,7 +5701,7 @@
     },
     {
       "scene_id": "s394",
-      "index": 394,
+      "index": 405,
       "book_page": 92,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Ninjas often wore disguises.",
@@ -5584,7 +5716,7 @@
     },
     {
       "scene_id": "s395",
-      "index": 395,
+      "index": 406,
       "book_page": 92,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Sometimes they looked like Buddhist monks or priests.",
@@ -5598,7 +5730,7 @@
     },
     {
       "scene_id": "s396",
-      "index": 396,
+      "index": 407,
       "book_page": 92,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Or sometimes they dressed up like women or farmers or flute players.",
@@ -5613,7 +5745,7 @@
     },
     {
       "scene_id": "s397",
-      "index": 397,
+      "index": 408,
       "book_page": 92,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Sometimes they seemed to be merchants with things to sell.",
@@ -5627,7 +5759,7 @@
     },
     {
       "scene_id": "s398",
-      "index": 398,
+      "index": 409,
       "book_page": 92,
       "chapter": "6. The Art of Being Sneaky",
       "text": "If people met a man gathering wood in the forest . . . well, that could be a ninja, too.",
@@ -5641,7 +5773,7 @@
     },
     {
       "scene_id": "s399",
-      "index": 399,
+      "index": 410,
       "book_page": 92,
       "chapter": "6. The Art of Being Sneaky",
       "text": "You just never knew who was a ninja!",
@@ -5655,7 +5787,7 @@
     },
     {
       "scene_id": "s400",
-      "index": 400,
+      "index": 411,
       "book_page": 93,
       "chapter": "6. The Art of Being Sneaky",
       "text": "In 1558, a group of forty-eight ninjas got into Sawayama Castle by carrying lanterns they'd made to look just like the ones that soldiers in the castle used.",
@@ -5669,7 +5801,7 @@
     },
     {
       "scene_id": "s401",
-      "index": 401,
+      "index": 412,
       "book_page": 93,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Everyone was so confused that it gave the ninjas time to set fire to the castle and escape.",
@@ -5683,7 +5815,7 @@
     },
     {
       "scene_id": "s402",
-      "index": 402,
+      "index": 413,
       "book_page": 94,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Ninja families formed guilds, or groups.",
@@ -5698,7 +5830,7 @@
     },
     {
       "scene_id": "s403",
-      "index": 403,
+      "index": 414,
       "book_page": 94,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Each family lived in a certain area and had its own ninja business.",
@@ -5712,7 +5844,7 @@
     },
     {
       "scene_id": "s404",
-      "index": 404,
+      "index": 415,
       "book_page": 94,
       "chapter": "6. The Art of Being Sneaky",
       "text": "Depending on what they did, members of a ninja family had different ranks.",
@@ -5726,7 +5858,7 @@
     },
     {
       "scene_id": "s405",
-      "index": 405,
+      "index": 416,
       "book_page": 94,
       "chapter": "6. The Art of Being Sneaky",
       "text": "A head ninja, or *jonin*, decided which ninjas should be hired and for what job.",
@@ -5741,7 +5873,7 @@
     },
     {
       "scene_id": "s406",
-      "index": 406,
+      "index": 417,
       "book_page": 94,
       "chapter": "6. The Art of Being Sneaky",
       "text": "He gave orders to his assistants, who planned how the work should be done.",
@@ -5755,7 +5887,7 @@
     },
     {
       "scene_id": "s407",
-      "index": 407,
+      "index": 418,
       "book_page": 94,
       "chapter": "6. The Art of Being Sneaky",
       "text": "The ninjas who went on the missions were the *genin*.",
@@ -5769,7 +5901,7 @@
     },
     {
       "scene_id": "s408",
-      "index": 408,
+      "index": 419,
       "book_page": 94,
       "chapter": "6. The Art of Being Sneaky",
       "text": "They were the lowest-ranking ninjas and usually came from poor farming families.",
@@ -5783,7 +5915,7 @@
     },
     {
       "scene_id": "s409",
-      "index": 409,
+      "index": 420,
       "book_page": 94,
       "chapter": "6. The Art of Being Sneaky",
       "text": "At times, the jonin sent his ninjas out to work in teams.",
@@ -5798,7 +5930,7 @@
     },
     {
       "scene_id": "s410",
-      "index": 410,
+      "index": 421,
       "book_page": 94,
       "chapter": "6. The Art of Being Sneaky",
       "text": "They used special codes and passwords to communicate with each other.",
@@ -5812,7 +5944,7 @@
     },
     {
       "scene_id": "s411",
-      "index": 411,
+      "index": 422,
       "book_page": 94,
       "chapter": "6. The Art of Being Sneaky",
       "text": "If the team climbed walls, they made",
@@ -5826,7 +5958,7 @@
     },
     {
       "scene_id": "s412",
-      "index": 412,
+      "index": 423,
       "book_page": 95,
       "chapter": "6. The Art of Being Sneaky",
       "text": "a human ladder with their backs or by standing on each other's shoulders.",
@@ -5840,7 +5972,7 @@
     },
     {
       "scene_id": "s413",
-      "index": 413,
+      "index": 424,
       "book_page": 95,
       "chapter": "6. The Art of Being Sneaky",
       "text": "If one ninja was dangerous, think how scary a team of ninjas could be!",
@@ -5853,8 +5985,20 @@
       "image": "assets/scenes/s413.jpg"
     },
     {
+      "scene_id": "s_p096",
+      "index": 425,
+      "book_page": 96,
+      "chapter": "7. Ninja Fighting",
+      "text": "[Chapter 7 Opener] Inside a shadowed wooden corridor lined with lattice sliding doors, a shinobi crouches alertly in stealth.",
+      "characters": [],
+      "background": "",
+      "camera_angle": "backlit_silhouette",
+      "camera_desc": "atmospheric backlit rim-lit silhouette shot",
+      "image": "assets/scenes/s_p096.jpg"
+    },
+    {
       "scene_id": "s414",
-      "index": 414,
+      "index": 426,
       "book_page": 97,
       "chapter": "7. Ninja Fighting",
       "text": "Ninjas didn't fight like the samurai.",
@@ -5869,7 +6013,7 @@
     },
     {
       "scene_id": "s415",
-      "index": 415,
+      "index": 427,
       "book_page": 97,
       "chapter": "7. Ninja Fighting",
       "text": "They didn't have a set of rules to follow.",
@@ -5883,7 +6027,7 @@
     },
     {
       "scene_id": "s416",
-      "index": 416,
+      "index": 428,
       "book_page": 97,
       "chapter": "7. Ninja Fighting",
       "text": "They never fought anyone face to face unless there was no choice.",
@@ -5897,7 +6041,7 @@
     },
     {
       "scene_id": "s417",
-      "index": 417,
+      "index": 429,
       "book_page": 97,
       "chapter": "7. Ninja Fighting",
       "text": "Ninjas struck people from behind by throwing knives or darts from their hiding places.",
@@ -5911,7 +6055,7 @@
     },
     {
       "scene_id": "s418",
-      "index": 418,
+      "index": 430,
       "book_page": 97,
       "chapter": "7. Ninja Fighting",
       "text": "Often their victims didn't know what hit them!",
@@ -5925,7 +6069,7 @@
     },
     {
       "scene_id": "s419",
-      "index": 419,
+      "index": 431,
       "book_page": 98,
       "chapter": "7. Ninja Fighting",
       "text": "The *chigiriki* was a hollow stick about two feet long with a chain at the end.",
@@ -5939,7 +6083,7 @@
     },
     {
       "scene_id": "s420",
-      "index": 420,
+      "index": 432,
       "book_page": 98,
       "chapter": "7. Ninja Fighting",
       "text": "The chain had spikes on its tip or a ball with lots of sharp points.",
@@ -5953,7 +6097,7 @@
     },
     {
       "scene_id": "s421",
-      "index": 421,
+      "index": 433,
       "book_page": 98,
       "chapter": "7. Ninja Fighting",
       "text": "Ninjas used their chigiriki to tangle up their enemy's weapons.",
@@ -5967,7 +6111,7 @@
     },
     {
       "scene_id": "s422",
-      "index": 422,
+      "index": 434,
       "book_page": 98,
       "chapter": "7. Ninja Fighting",
       "text": "They could also hit someone with it and then quickly fit the chain back into the hollow stick.",
@@ -5981,7 +6125,7 @@
     },
     {
       "scene_id": "s423",
-      "index": 423,
+      "index": 435,
       "book_page": 98,
       "chapter": "7. Ninja Fighting",
       "text": "No one knew that a deadly weapon was hidden inside a plain old stick.",
@@ -5995,7 +6139,7 @@
     },
     {
       "scene_id": "s424",
-      "index": 424,
+      "index": 436,
       "book_page": 99,
       "chapter": "7. Ninja Fighting",
       "text": "*Shuriken* were sharp pieces of metal that came in different shapes.",
@@ -6009,7 +6153,7 @@
     },
     {
       "scene_id": "s425",
-      "index": 425,
+      "index": 437,
       "book_page": 99,
       "chapter": "7. Ninja Fighting",
       "text": "They made good tools for digging, cutting rope, or removing nails.",
@@ -6023,7 +6167,7 @@
     },
     {
       "scene_id": "s426",
-      "index": 426,
+      "index": 438,
       "book_page": 99,
       "chapter": "7. Ninja Fighting",
       "text": "Shuriken could be used as weapons, too.",
@@ -6037,7 +6181,7 @@
     },
     {
       "scene_id": "s427",
-      "index": 427,
+      "index": 439,
       "book_page": 99,
       "chapter": "7. Ninja Fighting",
       "text": "Ninjas could slash someone with their shuriken or throw them to distract people or slow them down.",
@@ -6051,7 +6195,7 @@
     },
     {
       "scene_id": "s428",
-      "index": 428,
+      "index": 440,
       "book_page": 99,
       "chapter": "7. Ninja Fighting",
       "text": "They may have also dipped them in poison and buried them in hopes that an enemy might step on one.",
@@ -6065,7 +6209,7 @@
     },
     {
       "scene_id": "s429",
-      "index": 429,
+      "index": 441,
       "book_page": 100,
       "chapter": "7. Ninja Fighting",
       "text": "A *fukiya* was a blowgun about three feet long.",
@@ -6080,7 +6224,7 @@
     },
     {
       "scene_id": "s430",
-      "index": 430,
+      "index": 442,
       "book_page": 100,
       "chapter": "7. Ninja Fighting",
       "text": "Ninjas used them to shoot darts at their victims.",
@@ -6094,7 +6238,7 @@
     },
     {
       "scene_id": "s431",
-      "index": 431,
+      "index": 443,
       "book_page": 100,
       "chapter": "7. Ninja Fighting",
       "text": "Some of the darts were tipped with poison.",
@@ -6108,7 +6252,7 @@
     },
     {
       "scene_id": "s432",
-      "index": 432,
+      "index": 444,
       "book_page": 100,
       "chapter": "7. Ninja Fighting",
       "text": "It took a lot of practice to use the fukiya.",
@@ -6122,7 +6266,7 @@
     },
     {
       "scene_id": "s433",
-      "index": 433,
+      "index": 445,
       "book_page": 100,
       "chapter": "7. Ninja Fighting",
       "text": "Ninjas worked to be strong enough to hold the gun up for long periods of",
@@ -6137,7 +6281,7 @@
     },
     {
       "scene_id": "s434",
-      "index": 434,
+      "index": 446,
       "book_page": 101,
       "chapter": "7. Ninja Fighting",
       "text": "time.",
@@ -6151,7 +6295,7 @@
     },
     {
       "scene_id": "s435",
-      "index": 435,
+      "index": 447,
       "book_page": 101,
       "chapter": "7. Ninja Fighting",
       "text": "They also learned to control their breath so they could make sure the dart went the right distance.",
@@ -6165,7 +6309,7 @@
     },
     {
       "scene_id": "s436",
-      "index": 436,
+      "index": 448,
       "book_page": 101,
       "chapter": "7. Ninja Fighting",
       "text": "The harder they breathed out, the farther the dart went.",
@@ -6179,7 +6323,7 @@
     },
     {
       "scene_id": "s437",
-      "index": 437,
+      "index": 449,
       "book_page": 101,
       "chapter": "7. Ninja Fighting",
       "text": "There are stories that ninjas used their blowguns as snorkels when they hid underwater or in the snow.",
@@ -6194,7 +6338,7 @@
     },
     {
       "scene_id": "s438",
-      "index": 438,
+      "index": 450,
       "book_page": 101,
       "chapter": "7. Ninja Fighting",
       "text": "Ninjas also used the same weapons that regular soldiers used.",
@@ -6208,7 +6352,7 @@
     },
     {
       "scene_id": "s439",
-      "index": 439,
+      "index": 451,
       "book_page": 101,
       "chapter": "7. Ninja Fighting",
       "text": "They were skillful with short swords, knives, bows, battle-axes, and spears.",
@@ -6222,7 +6366,7 @@
     },
     {
       "scene_id": "s440",
-      "index": 440,
+      "index": 452,
       "book_page": 101,
       "chapter": "7. Ninja Fighting",
       "text": "But if they were spotted carrying weapons of any kind, their secret was out!",
@@ -6236,7 +6380,7 @@
     },
     {
       "scene_id": "s441",
-      "index": 441,
+      "index": 453,
       "book_page": 102,
       "chapter": "7. Ninja Fighting",
       "text": "No one was ever really safe in feudal Japan, even people who lived in the most protected castles.",
@@ -6250,7 +6394,7 @@
     },
     {
       "scene_id": "s442",
-      "index": 442,
+      "index": 454,
       "book_page": 102,
       "chapter": "7. Ninja Fighting",
       "text": "For extra security, they hid weapons all over the place.",
@@ -6264,7 +6408,7 @@
     },
     {
       "scene_id": "s443",
-      "index": 443,
+      "index": 455,
       "book_page": 102,
       "chapter": "7. Ninja Fighting",
       "text": "To feel safer, people put special floors called nightingale floors in some of their palaces.",
@@ -6278,7 +6422,7 @@
     },
     {
       "scene_id": "s444",
-      "index": 444,
+      "index": 456,
       "book_page": 102,
       "chapter": "7. Ninja Fighting",
       "text": "The floors had nails and hinges that rubbed together when someone walked over them.",
@@ -6292,7 +6436,7 @@
     },
     {
       "scene_id": "s445",
-      "index": 445,
+      "index": 457,
       "book_page": 102,
       "chapter": "7. Ninja Fighting",
       "text": "The rubbing created chirping noises that sounded like birds.",
@@ -6306,7 +6450,7 @@
     },
     {
       "scene_id": "s446",
-      "index": 446,
+      "index": 458,
       "book_page": 102,
       "chapter": "7. Ninja Fighting",
       "text": "The sounds alerted people in the castle when someone was there.",
@@ -6320,7 +6464,7 @@
     },
     {
       "scene_id": "s447",
-      "index": 447,
+      "index": 459,
       "book_page": 102,
       "chapter": "7. Ninja Fighting",
       "text": "Nijo Castle was built nearly 400 years ago.",
@@ -6334,7 +6478,7 @@
     },
     {
       "scene_id": "s448",
-      "index": 448,
+      "index": 460,
       "book_page": 102,
       "chapter": "7. Ninja Fighting",
       "text": "Its nightingale floors are still chirping away today.",
@@ -6347,8 +6491,32 @@
       "image": "assets/scenes/s448.jpg"
     },
     {
+      "scene_id": "s_p103",
+      "index": 461,
+      "book_page": 103,
+      "chapter": "7. Ninja Fighting",
+      "text": "[Nightingale Floors] A shinobi creeps carefully across the polished cypress floorboards of Nijo Castle, where hidden nails chirp like birds at every step.",
+      "characters": [],
+      "background": "",
+      "camera_angle": "extreme_closeup_macro",
+      "camera_desc": "low floor-level close-up tension shot",
+      "image": "assets/scenes/s_p103.jpg"
+    },
+    {
+      "scene_id": "s_p104",
+      "index": 462,
+      "book_page": 104,
+      "chapter": "8. The End of Ninjas and Samurai",
+      "text": "[Chapter 8 Opener] Modern Tokyo skyscrapers rise beneath snow-capped Mount Fuji and an airplane overhead, showing how Japan transformed into a modern nation.",
+      "characters": [],
+      "background": "",
+      "camera_angle": "wide_panoramic",
+      "camera_desc": "sweeping wide panoramic modern cityscape shot",
+      "image": "assets/scenes/s_p104.jpg"
+    },
+    {
       "scene_id": "s449",
-      "index": 449,
+      "index": 463,
       "book_page": 105,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "Everything comes to an end.",
@@ -6362,7 +6530,7 @@
     },
     {
       "scene_id": "s450",
-      "index": 450,
+      "index": 464,
       "book_page": 105,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "For the ninjas, their end came after a battle over control of their lands.",
@@ -6377,7 +6545,7 @@
     },
     {
       "scene_id": "s451",
-      "index": 451,
+      "index": 465,
       "book_page": 105,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "For the samurai, Japan itself changed and became a new nation.",
@@ -6391,7 +6559,7 @@
     },
     {
       "scene_id": "s452",
-      "index": 452,
+      "index": 466,
       "book_page": 105,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "Ninjas began to fade away long before the samurai.",
@@ -6406,7 +6574,7 @@
     },
     {
       "scene_id": "s453",
-      "index": 453,
+      "index": 467,
       "book_page": 105,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "They had lived for many years in their mountain villages without control from daimyos or shoguns.",
@@ -6421,7 +6589,7 @@
     },
     {
       "scene_id": "s454",
-      "index": 454,
+      "index": 468,
       "book_page": 105,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "One of the most important ninja clans was the Iga.",
@@ -6435,7 +6603,7 @@
     },
     {
       "scene_id": "s455",
-      "index": 455,
+      "index": 469,
       "book_page": 105,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "In 1579, a warlord named Oda",
@@ -6449,7 +6617,7 @@
     },
     {
       "scene_id": "s456",
-      "index": 456,
+      "index": 470,
       "book_page": 106,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "Nobunaga wanted to rule the Iga ninjas and their lands.",
@@ -6464,7 +6632,7 @@
     },
     {
       "scene_id": "s457",
-      "index": 457,
+      "index": 471,
       "book_page": 106,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "But these ninjas heard about his plan.",
@@ -6478,7 +6646,7 @@
     },
     {
       "scene_id": "s458",
-      "index": 458,
+      "index": 472,
       "book_page": 106,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "They attacked his castle and burned it down to the ground.",
@@ -6492,7 +6660,7 @@
     },
     {
       "scene_id": "s459",
-      "index": 459,
+      "index": 473,
       "book_page": 107,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "To punish them, in 1581, Oda Nobunaga led 40,000 warriors to fight 4,000 Iga ninjas in their hilltop fort.",
@@ -6507,7 +6675,7 @@
     },
     {
       "scene_id": "s460",
-      "index": 460,
+      "index": 474,
       "book_page": 107,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "He and his army attacked from all directions.",
@@ -6521,7 +6689,7 @@
     },
     {
       "scene_id": "s461",
-      "index": 461,
+      "index": 475,
       "book_page": 107,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "Though the ninjas fought bravely, the huge army was too much for them.",
@@ -6535,7 +6703,7 @@
     },
     {
       "scene_id": "s462",
-      "index": 462,
+      "index": 476,
       "book_page": 107,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "Oda Nobunaga captured the fort and killed many ninjas and their families.",
@@ -6550,7 +6718,7 @@
     },
     {
       "scene_id": "s463",
-      "index": 463,
+      "index": 477,
       "book_page": 107,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "The ninjas who escaped made their way to other parts of Japan.",
@@ -6564,7 +6732,7 @@
     },
     {
       "scene_id": "s464",
-      "index": 464,
+      "index": 478,
       "book_page": 107,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "This battle ended a time when ninjas were free to rule over themselves.",
@@ -6579,7 +6747,7 @@
     },
     {
       "scene_id": "s465",
-      "index": 465,
+      "index": 479,
       "book_page": 107,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "From then on, the ninja way of life gradually disappeared.",
@@ -6593,7 +6761,7 @@
     },
     {
       "scene_id": "s466",
-      "index": 466,
+      "index": 480,
       "book_page": 107,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "The samurai lasted longer than the ninjas.",
@@ -6608,7 +6776,7 @@
     },
     {
       "scene_id": "s467",
-      "index": 467,
+      "index": 481,
       "book_page": 107,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "But over 400 years ago, Japan began to change.",
@@ -6622,7 +6790,7 @@
     },
     {
       "scene_id": "s468",
-      "index": 468,
+      "index": 482,
       "book_page": 107,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "Cities grew, and many people left the countryside to work in them.",
@@ -6636,7 +6804,7 @@
     },
     {
       "scene_id": "s469",
-      "index": 469,
+      "index": 483,
       "book_page": 107,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "The",
@@ -6650,7 +6818,7 @@
     },
     {
       "scene_id": "s470",
-      "index": 470,
+      "index": 484,
       "book_page": 108,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "samurai began to work in government offices rather than on the battlefield, although their military skills were still important to them.",
@@ -6664,7 +6832,7 @@
     },
     {
       "scene_id": "s471",
-      "index": 471,
+      "index": 485,
       "book_page": 108,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "About 150 years ago, as it became easier to be in touch with other countries, there were many changes in Japan.",
@@ -6678,7 +6846,7 @@
     },
     {
       "scene_id": "s472",
-      "index": 472,
+      "index": 486,
       "book_page": 108,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "The shoguns and daimyos lost power.",
@@ -6693,7 +6861,7 @@
     },
     {
       "scene_id": "s473",
-      "index": 473,
+      "index": 487,
       "book_page": 108,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "In 1868, the government took away their lands.",
@@ -6707,7 +6875,7 @@
     },
     {
       "scene_id": "s474",
-      "index": 474,
+      "index": 488,
       "book_page": 108,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "With the end of the daimyos, the samurai lost their jobs.",
@@ -6722,7 +6890,7 @@
     },
     {
       "scene_id": "s475",
-      "index": 475,
+      "index": 489,
       "book_page": 108,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "In 1876, a new law said that they could no longer carry their precious swords with them.",
@@ -6737,7 +6905,7 @@
     },
     {
       "scene_id": "s476",
-      "index": 476,
+      "index": 490,
       "book_page": 108,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "Japan had entered a new world, and it didn't include samurai warriors.",
@@ -6751,7 +6919,7 @@
     },
     {
       "scene_id": "s477",
-      "index": 477,
+      "index": 491,
       "book_page": 108,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "As the years passed, men from samurai families often became top business and",
@@ -6765,7 +6933,7 @@
     },
     {
       "scene_id": "s478",
-      "index": 478,
+      "index": 492,
       "book_page": 109,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "government leaders.",
@@ -6779,7 +6947,7 @@
     },
     {
       "scene_id": "s479",
-      "index": 479,
+      "index": 493,
       "book_page": 109,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "Today, many Japanese honor their samurai ancestors.",
@@ -6793,7 +6961,7 @@
     },
     {
       "scene_id": "s480",
-      "index": 480,
+      "index": 494,
       "book_page": 109,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "They continue to think that honor, hard work, self-control, and respect are the most important things in life.",
@@ -6807,7 +6975,7 @@
     },
     {
       "scene_id": "s481",
-      "index": 481,
+      "index": 495,
       "book_page": 109,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "Some Japanese still perform tea ceremonies and practice many of the old skills like sword fighting and archery.",
@@ -6821,7 +6989,7 @@
     },
     {
       "scene_id": "s482",
-      "index": 482,
+      "index": 496,
       "book_page": 109,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "And for",
@@ -6835,7 +7003,7 @@
     },
     {
       "scene_id": "s483",
-      "index": 483,
+      "index": 497,
       "book_page": 110,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "fun, Japanese kids watch TV shows and movies about samurai and ninjas.",
@@ -6850,7 +7018,7 @@
     },
     {
       "scene_id": "s484",
-      "index": 484,
+      "index": 498,
       "book_page": 110,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "There are places in Japan today that help people imagine what life was like so long ago.",
@@ -6864,7 +7032,7 @@
     },
     {
       "scene_id": "s485",
-      "index": 485,
+      "index": 499,
       "book_page": 110,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "Many samurai castles and teahouses are still standing.",
@@ -6878,7 +7046,7 @@
     },
     {
       "scene_id": "s486",
-      "index": 486,
+      "index": 500,
       "book_page": 110,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "They remind us of a time when warriors fought without any fear of death.",
@@ -6893,7 +7061,7 @@
     },
     {
       "scene_id": "s487",
-      "index": 487,
+      "index": 501,
       "book_page": 110,
       "chapter": "8. The End of Ninjas and Samurai",
       "text": "And they also remind us of a time when ninjas carried out dangerous secret missions in a world that was often at war.",
@@ -6905,6 +7073,18 @@
       "camera_angle": "backlit_silhouette",
       "camera_desc": "atmospheric backlit rim-lit silhouette shot",
       "image": "assets/scenes/s487.jpg"
+    },
+    {
+      "scene_id": "s_p111",
+      "index": 502,
+      "book_page": 111,
+      "chapter": "8. The End of Ninjas and Samurai",
+      "text": "[Living Heritage] Today, Japanese children visit historic shrines and stone water basins, preserving the timeless traditions of their ancestors.",
+      "characters": [],
+      "background": "",
+      "camera_angle": "medium_three_quarter",
+      "camera_desc": "warm cinematic medium three-quarter shot",
+      "image": "assets/scenes/s_p111.jpg"
     }
   ]
 }

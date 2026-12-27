@@ -530,9 +530,9 @@
   </div>
 </div>
 
-<script src="data/reader_bundle.js"></script>
-<script src="data/vocab_dict.js"></script>
-<script src="data/illustrations_manifest.js"></script>
+<script src="data/reader_bundle.js?v=502"></script>
+<script src="data/vocab_dict.js?v=502"></script>
+<script src="data/illustrations_manifest.js?v=502"></script>
 <script>
 const DATA = window.READER_DATA;
 const VOCAB = window.VOCAB_DICT || {};
@@ -694,7 +694,10 @@ function render() {
                 <div class="scene-text">${renderClickableText(sc.text)}</div>
               </div>
             `;
-          }).join('') : p.body_paragraphs.map(para => `<p class="scene-text">${renderClickableText(para)}</p>`).join('')}
+          }).join('') : `
+            ${p.body_paragraphs.length ? p.body_paragraphs.map(para => `<p class="scene-text">${renderClickableText(para)}</p>`).join('') : ''}
+            <img class="scan-img" style="max-width:440px;margin:14px auto;display:block;" src="${p.scan}" alt="Book page ${p.book_page}" />
+          `}
           ${p.sidebars.map(sb => `<div class="sidebar-box"><strong>${sb.speaker || 'Fact Note'}:</strong> ${renderClickableText(sb.text || String(sb))}</div>`).join('')}
           ${p.captions.map(cap => `<div class="sidebar-box">📌 ${renderClickableText(cap)}</div>`).join('')}
         </article>
