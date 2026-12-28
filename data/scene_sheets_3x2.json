@@ -1,0 +1,1046 @@
+{
+  "total_sheets": 50,
+  "remaining_scenes": 295,
+  "sheets": [
+    {
+      "sheet_id": "sheet3x2_001",
+      "sheet_index": 1,
+      "scene_ids": [
+        "s185",
+        "s186",
+        "s187",
+        "s188",
+        "s197",
+        "s198"
+      ],
+      "angles": [
+        "extreme_closeup_macro",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "over_the_shoulder",
+        "extreme_closeup_macro",
+        "low_angle_heroic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Their spears had flat blades that could be between six inches and three feet long.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 2 (Top-Center square) [dramatic low-angle heroic shot looking upward]: Depict \"Some spears had such long wooden handles that a samurai on the ground could\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 3 (Top-Right square) [sweeping wide panoramic establishing shot]: Depict \"bring down a soldier on horseback from twenty feet away!\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 4 (Bottom-Left square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"Samurai used swords along with the bow and arrow.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 5 (Bottom-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Some even believed that their souls lived in their swords.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 6 (Bottom-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"Losing a sword was a terrible thing.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji."
+    },
+    {
+      "sheet_id": "sheet3x2_002",
+      "sheet_index": 2,
+      "scene_ids": [
+        "s199",
+        "s200",
+        "s201",
+        "s202",
+        "s203",
+        "s204"
+      ],
+      "angles": [
+        "wide_panoramic",
+        "over_the_shoulder",
+        "extreme_closeup_macro",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "over_the_shoulder"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [sweeping wide panoramic establishing shot]: Depict \"When a samurai boy was born, a small sword was placed in his room.\" featuring 8yo samurai boy trainee (boy topknot, dark-blue cotton kimono left-over-right, gray hakama) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 2 (Top-Center square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"He got his first real sword when he was about thirteen.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 3 (Top-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"During his life, he slept with his sword under his pillow.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 4 (Bottom-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"When an old samurai died, his sword was beside his bed.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 5 (Bottom-Center square) [sweeping wide panoramic establishing shot]: Depict \"Japanese sword makers created the most amazing weapons in history!\" featuring master swordsmith (white priest-style shiro-shozoku robe left-over-right, black eboshi, hammer) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in dimly lit Japanese swordsmith forge with glowing charcoal hearth and shimenawa rope. Panel 6 (Bottom-Right square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"For them, making a sword was a sacred duty.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji."
+    },
+    {
+      "sheet_id": "sheet3x2_003",
+      "sheet_index": 3,
+      "scene_ids": [
+        "s205",
+        "s206",
+        "s207",
+        "s208",
+        "s209",
+        "s210"
+      ],
+      "angles": [
+        "low_angle_heroic",
+        "extreme_closeup_macro",
+        "wide_panoramic",
+        "over_the_shoulder",
+        "low_angle_heroic",
+        "wide_panoramic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"Before they began work, they fasted and prayed.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 2 (Top-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Making a sword could take many months.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 3 (Top-Right square) [sweeping wide panoramic establishing shot]: Depict \"The sword makers' job was to make blades that stayed sharp and wouldn't break.\" featuring master swordsmith (white priest-style shiro-shozoku robe left-over-right, black eboshi, hammer) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in dimly lit Japanese swordsmith forge with glowing charcoal hearth and shimenawa rope. Panel 4 (Bottom-Left square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"To do this, they hammered layers of soft and hard steel together into thin sheets.\" featuring master swordsmith (white priest-style shiro-shozoku robe left-over-right, black eboshi, hammer) in dimly lit Japanese swordsmith forge with glowing charcoal hearth and shimenawa rope. Panel 5 (Bottom-Center square) [dramatic low-angle heroic shot looking upward]: Depict \"The inside was soft enough that it wouldn't snap.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 6 (Bottom-Right square) [sweeping wide panoramic establishing shot]: Depict \"The outside was hard enough to remain sharp.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji."
+    },
+    {
+      "sheet_id": "sheet3x2_004",
+      "sheet_index": 4,
+      "scene_ids": [
+        "s211",
+        "s212",
+        "s213",
+        "s214",
+        "s215",
+        "s216"
+      ],
+      "angles": [
+        "extreme_closeup_macro",
+        "over_the_shoulder",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "dynamic_diagonal_action",
+        "extreme_closeup_macro"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Samurai passed their swords down to their sons as family treasures.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 2 (Top-Center square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"In 1543, sailors from Portugal were shipwrecked on a Japanese island.\" featuring 1543 Portuguese sailor (bearded mariner, wool doublet, wooden-stock matchlock arquebus) in rocky 1543 southern Japanese island coast with shipwrecked Portuguese caravel. Panel 3 (Top-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"They showed people their matchlock guns.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in rocky 1543 southern Japanese island coast with shipwrecked Portuguese caravel. Panel 4 (Bottom-Left square) [sweeping wide panoramic establishing shot]: Depict \"The Japanese\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 5 (Bottom-Center square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"began making these, and soon samurai were fighting with them.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 6 (Bottom-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Owning a gun was a sign of importance.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji."
+    },
+    {
+      "sheet_id": "sheet3x2_005",
+      "sheet_index": 5,
+      "scene_ids": [
+        "s217",
+        "s218",
+        "s219",
+        "s220",
+        "s221",
+        "s222"
+      ],
+      "angles": [
+        "low_angle_heroic",
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "over_the_shoulder",
+        "extreme_closeup_macro",
+        "low_angle_heroic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"Warriors often painted their family crests on them.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 2 (Top-Center square) [sweeping wide panoramic establishing shot]: Depict \"The matchlock was popular for over 300 years.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 3 (Top-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"A short time after matchlocks, cannons were added to their lists of weapons.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 4 (Bottom-Left square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"Guns and cannons changed Japanese warfare forever.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 5 (Bottom-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Instead of fighting face to face, samurai could now fight from a distance.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 6 (Bottom-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"On hot days, samurai cooled off with fans called gunsen, which hung from their belts.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji."
+    },
+    {
+      "sheet_id": "sheet3x2_006",
+      "sheet_index": 6,
+      "scene_ids": [
+        "s223",
+        "s224",
+        "s225",
+        "s226",
+        "s227",
+        "s228"
+      ],
+      "angles": [
+        "wide_panoramic",
+        "over_the_shoulder",
+        "extreme_closeup_macro",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "over_the_shoulder"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [sweeping wide panoramic establishing shot]: Depict \"They had other kinds of fans that they used as weapons or as signals.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 2 (Top-Center square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"At home or when meeting a person of higher rank, a samurai usually didn't carry a sword with him.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 3 (Top-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"To be safe, he kept a heavy iron folding fan called a tessen at his fingertips.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 4 (Bottom-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"A tessen was handy for several things.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 5 (Bottom-Center square) [sweeping wide panoramic establishing shot]: Depict \"It could act as a shield to ward off arrows or spears.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 6 (Bottom-Right square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"If used as a hand flipper, it made a good swimming aid as well.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji."
+    },
+    {
+      "sheet_id": "sheet3x2_007",
+      "sheet_index": 7,
+      "scene_ids": [
+        "s229",
+        "s230",
+        "s231",
+        "s232",
+        "s233",
+        "s234"
+      ],
+      "angles": [
+        "dynamic_diagonal_action",
+        "extreme_closeup_macro",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "low_angle_heroic",
+        "wide_panoramic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"And if a samurai really needed to, he could throw it at anyone who threatened him.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 2 (Top-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Getting struck defensively by a heavy iron fan was really painful!\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 3 (Top-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"Gumbai were larger fans that didn't fold.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 4 (Bottom-Left square) [sweeping wide panoramic establishing shot]: Depict \"They were made of big metal disks.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 5 (Bottom-Center square) [dramatic low-angle heroic shot looking upward]: Depict \"The samurai used them as umbrellas and shields.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 6 (Bottom-Right square) [sweeping wide panoramic establishing shot]: Depict \"Commanders also pointed with them to signal their troops.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji."
+    },
+    {
+      "sheet_id": "sheet3x2_008",
+      "sheet_index": 8,
+      "scene_ids": [
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240"
+      ],
+      "angles": [
+        "backlit_silhouette",
+        "extreme_closeup_macro",
+        "low_angle_heroic",
+        "backlit_silhouette",
+        "wide_panoramic",
+        "extreme_closeup_macro"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [atmospheric backlit rim-lit silhouette shot]: Depict \"Medieval knights in Europe wore very heavy armor.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in moonlit feudal castle tiled rooftops, cedar fences, and warm distant lanterns. Panel 2 (Top-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"They couldn't run and could hardly walk.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 3 (Top-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"Their helmets alone might have weighed over forty pounds!\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 4 (Bottom-Left square) [atmospheric backlit rim-lit silhouette shot]: Depict \"In many ways, samurai armor worked better than the armor that knights wore.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in moonlit feudal castle tiled rooftops, cedar fences, and warm distant lanterns. Panel 5 (Bottom-Center square) [sweeping wide panoramic establishing shot]: Depict \"It was light enough to pack up neatly and carry around in a box.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 6 (Bottom-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"It weighed about twenty-five pounds.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke."
+    },
+    {
+      "sheet_id": "sheet3x2_009",
+      "sheet_index": 9,
+      "scene_ids": [
+        "s241",
+        "s242",
+        "s243",
+        "s244",
+        "s245",
+        "s246"
+      ],
+      "angles": [
+        "dynamic_diagonal_action",
+        "low_angle_heroic",
+        "over_the_shoulder",
+        "wide_panoramic",
+        "low_angle_heroic",
+        "wide_panoramic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"If need be, a samurai could put on his war gear quickly and race off to fight.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 2 (Top-Center square) [dramatic low-angle heroic shot looking upward]: Depict \"The first thing samurai put on when dressing for battle was a robe, or kimono.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 3 (Top-Right square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"Then they pulled on baggy pants and thigh and shin guards.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 4 (Bottom-Left square) [sweeping wide panoramic establishing shot]: Depict \"These acted as padding underneath the armor.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 5 (Bottom-Center square) [dramatic low-angle heroic shot looking upward]: Depict \"Samurai armor was made up of small iron scales sewn together with silk cords.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 6 (Bottom-Right square) [sweeping wide panoramic establishing shot]: Depict \"A warrior moved easily in it, but it still gave him good protection.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji."
+    },
+    {
+      "sheet_id": "sheet3x2_010",
+      "sheet_index": 10,
+      "scene_ids": [
+        "s247",
+        "s248",
+        "s249",
+        "s250",
+        "s251",
+        "s252"
+      ],
+      "angles": [
+        "extreme_closeup_macro",
+        "over_the_shoulder",
+        "low_angle_heroic",
+        "extreme_closeup_macro",
+        "wide_panoramic",
+        "over_the_shoulder"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"After taking off his thigh guards, the samurai was able to leap off his horse and climb over walls or wade through rice paddies.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in moonlit feudal castle tiled rooftops, cedar fences, and warm distant lanterns. Panel 2 (Top-Center square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"If an enemy's weapon cut his armor's silk cords, it could be easily mended.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 3 (Top-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"Man-to-man combat in the days of the samurai was intense historical.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 4 (Bottom-Left square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Samurai wore gloves and iron collars for protection from swords, spears, and arrows.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 5 (Bottom-Center square) [sweeping wide panoramic establishing shot]: Depict \"They wore an iron face mask as well.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 6 (Bottom-Right square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"Helmets covered their heads and the back of\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke."
+    },
+    {
+      "sheet_id": "sheet3x2_011",
+      "sheet_index": 11,
+      "scene_ids": [
+        "s253",
+        "s254",
+        "s255",
+        "s256",
+        "s257",
+        "s258"
+      ],
+      "angles": [
+        "low_angle_heroic",
+        "extreme_closeup_macro",
+        "wide_panoramic",
+        "over_the_shoulder",
+        "dynamic_diagonal_action",
+        "extreme_closeup_macro"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"their necks.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 2 (Top-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Some helmets were amazing!\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 3 (Top-Right square) [sweeping wide panoramic establishing shot]: Depict \"They were shaped like devils, dragons, rhinoceros horns, and even eggplants!\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 4 (Bottom-Left square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"To keep their heads cool under their heavy helmets, samurai wore their hair in a topknot called a chomage.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 5 (Bottom-Center square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"Before a battle,\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 6 (Bottom-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"they shaved the tops of their heads and left their hair long on the sides.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji."
+    },
+    {
+      "sheet_id": "sheet3x2_012",
+      "sheet_index": 12,
+      "scene_ids": [
+        "s259",
+        "s260",
+        "s261",
+        "s262",
+        "s263",
+        "s264"
+      ],
+      "angles": [
+        "low_angle_heroic",
+        "wide_panoramic",
+        "low_angle_heroic",
+        "dynamic_diagonal_action",
+        "wide_panoramic",
+        "extreme_closeup_macro"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"At times, samurai dyed their teeth black before a battle because they thought white teeth were ugly.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 2 (Top-Center square) [sweeping wide panoramic establishing shot]: Depict \"They wanted to look their best if they were defeated in battle!\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 3 (Top-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"When a daimyo decided to go to war, he had to make sure he had enough soldiers.\" featuring feudal daimyo lord (gilded black armor, forest-green brocade jinbaori, iron gunbai fan) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 4 (Bottom-Left square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"Because of the feudal system, all men and boys under a daimyo's rule were supposed to fight for him if they were able.\" featuring feudal daimyo lord (gilded black armor, forest-green brocade jinbaori, iron gunbai fan) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 5 (Bottom-Center square) [sweeping wide panoramic establishing shot]: Depict \"The men stopped their work in the fields or shops and signed on for training to be foot soldiers.\" featuring ashigaru peasant foot soldier (conical iron jingasa hat, iron breastplate over brown hemp tunic) in bustling feudal wooden castle town street below hilltop castle. Panel 6 (Bottom-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Foot soldiers didn't ride horses or wear helmets like the\" featuring ashigaru peasant foot soldier (conical iron jingasa hat, iron breastplate over brown hemp tunic) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in bustling feudal wooden castle town street below hilltop castle."
+    },
+    {
+      "sheet_id": "sheet3x2_013",
+      "sheet_index": 13,
+      "scene_ids": [
+        "s265",
+        "s266",
+        "s267",
+        "s268",
+        "s269",
+        "s270"
+      ],
+      "angles": [
+        "low_angle_heroic",
+        "extreme_closeup_macro",
+        "wide_panoramic",
+        "dynamic_diagonal_action",
+        "low_angle_heroic",
+        "wide_panoramic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"samurai.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 2 (Top-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Instead they wore cone-shaped metal hats and fought on the ground, using clubs, spears, bows and arrows, and different kinds of swords.\" featuring ashigaru peasant foot soldier (conical iron jingasa hat, iron breastplate over brown hemp tunic) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 3 (Top-Right square) [sweeping wide panoramic establishing shot]: Depict \"The samurai got all the glory, but the peasant foot soldiers helped win the wars!\" featuring ashigaru peasant foot soldier (conical iron jingasa hat, iron breastplate over brown hemp tunic) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 4 (Bottom-Left square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"Sometimes as many as 30,000 soldiers marched off to battle with their daimyo.\" featuring feudal daimyo lord (gilded black armor, forest-green brocade jinbaori, iron gunbai fan) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 5 (Bottom-Center square) [dramatic low-angle heroic shot looking upward]: Depict \"The men had little flags sewn on their clothes with their daimyo's colors or symbol.\" featuring feudal daimyo lord (gilded black armor, forest-green brocade jinbaori, iron gunbai fan) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 6 (Bottom-Right square) [sweeping wide panoramic establishing shot]: Depict \"The flags helped the soldiers see who was on their side.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke."
+    },
+    {
+      "sheet_id": "sheet3x2_014",
+      "sheet_index": 14,
+      "scene_ids": [
+        "s271",
+        "s272",
+        "s273",
+        "s274",
+        "s275",
+        "s276"
+      ],
+      "angles": [
+        "extreme_closeup_macro",
+        "dynamic_diagonal_action",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "dynamic_diagonal_action",
+        "extreme_closeup_macro"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"The daimyo and his generals carried large banners so their men could find them.\" featuring feudal daimyo lord (gilded black armor, forest-green brocade jinbaori, iron gunbai fan) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 2 (Top-Center square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"During the fighting, drums and conch shells sounded out calls to the troops telling them what to do.\" featuring Hojo Soun (elder Sengoku samurai patriarch, chonmage, dark charcoal kimono left-over-right, hakama) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 3 (Top-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"Samurai preferred to fight in hand-to-\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 4 (Bottom-Left square) [sweeping wide panoramic establishing shot]: Depict \"hand combat with other samurai of the same rank.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 5 (Bottom-Center square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"When the samurai arrived on the battlefield, they stepped out one by one to announce how important their families were.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 6 (Bottom-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Then a samurai from a family just as important as theirs galloped over for a fight.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke."
+    },
+    {
+      "sheet_id": "sheet3x2_015",
+      "sheet_index": 15,
+      "scene_ids": [
+        "s277",
+        "s278",
+        "s279",
+        "s280",
+        "s281",
+        "s282"
+      ],
+      "angles": [
+        "dynamic_diagonal_action",
+        "extreme_closeup_macro",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "low_angle_heroic",
+        "dynamic_diagonal_action"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"The daimyo stayed back from the fighting and sent messengers to his commanders.\" featuring feudal daimyo lord (gilded black armor, forest-green brocade jinbaori, iron gunbai fan) & ashigaru peasant foot soldier (conical iron jingasa hat, iron breastplate over brown hemp tunic) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 2 (Top-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"He could see arrows whizzing through the air.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 3 (Top-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"He could hear the yells of his men\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 4 (Bottom-Left square) [sweeping wide panoramic establishing shot]: Depict \"as they fought.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 5 (Bottom-Center square) [dramatic low-angle heroic shot looking upward]: Depict \"He could also hear the cries of the exhausted and fallen.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 6 (Bottom-Right square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"At times, the daimyo himself came under attack and needed his bodyguards to protect him.\" featuring feudal daimyo lord (gilded black armor, forest-green brocade jinbaori, iron gunbai fan) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke."
+    },
+    {
+      "sheet_id": "sheet3x2_016",
+      "sheet_index": 16,
+      "scene_ids": [
+        "s283",
+        "s284",
+        "s285",
+        "s286",
+        "s287",
+        "s288"
+      ],
+      "angles": [
+        "wide_panoramic",
+        "over_the_shoulder",
+        "high_angle_overhead",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "backlit_silhouette"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [sweeping wide panoramic establishing shot]: Depict \"Minamoto Yoshiie was a famous samurai who went into battle when he was very young.\" featuring Jack (8yo boy, round tortoiseshell glasses, red polo, navy hoodie, backpack) & Minamoto Yoshiie (Heian samurai commander, crimson-black o-yoroi armor, gilt kuwagata kabuto) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 2 (Top-Center square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"There is a story that he once chased after an enemy warrior on horseback and dared the man to have a poetry contest with him as they galloped along!\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 3 (Top-Right square) [elevated high-angle bird's-eye shot looking down]: Depict \"Once Minamoto Yoshiie and his soldiers saw birds circling overhead.\" featuring Minamoto Yoshiie (Heian samurai commander, crimson-black o-yoroi armor, gilt kuwagata kabuto) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 4 (Bottom-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"First the birds flew down to the ground.\" featuring Minamoto Yoshiie (Heian samurai commander, crimson-black o-yoroi armor, gilt kuwagata kabuto) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 5 (Bottom-Center square) [sweeping wide panoramic establishing shot]: Depict \"Then they quickly flew back up.\" featuring Minamoto Yoshiie (Heian samurai commander, crimson-black o-yoroi armor, gilt kuwagata kabuto) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 6 (Bottom-Right square) [atmospheric backlit rim-lit silhouette shot]: Depict \"This made the great warrior suspect that his enemies were hiding in that spot.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke."
+    },
+    {
+      "sheet_id": "sheet3x2_017",
+      "sheet_index": 17,
+      "scene_ids": [
+        "s289",
+        "s290",
+        "s291",
+        "s292",
+        "s293",
+        "s294"
+      ],
+      "angles": [
+        "dynamic_diagonal_action",
+        "backlit_silhouette",
+        "low_angle_heroic",
+        "extreme_closeup_macro",
+        "dynamic_diagonal_action",
+        "low_angle_heroic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"He quickly ordered his soldiers to surround and attack them.\" featuring Minamoto Yoshiie (Heian samurai commander, crimson-black o-yoroi armor, gilt kuwagata kabuto) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 2 (Top-Center square) [atmospheric backlit rim-lit silhouette shot]: Depict \"They must have been shocked that he knew their hiding place!\" featuring Minamoto Yoshiie (Heian samurai commander, crimson-black o-yoroi armor, gilt kuwagata kabuto) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 3 (Top-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"Some said that Miyamoto Musashi was a very messy samurai who didn't like baths.\" featuring Miyamoto Musashi (tall rugged ronin, untamed tied-back hair, dark indigo kimono left-over-right, two swords edge-up on left hip) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in windswept pebble shore with wooden boat and moonlit rural rice fields. Panel 4 (Bottom-Left square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"But he was the greatest swordsman ever!\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in windswept pebble shore with wooden boat and moonlit rural rice fields. Panel 5 (Bottom-Center square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"He had a duel with another samurai when he was only thirteen.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in windswept pebble shore with wooden boat and moonlit rural rice fields. Panel 6 (Bottom-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"A duel is when two people agree to fight each other with weapons.\" featuring Miyamoto Musashi (tall rugged ronin, untamed tied-back hair, dark indigo kimono left-over-right, two swords edge-up on left hip) in windswept pebble shore with wooden boat and moonlit rural rice fields."
+    },
+    {
+      "sheet_id": "sheet3x2_018",
+      "sheet_index": 18,
+      "scene_ids": [
+        "s295",
+        "s296",
+        "s297",
+        "s298",
+        "s299",
+        "s300"
+      ],
+      "angles": [
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "dynamic_diagonal_action",
+        "over_the_shoulder",
+        "wide_panoramic",
+        "backlit_silhouette"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [sweeping wide panoramic establishing shot]: Depict \"Miyamoto Musashi had over sixty duels!\" featuring Miyamoto Musashi (tall rugged ronin, untamed tied-back hair, dark indigo kimono left-over-right, two swords edge-up on left hip) in windswept pebble shore with wooden boat and moonlit rural rice fields. Panel 2 (Top-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"He also began a school for sword fighters and tested his skills against other great swordsmen.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in windswept pebble shore with wooden boat and moonlit rural rice fields. Panel 3 (Top-Right square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"For one duel, Miyamoto Musashi quickly made a wooden sword out of a boat oar.\" featuring Miyamoto Musashi (tall rugged ronin, untamed tied-back hair, dark indigo kimono left-over-right, two swords edge-up on left hip) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in windswept pebble shore with wooden boat and moonlit rural rice fields. Panel 4 (Bottom-Left square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"After he defeated in battle his enemy, he leapt in a boat and rowed away to escape the man's angry friends.\" featuring Miyamoto Musashi (tall rugged ronin, untamed tied-back hair, dark indigo kimono left-over-right, two swords edge-up on left hip) in windswept pebble shore with wooden boat and moonlit rural rice fields. Panel 5 (Bottom-Center square) [sweeping wide panoramic establishing shot]: Depict \"The Yoshioka clan challenged Miyamoto\" featuring Miyamoto Musashi (tall rugged ronin, untamed tied-back hair, dark indigo kimono left-over-right, two swords edge-up on left hip) in windswept pebble shore with wooden boat and moonlit rural rice fields. Panel 6 (Bottom-Right square) [atmospheric backlit rim-lit silhouette shot]: Depict \"Musashi to a nighttime duel.\" featuring Miyamoto Musashi (tall rugged ronin, untamed tied-back hair, dark indigo kimono left-over-right, two swords edge-up on left hip) in moonlit feudal castle tiled rooftops, cedar fences, and warm distant lanterns."
+    },
+    {
+      "sheet_id": "sheet3x2_019",
+      "sheet_index": 19,
+      "scene_ids": [
+        "s301",
+        "s302",
+        "s303",
+        "s304",
+        "s305",
+        "s306"
+      ],
+      "angles": [
+        "low_angle_heroic",
+        "extreme_closeup_macro",
+        "dynamic_diagonal_action",
+        "wide_panoramic",
+        "low_angle_heroic",
+        "wide_panoramic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"He arrived at the meeting place early and hid.\" featuring Miyamoto Musashi (tall rugged ronin, untamed tied-back hair, dark indigo kimono left-over-right, two swords edge-up on left hip) in windswept pebble shore with wooden boat and moonlit rural rice fields. Panel 2 (Top-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"When the Yoshioka clan arrived, he jumped out and fought dozens of them with a sword in each hand!\" featuring Miyamoto Musashi (tall rugged ronin, untamed tied-back hair, dark indigo kimono left-over-right, two swords edge-up on left hip) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in windswept pebble shore with wooden boat and moonlit rural rice fields. Panel 3 (Top-Right square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"Then he cut his way through the rice fields and escaped into the darkness.\" featuring Miyamoto Musashi (tall rugged ronin, untamed tied-back hair, dark indigo kimono left-over-right, two swords edge-up on left hip) in windswept pebble shore with wooden boat and moonlit rural rice fields. Panel 4 (Bottom-Left square) [sweeping wide panoramic establishing shot]: Depict \"There are stories about a brave samurai fighter named Tomoe Gozen.\" featuring Tomoe Gozen (female samurai onna-musha, white hachimaki headband, indigo-gold o-yoroi over crimson brocade) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 5 (Bottom-Center square) [dramatic low-angle heroic shot looking upward]: Depict \"Gozen means lady in Japanese.\" featuring Tomoe Gozen (female samurai onna-musha, white hachimaki headband, indigo-gold o-yoroi over crimson brocade) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 6 (Bottom-Right square) [sweeping wide panoramic establishing shot]: Depict \"Tomoe Gozen was a beautiful woman warrior!\" featuring Tomoe Gozen (female samurai onna-musha, white hachimaki headband, indigo-gold o-yoroi over crimson brocade) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke."
+    },
+    {
+      "sheet_id": "sheet3x2_020",
+      "sheet_index": 20,
+      "scene_ids": [
+        "s307",
+        "s308",
+        "s309",
+        "s310",
+        "s311",
+        "s312"
+      ],
+      "angles": [
+        "extreme_closeup_macro",
+        "dynamic_diagonal_action",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "over_the_shoulder",
+        "dynamic_diagonal_action"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Legend has it that Tomoe Gozen was a great rider, a skilled archer, and a formidable swordswoman.\" featuring Tomoe Gozen (female samurai onna-musha, white hachimaki headband, indigo-gold o-yoroi over crimson brocade) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 2 (Top-Center square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"She is famous for taking part in the Battle of Awazu in 1184.\" featuring Jack (8yo boy, round tortoiseshell glasses, red polo, navy hoodie, backpack) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 3 (Top-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"She fought alongside her husband, Minamoto no Yoshinaka, who was battling to control the shogunate.\" featuring Minamoto no Yoshinaka (Heian warlord, gold-navy o-yoroi armor, black kabuto) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 4 (Bottom-Left square) [sweeping wide panoramic establishing shot]: Depict \"He'd appointed her his head captain.\" featuring Tomoe Gozen (female samurai onna-musha, white hachimaki headband, indigo-gold o-yoroi over crimson brocade) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 5 (Bottom-Center square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"Tomoe Gozen is believed to have been a fierce warrior who defeated at least one enemy.\" featuring Tomoe Gozen (female samurai onna-musha, white hachimaki headband, indigo-gold o-yoroi over crimson brocade) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 6 (Bottom-Right square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"Minamoto no Yoshinaka died during the battle.\" featuring Minamoto no Yoshinaka (Heian warlord, gold-navy o-yoroi armor, black kabuto) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke."
+    },
+    {
+      "sheet_id": "sheet3x2_021",
+      "sheet_index": 21,
+      "scene_ids": [
+        "s313",
+        "s314",
+        "s315",
+        "s316",
+        "s317",
+        "s318"
+      ],
+      "angles": [
+        "low_angle_heroic",
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "over_the_shoulder",
+        "backlit_silhouette",
+        "over_the_shoulder"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"Some stories say that Tomoe later married again.\" featuring Tomoe Gozen (female samurai onna-musha, white hachimaki headband, indigo-gold o-yoroi over crimson brocade) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 2 (Top-Center square) [sweeping wide panoramic establishing shot]: Depict \"Others claim that she be-\" featuring Tomoe Gozen (female samurai onna-musha, white hachimaki headband, indigo-gold o-yoroi over crimson brocade) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 3 (Top-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"came a Buddhist nun and withdrew from the world.\" featuring Tomoe Gozen (female samurai onna-musha, white hachimaki headband, indigo-gold o-yoroi over crimson brocade) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 4 (Bottom-Left square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"Around the 1400s, daimyos began to look for ways to defeat their enemies without using armies.\" featuring feudal daimyo lord (gilded black armor, forest-green brocade jinbaori, iron gunbai fan) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 5 (Bottom-Center square) [atmospheric backlit rim-lit silhouette shot]: Depict \"They started hiring ninjas for jobs that they wanted to be kept secret.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 6 (Bottom-Right square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"Unlike samurai, ninjas didn't devote themselves to just one master.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji."
+    },
+    {
+      "sheet_id": "sheet3x2_022",
+      "sheet_index": 22,
+      "scene_ids": [
+        "s319",
+        "s320",
+        "s321",
+        "s322",
+        "s323",
+        "s324"
+      ],
+      "angles": [
+        "low_angle_heroic",
+        "wide_panoramic",
+        "backlit_silhouette",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "extreme_closeup_macro"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"They worked for whoever paid them.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 2 (Top-Center square) [sweeping wide panoramic establishing shot]: Depict \"Over the years, there have been folktales about the ninjas' magical powers.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 3 (Top-Right square) [atmospheric backlit rim-lit silhouette shot]: Depict \"Some stories claimed that they were invisible or could turn into animals or fly.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 4 (Bottom-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"These things aren't true.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 5 (Bottom-Center square) [sweeping wide panoramic establishing shot]: Depict \"Over the years it has been hard to learn much about the real ninjas.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 6 (Bottom-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Because they worked undercover, a big part of their story will probably remain a secret forever.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort."
+    },
+    {
+      "sheet_id": "sheet3x2_023",
+      "sheet_index": 23,
+      "scene_ids": [
+        "s325",
+        "s326",
+        "s327",
+        "s328",
+        "s329",
+        "s330"
+      ],
+      "angles": [
+        "dynamic_diagonal_action",
+        "wide_panoramic",
+        "over_the_shoulder",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "low_angle_heroic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"Ninjas weren't one single fighting group.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 2 (Top-Center square) [sweeping wide panoramic establishing shot]: Depict \"They came from different clans of mountain people.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 3 (Top-Right square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"The mountains cut them off from the rest of the world and kept them from being watched.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 4 (Bottom-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"These tough mountain folk were close to the earth.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 5 (Bottom-Center square) [sweeping wide panoramic establishing shot]: Depict \"They grew up knowing the ways of nature.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 6 (Bottom-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"All of this helped them in their work, especially in guerrilla warfare.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort."
+    },
+    {
+      "sheet_id": "sheet3x2_024",
+      "sheet_index": 24,
+      "scene_ids": [
+        "s331",
+        "s332",
+        "s333",
+        "s334",
+        "s335",
+        "s336"
+      ],
+      "angles": [
+        "extreme_closeup_macro",
+        "over_the_shoulder",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "dynamic_diagonal_action"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Ninjas went to training schools in their villages.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 2 (Top-Center square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"There they learned the art of ninjutsu, or acting in secrecy.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 3 (Top-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"There\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 4 (Bottom-Left square) [sweeping wide panoramic establishing shot]: Depict \"are stories of ninja girls being trained as well, but no one is sure if this is true.\" featuring samurai wife (neat low bun, indigo-plum silk kosode kimono left-over-right, brocade obi) & 9yo mountain ninja trainee (tied-back black hair, muted-brown hemp work tunic left-over-right, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 5 (Bottom-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"As with the samurai, ninja children came from ninja families.\" featuring 9yo mountain ninja trainee (tied-back black hair, muted-brown hemp work tunic left-over-right, waraji) & shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 6 (Bottom-Right square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"They began to study the art of fighting ninja-style at five or six.\" featuring 9yo mountain ninja trainee (tied-back black hair, muted-brown hemp work tunic left-over-right, waraji) & shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort."
+    },
+    {
+      "sheet_id": "sheet3x2_025",
+      "sheet_index": 25,
+      "scene_ids": [
+        "s337",
+        "s338",
+        "s339",
+        "s340",
+        "s341",
+        "s342"
+      ],
+      "angles": [
+        "low_angle_heroic",
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "over_the_shoulder",
+        "low_angle_heroic",
+        "dynamic_diagonal_action"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"At first, the boys played at wrestling and did things like walking across poles to learn balance.\" featuring 9yo mountain ninja trainee (tied-back black hair, muted-brown hemp work tunic left-over-right, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 2 (Top-Center square) [sweeping wide panoramic establishing shot]: Depict \"As they got older, their training got stricter.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 3 (Top-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Ninjas didn't need super strength.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 4 (Bottom-Left square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"What they needed was to control their bodies and move without making a sound.\" featuring Hojo Soun (elder Sengoku samurai patriarch, chonmage, dark charcoal kimono left-over-right, hakama) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 5 (Bottom-Center square) [dramatic low-angle heroic shot looking upward]: Depict \"To make their bodies strong and flexible, they did special exercises much like yoga or gymnastics.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 6 (Bottom-Right square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"Ninja students learned to fight with a wooden staff called a bo.\" featuring 8yo samurai boy trainee (boy topknot, dark-blue cotton kimono left-over-right, gray hakama) & shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort."
+    },
+    {
+      "sheet_id": "sheet3x2_026",
+      "sheet_index": 26,
+      "scene_ids": [
+        "s343",
+        "s344",
+        "s345",
+        "s346",
+        "s347",
+        "s348"
+      ],
+      "angles": [
+        "wide_panoramic",
+        "high_angle_overhead",
+        "dynamic_diagonal_action",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "high_angle_overhead"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [sweeping wide panoramic establishing shot]: Depict \"They also worked hard at learning how to throw knives, swim, run, and climb ropes.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 2 (Top-Center square) [elevated high-angle bird's-eye shot looking down]: Depict \"To practice breaking into buildings, young ninjas climbed high walls and crossed over roofs.\" featuring 9yo mountain ninja trainee (tied-back black hair, muted-brown hemp work tunic left-over-right, waraji) & shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in moonlit feudal castle tiled rooftops, cedar fences, and warm distant lanterns. Panel 3 (Top-Right square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"To learn self-control, these ninjas-in-training climbed tall trees and sat in them for a long time without moving.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 4 (Bottom-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"But that wasn't all!\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 5 (Bottom-Center square) [sweeping wide panoramic establishing shot]: Depict \"They also learned\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 6 (Bottom-Right square) [elevated high-angle bird's-eye shot looking down]: Depict \"how to jump from one high place, such as a building or a tree, to another!\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort."
+    },
+    {
+      "sheet_id": "sheet3x2_027",
+      "sheet_index": 27,
+      "scene_ids": [
+        "s349",
+        "s350",
+        "s351",
+        "s352",
+        "s353",
+        "s354"
+      ],
+      "angles": [
+        "low_angle_heroic",
+        "wide_panoramic",
+        "backlit_silhouette",
+        "extreme_closeup_macro",
+        "backlit_silhouette",
+        "low_angle_heroic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"And they learned how to make medicines, coated people, and create a sudden smoke distraction with smoke-signal devices!\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 2 (Top-Center square) [sweeping wide panoramic establishing shot]: Depict \"Yikes!\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 3 (Top-Right square) [atmospheric backlit rim-lit silhouette shot]: Depict \"In some movies, ninjas disappear in a puff of smoke.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in moonlit feudal castle tiled rooftops, cedar fences, and warm distant lanterns. Panel 4 (Bottom-Left square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"They really had special smoke pots, called noroshis.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in moonlit feudal castle tiled rooftops, cedar fences, and warm distant lanterns. Panel 5 (Bottom-Center square) [atmospheric backlit rim-lit silhouette shot]: Depict \"When they lit them, clouds of smoke filled the air, and no one could see what the ninjas were up to.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in moonlit feudal castle tiled rooftops, cedar fences, and warm distant lanterns. Panel 6 (Bottom-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"At times, ninjas also set off smoke-signal devices to distract people.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in feudal Japanese countryside with terraced rice paddies and Mount Fuji."
+    },
+    {
+      "sheet_id": "sheet3x2_028",
+      "sheet_index": 28,
+      "scene_ids": [
+        "s355",
+        "s356",
+        "s357",
+        "s358",
+        "s359",
+        "s360"
+      ],
+      "angles": [
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "backlit_silhouette",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "extreme_closeup_macro"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [sweeping wide panoramic establishing shot]: Depict \"When ninjas needed light for a job, they carried a bucket with a candle in it.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in moonlit feudal castle tiled rooftops, cedar fences, and warm distant lanterns. Panel 2 (Top-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"The candle was in a special holder that kept it upright no matter which way they turned the bucket.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in moonlit feudal castle tiled rooftops, cedar fences, and warm distant lanterns. Panel 3 (Top-Right square) [atmospheric backlit rim-lit silhouette shot]: Depict \"If they turned the bucket on its side, the candle gave them enough light so they could set up smoke-signal devices or draw maps.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in moonlit feudal castle tiled rooftops, cedar fences, and warm distant lanterns. Panel 4 (Bottom-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"If they heard someone coming, they could turn the bucket upside down so the light wouldn't be seen.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 5 (Bottom-Center square) [sweeping wide panoramic establishing shot]: Depict \"Ninjas were experts at fooling people.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 6 (Bottom-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"They often used simple, everyday things for their work.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields."
+    },
+    {
+      "sheet_id": "sheet3x2_029",
+      "sheet_index": 29,
+      "scene_ids": [
+        "s361",
+        "s362",
+        "s363",
+        "s364",
+        "s365",
+        "s366"
+      ],
+      "angles": [
+        "low_angle_heroic",
+        "extreme_closeup_macro",
+        "wide_panoramic",
+        "over_the_shoulder",
+        "extreme_closeup_macro",
+        "low_angle_heroic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"Sometimes they took a walking stick with them, as many other people did.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 2 (Top-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"But because the stick was hollow, they could hide coated darts or knives in it.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 3 (Top-Right square) [sweeping wide panoramic establishing shot]: Depict \"It took just one quick flick of their wrist to send a formidable weapon on its way!\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 4 (Bottom-Left square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"Japanese farmers often wore a large cone-shaped hat called a kasa.\" featuring feudal farmer/disguised shinobi (wide conical straw kasa hat, patched indigo-brown hemp tunic left-over-right) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 5 (Bottom-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"These hats were great hiding places for a ninja's knife or arrows.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 6 (Bottom-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"They also hid his face from view.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields."
+    },
+    {
+      "sheet_id": "sheet3x2_030",
+      "sheet_index": 30,
+      "scene_ids": [
+        "s367",
+        "s368",
+        "s369",
+        "s370",
+        "s371",
+        "s372"
+      ],
+      "angles": [
+        "wide_panoramic",
+        "over_the_shoulder",
+        "extreme_closeup_macro",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "over_the_shoulder"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [sweeping wide panoramic establishing shot]: Depict \"Wandering flute players were also normal sights in feudal Japan.\" featuring wandering komuso monk (deep woven reed tengai basket hat, dark-slate monk robe left-over-right, bamboo shakuhachi flute) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 2 (Top-Center square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"They played long\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 3 (Top-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"bamboo flutes called shakuhachis (shock-ooh-hah-chees).\" featuring wandering komuso monk (deep woven reed tengai basket hat, dark-slate monk robe left-over-right, bamboo shakuhachi flute) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 4 (Bottom-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"Ninjas usually didn't make\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 5 (Bottom-Center square) [sweeping wide panoramic establishing shot]: Depict \"music with them.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 6 (Bottom-Right square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"They used them for blowguns that shot coated darts.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in unpaved feudal Japanese country road bordered by tall cedars and rice fields."
+    },
+    {
+      "sheet_id": "sheet3x2_031",
+      "sheet_index": 31,
+      "scene_ids": [
+        "s373",
+        "s374",
+        "s375",
+        "s376",
+        "s377",
+        "s378"
+      ],
+      "angles": [
+        "low_angle_heroic",
+        "extreme_closeup_macro",
+        "wide_panoramic",
+        "over_the_shoulder",
+        "low_angle_heroic",
+        "wide_panoramic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"Or they banged someone over the head with them!\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 2 (Top-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"If a ninja wanted to leave a message for another ninja, he wrote it on a wall with a piece of chalk.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in moonlit feudal castle tiled rooftops, cedar fences, and warm distant lanterns. Panel 3 (Top-Right square) [sweeping wide panoramic establishing shot]: Depict \"After the other ninja read the message, he could easily erase it.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 4 (Bottom-Left square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"Ninjas could also let other ninjas know where they were going by dropping colored rice on the ground to make trails.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 5 (Bottom-Center square) [dramatic low-angle heroic shot looking upward]: Depict \"Often a ninja's job was to spy on the enemy and report back to the person who hired him.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 6 (Bottom-Right square) [sweeping wide panoramic establishing shot]: Depict \"When ninjas spied, they had to stay out of sight.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields."
+    },
+    {
+      "sheet_id": "sheet3x2_032",
+      "sheet_index": 32,
+      "scene_ids": [
+        "s379",
+        "s380",
+        "s381",
+        "s382",
+        "s383",
+        "s384"
+      ],
+      "angles": [
+        "backlit_silhouette",
+        "extreme_closeup_macro",
+        "backlit_silhouette",
+        "high_angle_overhead",
+        "low_angle_heroic",
+        "wide_panoramic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [atmospheric backlit rim-lit silhouette shot]: Depict \"Because they were so limber, ninjas could hide in very small spaces.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 2 (Top-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"They often curled up into a ball and slowed down their breathing so no one could hear them.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 3 (Top-Right square) [atmospheric backlit rim-lit silhouette shot]: Depict \"They called this quail hiding, because they looked like quails resting on the ground.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 4 (Bottom-Left square) [elevated high-angle bird's-eye shot looking down]: Depict \"Trees also made good hiding places.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 5 (Bottom-Center square) [dramatic low-angle heroic shot looking upward]: Depict \"Ninjas would sit high up in the branches, hidden among the leaves, and stay there for hours.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 6 (Bottom-Right square) [sweeping wide panoramic establishing shot]: Depict \"There are some stories that they tied their long sashes between the\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields."
+    },
+    {
+      "sheet_id": "sheet3x2_033",
+      "sheet_index": 33,
+      "scene_ids": [
+        "s385",
+        "s386",
+        "s387",
+        "s388",
+        "s389",
+        "s390"
+      ],
+      "angles": [
+        "high_angle_overhead",
+        "backlit_silhouette",
+        "over_the_shoulder",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "low_angle_heroic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [elevated high-angle bird's-eye shot looking down]: Depict \"branches to make hammocks where they could rest without being seen.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 2 (Top-Center square) [atmospheric backlit rim-lit silhouette shot]: Depict \"Hiding underwater isn't easy.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in still forest pond thickly covered in green floating duckweed. Panel 3 (Top-Right square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"When ninjas needed to hide or spy, they sometimes hid in the water.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 4 (Bottom-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"They gathered up a water plant called duckweed and covered the surface of the\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in still forest pond thickly covered in green floating duckweed. Panel 5 (Bottom-Center square) [sweeping wide panoramic establishing shot]: Depict \"water with it.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 6 (Bottom-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"The weeds hid their heads while they were in the water.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields."
+    },
+    {
+      "sheet_id": "sheet3x2_034",
+      "sheet_index": 34,
+      "scene_ids": [
+        "s391",
+        "s392",
+        "s393",
+        "s394",
+        "s395",
+        "s396"
+      ],
+      "angles": [
+        "extreme_closeup_macro",
+        "high_angle_overhead",
+        "over_the_shoulder",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "extreme_closeup_macro"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Then ninjas could check on their enemies if they happened to pass by.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 2 (Top-Center square) [elevated high-angle bird's-eye shot looking down]: Depict \"All people saw was a pond covered in weeds.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in still forest pond thickly covered in green floating duckweed. Panel 3 (Top-Right square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"They didn't know a ninja's eyes were watching their every move.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 4 (Bottom-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"Ninjas often wore disguises.\" featuring feudal farmer/disguised shinobi (wide conical straw kasa hat, patched indigo-brown hemp tunic left-over-right) & shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 5 (Bottom-Center square) [sweeping wide panoramic establishing shot]: Depict \"Sometimes they looked like Buddhist monks or priests.\" featuring wandering komuso monk (deep woven reed tengai basket hat, dark-slate monk robe left-over-right, bamboo shakuhachi flute) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 6 (Bottom-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Or sometimes they dressed up like women or farmers or flute players.\" featuring samurai wife (neat low bun, indigo-plum silk kosode kimono left-over-right, brocade obi) & wandering komuso monk (deep woven reed tengai basket hat, dark-slate monk robe left-over-right, bamboo shakuhachi flute) in unpaved feudal Japanese country road bordered by tall cedars and rice fields."
+    },
+    {
+      "sheet_id": "sheet3x2_035",
+      "sheet_index": 35,
+      "scene_ids": [
+        "s397",
+        "s398",
+        "s399",
+        "s400",
+        "s401",
+        "s402"
+      ],
+      "angles": [
+        "low_angle_heroic",
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "over_the_shoulder",
+        "dynamic_diagonal_action",
+        "low_angle_heroic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"Sometimes they seemed to be merchants with things to sell.\" featuring feudal farmer/disguised shinobi (wide conical straw kasa hat, patched indigo-brown hemp tunic left-over-right) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 2 (Top-Center square) [sweeping wide panoramic establishing shot]: Depict \"If people met a man gathering wood in the forest . . . well, that could be a ninja, too.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 3 (Top-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"You just never knew who was a ninja!\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in unpaved feudal Japanese country road bordered by tall cedars and rice fields. Panel 4 (Bottom-Left square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"In 1558, a group of forty-eight ninjas got into Sawayama Castle by carrying lanterns they'd made to look just like the ones that soldiers in the castle used.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in moonlit feudal castle tiled rooftops, cedar fences, and warm distant lanterns. Panel 5 (Bottom-Center square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"Everyone was so confused that it gave the ninjas time to lit signal torches to the castle and escape.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 6 (Bottom-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"Ninja families formed guilds, or groups.\" featuring ninja master jonin (silver-streaked hair, weathered dark-indigo mountain clothes left-over-right) & shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort."
+    },
+    {
+      "sheet_id": "sheet3x2_036",
+      "sheet_index": 36,
+      "scene_ids": [
+        "s403",
+        "s404",
+        "s405",
+        "s406",
+        "s407",
+        "s408"
+      ],
+      "angles": [
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "low_angle_heroic",
+        "over_the_shoulder",
+        "wide_panoramic",
+        "extreme_closeup_macro"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [sweeping wide panoramic establishing shot]: Depict \"Each family lived in a certain area and had its own ninja business.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 2 (Top-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Depending on what they did, members of a ninja family had different ranks.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 3 (Top-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"A head ninja, or jonin, decided which ninjas should be hired and for what job.\" featuring ninja master jonin (silver-streaked hair, weathered dark-indigo mountain clothes left-over-right) & shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 4 (Bottom-Left square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"He gave orders to his assistants, who planned how the work should be done.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 5 (Bottom-Center square) [sweeping wide panoramic establishing shot]: Depict \"The ninjas who went on the missions were the genin.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 6 (Bottom-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"They were the lowest-ranking ninjas and usually came from poor farming families.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort."
+    },
+    {
+      "sheet_id": "sheet3x2_037",
+      "sheet_index": 37,
+      "scene_ids": [
+        "s409",
+        "s410",
+        "s411",
+        "s412",
+        "s413",
+        "s414"
+      ],
+      "angles": [
+        "low_angle_heroic",
+        "extreme_closeup_macro",
+        "dynamic_diagonal_action",
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "dynamic_diagonal_action"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"At times, the jonin sent his ninjas out to work in teams.\" featuring ninja master jonin (silver-streaked hair, weathered dark-indigo mountain clothes left-over-right) & shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 2 (Top-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"They used special codes and passwords to communicate with each other.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 3 (Top-Right square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"If the team climbed walls, they made\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in moonlit feudal castle tiled rooftops, cedar fences, and warm distant lanterns. Panel 4 (Bottom-Left square) [sweeping wide panoramic establishing shot]: Depict \"a human ladder with their backs or by standing on each other's shoulders.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 5 (Bottom-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"If one ninja was dangerous, think how scary a team of ninjas could be!\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 6 (Bottom-Right square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"Ninjas didn't fight like the samurai.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in steep curved ishigaki granite castle wall rising above dark moonlit moat."
+    },
+    {
+      "sheet_id": "sheet3x2_038",
+      "sheet_index": 38,
+      "scene_ids": [
+        "s415",
+        "s416",
+        "s417",
+        "s418",
+        "s419",
+        "s420"
+      ],
+      "angles": [
+        "over_the_shoulder",
+        "low_angle_heroic",
+        "extreme_closeup_macro",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "over_the_shoulder"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"They didn't have a set of rules to follow.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 2 (Top-Center square) [dramatic low-angle heroic shot looking upward]: Depict \"They never fought anyone face to face unless there was no choice.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 3 (Top-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Ninjas struck people from behind by throwing knives or darts from their hiding places.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 4 (Bottom-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"Often their victims didn't know what hit them!\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 5 (Bottom-Center square) [sweeping wide panoramic establishing shot]: Depict \"The chigiriki was a hollow stick about two feet long with a chain at the end.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 6 (Bottom-Right square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"The chain had spikes on its tip or a ball with lots of sharp points.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat."
+    },
+    {
+      "sheet_id": "sheet3x2_039",
+      "sheet_index": 39,
+      "scene_ids": [
+        "s421",
+        "s422",
+        "s423",
+        "s424",
+        "s425",
+        "s426"
+      ],
+      "angles": [
+        "low_angle_heroic",
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "over_the_shoulder",
+        "extreme_closeup_macro",
+        "low_angle_heroic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"Ninjas used their chigiriki to tangle up their enemy's weapons.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 2 (Top-Center square) [sweeping wide panoramic establishing shot]: Depict \"They could also hit someone with it and then quickly fit the chain back into the hollow stick.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 3 (Top-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"No one knew that a formidable weapon was hidden inside a plain old stick.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 4 (Bottom-Left square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"Shuriken were sharp pieces of metal that came in different shapes.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 5 (Bottom-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"They made good tools for digging, cutting rope, or removing nails.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 6 (Bottom-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"Shuriken could be used as weapons, too.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat."
+    },
+    {
+      "sheet_id": "sheet3x2_040",
+      "sheet_index": 40,
+      "scene_ids": [
+        "s427",
+        "s428",
+        "s429",
+        "s430",
+        "s431",
+        "s432"
+      ],
+      "angles": [
+        "dynamic_diagonal_action",
+        "over_the_shoulder",
+        "low_angle_heroic",
+        "extreme_closeup_macro",
+        "wide_panoramic",
+        "over_the_shoulder"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"Ninjas could fend off someone with their shuriken or throw them to distract people or slow them down.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 2 (Top-Center square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"They may have also dipped them in coated and buried them in hopes that an enemy might step on one.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 3 (Top-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"A fukiya was a blowgun about three feet long.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 4 (Bottom-Left square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Ninjas used them to aim darts at their victims.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 5 (Bottom-Center square) [sweeping wide panoramic establishing shot]: Depict \"Some of the darts were tipped with coated.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 6 (Bottom-Right square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"It took a lot of practice to use the fukiya.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat."
+    },
+    {
+      "sheet_id": "sheet3x2_041",
+      "sheet_index": 41,
+      "scene_ids": [
+        "s433",
+        "s434",
+        "s435",
+        "s436",
+        "s437",
+        "s438"
+      ],
+      "angles": [
+        "low_angle_heroic",
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "over_the_shoulder",
+        "low_angle_heroic",
+        "wide_panoramic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"Ninjas worked to be strong enough to hold the gun up for long periods of\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 2 (Top-Center square) [sweeping wide panoramic establishing shot]: Depict \"time.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 3 (Top-Right square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"They also learned to control their breath so they could make sure the dart went the right distance.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 4 (Bottom-Left square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"The harder they breathed out, the farther the dart went.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 5 (Bottom-Center square) [dramatic low-angle heroic shot looking upward]: Depict \"There are stories that ninjas used their blowguns as snorkels when they hid underwater or in the snow.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in still forest pond thickly covered in green floating duckweed. Panel 6 (Bottom-Right square) [sweeping wide panoramic establishing shot]: Depict \"Ninjas also used the same weapons that regular soldiers used.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat."
+    },
+    {
+      "sheet_id": "sheet3x2_042",
+      "sheet_index": 42,
+      "scene_ids": [
+        "s439",
+        "s440",
+        "s441",
+        "s442",
+        "s443",
+        "s444"
+      ],
+      "angles": [
+        "extreme_closeup_macro",
+        "backlit_silhouette",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "over_the_shoulder"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"They were skillful with short swords, knives, bows, battle-axes, and spears.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 2 (Top-Center square) [atmospheric backlit rim-lit silhouette shot]: Depict \"But if they were spotted carrying weapons of any kind, their secret was out!\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in steep curved ishigaki granite castle wall rising above dark moonlit moat. Panel 3 (Top-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"No one was ever really safe in feudal Japan, even people who lived in the most protected castles.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 4 (Bottom-Left square) [sweeping wide panoramic establishing shot]: Depict \"For extra security, they hid weapons all over the place.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 5 (Bottom-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"To feel safer, people put special floors called nightingale floors in some of their palaces.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in polished cypress wooden corridor of Nijo Castle with lattice shoji doors. Panel 6 (Bottom-Right square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"The floors had nails and hinges that rubbed together when someone walked over them.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in feudal Japanese countryside with terraced rice paddies and Mount Fuji."
+    },
+    {
+      "sheet_id": "sheet3x2_043",
+      "sheet_index": 43,
+      "scene_ids": [
+        "s445",
+        "s446",
+        "s447",
+        "s448",
+        "s449",
+        "s450"
+      ],
+      "angles": [
+        "high_angle_overhead",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "low_angle_heroic",
+        "dynamic_diagonal_action"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [elevated high-angle bird's-eye shot looking down]: Depict \"The rubbing created chirping noises that sounded like birds.\" featuring Hojo Soun (elder Sengoku samurai patriarch, chonmage, dark charcoal kimono left-over-right, hakama) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 2 (Top-Center square) [dramatic low-angle heroic shot looking upward]: Depict \"The sounds alerted people in the castle when someone was there.\" featuring Hojo Soun (elder Sengoku samurai patriarch, chonmage, dark charcoal kimono left-over-right, hakama) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 3 (Top-Right square) [sweeping wide panoramic establishing shot]: Depict \"Nijo Castle was built nearly 400 years ago.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in polished cypress wooden corridor of Nijo Castle with lattice shoji doors. Panel 4 (Bottom-Left square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Its nightingale floors are still chirping away today.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in polished cypress wooden corridor of Nijo Castle with lattice shoji doors. Panel 5 (Bottom-Center square) [dramatic low-angle heroic shot looking upward]: Depict \"Everything comes to an end.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 6 (Bottom-Right square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"For the ninjas, their end came after a battle over control of their lands.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort."
+    },
+    {
+      "sheet_id": "sheet3x2_044",
+      "sheet_index": 44,
+      "scene_ids": [
+        "s451",
+        "s452",
+        "s453",
+        "s454",
+        "s455",
+        "s456"
+      ],
+      "angles": [
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "over_the_shoulder"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [sweeping wide panoramic establishing shot]: Depict \"For the samurai, Japan itself changed and became a new nation.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 2 (Top-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Ninjas began to fade away long before the samurai.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 3 (Top-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"They had lived for many years in their mountain villages without control from daimyos or shoguns.\" featuring feudal daimyo lord (gilded black armor, forest-green brocade jinbaori, iron gunbai fan) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 4 (Bottom-Left square) [sweeping wide panoramic establishing shot]: Depict \"One of the most important ninja clans was the Iga.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 5 (Bottom-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"In 1579, a warlord named Oda\" featuring feudal daimyo lord (gilded black armor, forest-green brocade jinbaori, iron gunbai fan) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 6 (Bottom-Right square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"Nobunaga wanted to rule the Iga ninjas and their lands.\" featuring Oda Nobunaga (Sengoku warlord, sharp features, black tosei-gusoku armor, crimson-gold jinbaori) & shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort."
+    },
+    {
+      "sheet_id": "sheet3x2_045",
+      "sheet_index": 45,
+      "scene_ids": [
+        "s457",
+        "s458",
+        "s459",
+        "s460",
+        "s461",
+        "s462"
+      ],
+      "angles": [
+        "low_angle_heroic",
+        "dynamic_diagonal_action",
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "wide_panoramic",
+        "low_angle_heroic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"But these ninjas heard about his plan.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 2 (Top-Center square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"They attacked his castle and burned it down to the ground.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in misty Sengoku battlefield plain with fluttering clan nobori banners and smoke. Panel 3 (Top-Right square) [sweeping wide panoramic establishing shot]: Depict \"To punish them, in 1581, Oda Nobunaga led 40,000 warriors to fight 4,000 Iga ninjas in their hilltop fort.\" featuring Oda Nobunaga (Sengoku warlord, sharp features, black tosei-gusoku armor, crimson-gold jinbaori) & shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 4 (Bottom-Left square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"He and his army attacked from all directions.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 5 (Bottom-Center square) [sweeping wide panoramic establishing shot]: Depict \"Though the ninjas fought bravely, the huge army was too much for them.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 6 (Bottom-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"Oda Nobunaga captured the fort and defeated in battle many ninjas and their families.\" featuring Oda Nobunaga (Sengoku warlord, sharp features, black tosei-gusoku armor, crimson-gold jinbaori) & shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort."
+    },
+    {
+      "sheet_id": "sheet3x2_046",
+      "sheet_index": 46,
+      "scene_ids": [
+        "s463",
+        "s464",
+        "s465",
+        "s466",
+        "s467",
+        "s468"
+      ],
+      "angles": [
+        "dynamic_diagonal_action",
+        "over_the_shoulder",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "over_the_shoulder"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"The ninjas who escaped made their way to other parts of Japan.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 2 (Top-Center square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"This battle ended a time when ninjas were free to rule over themselves.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 3 (Top-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"From then on, the ninja way of life gradually disappeared.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 4 (Bottom-Left square) [sweeping wide panoramic establishing shot]: Depict \"The samurai lasted longer than the ninjas.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 5 (Bottom-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"But over 400 years ago, Japan began to change.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 6 (Bottom-Right square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"Cities grew, and many people left the countryside to work in them.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in modern Japan blending Tokyo skyline, Mount Fuji, preserved castles and autumn festival."
+    },
+    {
+      "sheet_id": "sheet3x2_047",
+      "sheet_index": 47,
+      "scene_ids": [
+        "s469",
+        "s470",
+        "s471",
+        "s472",
+        "s473",
+        "s474"
+      ],
+      "angles": [
+        "low_angle_heroic",
+        "dynamic_diagonal_action",
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "low_angle_heroic",
+        "wide_panoramic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [dramatic low-angle heroic shot looking upward]: Depict \"The\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in fog-shrouded Iga mountain ninja village with thatched houses and hilltop timber fort. Panel 2 (Top-Center square) [dynamic diagonal action-tracking shot with kinetic energy]: Depict \"samurai began to work in government offices rather than on the battlefield, although their military skills were still important to them.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in modern Japan blending Tokyo skyline, Mount Fuji, preserved castles and autumn festival. Panel 3 (Top-Right square) [sweeping wide panoramic establishing shot]: Depict \"About 150 years ago, as it became easier to be in touch with other countries, there were many changes in Japan.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 4 (Bottom-Left square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"The shoguns and daimyos lost power.\" featuring feudal daimyo lord (gilded black armor, forest-green brocade jinbaori, iron gunbai fan) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 5 (Bottom-Center square) [dramatic low-angle heroic shot looking upward]: Depict \"In 1868, the government took away their lands.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in modern Japan blending Tokyo skyline, Mount Fuji, preserved castles and autumn festival. Panel 6 (Bottom-Right square) [sweeping wide panoramic establishing shot]: Depict \"With the end of the daimyos, the samurai lost their jobs.\" featuring feudal daimyo lord (gilded black armor, forest-green brocade jinbaori, iron gunbai fan) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji."
+    },
+    {
+      "sheet_id": "sheet3x2_048",
+      "sheet_index": 48,
+      "scene_ids": [
+        "s475",
+        "s476",
+        "s477",
+        "s478",
+        "s479",
+        "s480"
+      ],
+      "angles": [
+        "extreme_closeup_macro",
+        "over_the_shoulder",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "extreme_closeup_macro",
+        "over_the_shoulder"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"In 1876, a new law said that they could no longer carry their precious swords with them.\" featuring Jack (8yo boy, round tortoiseshell glasses, red polo, navy hoodie, backpack) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in modern Japan blending Tokyo skyline, Mount Fuji, preserved castles and autumn festival. Panel 2 (Top-Center square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"Japan had entered a new world, and it didn't include samurai warriors.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 3 (Top-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"As the years passed, men from samurai families often became top business and\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 4 (Bottom-Left square) [sweeping wide panoramic establishing shot]: Depict \"government leaders.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 5 (Bottom-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Today, many Japanese honor their samurai ancestors.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in modern Japan blending Tokyo skyline, Mount Fuji, preserved castles and autumn festival. Panel 6 (Bottom-Right square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"They continue to think that honor, hard work, self-control, and respect are the most important things in life.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji."
+    },
+    {
+      "sheet_id": "sheet3x2_049",
+      "sheet_index": 49,
+      "scene_ids": [
+        "s481",
+        "s482",
+        "s483",
+        "s484",
+        "s485",
+        "s486"
+      ],
+      "angles": [
+        "extreme_closeup_macro",
+        "low_angle_heroic",
+        "wide_panoramic",
+        "over_the_shoulder",
+        "extreme_closeup_macro",
+        "low_angle_heroic"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Some Japanese still perform tea ceremonies and practice many of the old skills like sword fighting and archery.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 2 (Top-Center square) [dramatic low-angle heroic shot looking upward]: Depict \"And for\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 3 (Top-Right square) [sweeping wide panoramic establishing shot]: Depict \"fun, Japanese kids watch TV shows and movies about samurai and ninjas.\" featuring shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in modern Japan blending Tokyo skyline, Mount Fuji, preserved castles and autumn festival. Panel 4 (Bottom-Left square) [cinematic over-the-shoulder (OTS) perspective shot]: Depict \"There are places in Japan today that help people imagine what life was like so long ago.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in modern Japan blending Tokyo skyline, Mount Fuji, preserved castles and autumn festival. Panel 5 (Bottom-Center square) [intimate extreme close-up macro detail shot with shallow depth of field]: Depict \"Many samurai castles and teahouses are still standing.\" featuring Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in rustic thatched Kyoto garden teahouse in mossy bamboo grove. Panel 6 (Bottom-Right square) [dramatic low-angle heroic shot looking upward]: Depict \"They remind us of a time when warriors fought without any fear of destiny.\" featuring Jack (8yo boy, round tortoiseshell glasses, red polo, navy hoodie, backpack) & Sengoku samurai warrior (chonmage, navy-laced tosei-gusoku armor, kabuto, katana edge-up on left hip) in feudal Japanese countryside with terraced rice paddies and Mount Fuji."
+    },
+    {
+      "sheet_id": "sheet3x2_050",
+      "sheet_index": 50,
+      "scene_ids": [
+        "s487"
+      ],
+      "angles": [
+        "backlit_silhouette"
+      ],
+      "prompt": "16:9 horizontal layout strictly divided into TWO regions: LEFT 84% of the canvas is a clean 3-column by 2-row (3x2) grid of SIX EQUAL 1:1 SQUARE photorealistic 35mm Kodak film stills separated by crisp thin pure-white (#FFFFFF) grid lines; RIGHT 16% of the canvas is COMPLETELY BLANK SOLID PURE WHITE (#FFFFFF) empty vertical margin with nothing in it. Zero text, zero labels, zero captions, zero borders, zero watermarks inside the 6 squares. Strict Japanese historical accuracy: all kimonos wrapped left-over-right (migi-mae), katana worn edge-up on left hip, authentic feudal armor and dark-indigo/earth-toned shinobi attire. Panel 1 (Top-Left square) [atmospheric backlit rim-lit silhouette shot]: Depict \"And they also remind us of a time when ninjas carried out dangerous secret missions in a world that was often at war.\" featuring Jack (8yo boy, round tortoiseshell glasses, red polo, navy hoodie, backpack) & shinobi operative (loose dark-indigo/charcoal cotton shinobi-shozoku left-over-right, cloth hood, kyahan, waraji) in feudal Japanese countryside with terraced rice paddies and Mount Fuji. Panel 2 (Top-Center square) [sweeping wide panoramic shot]: Peaceful misty view of Mount Fuji and historic Japanese cedar forest. Panel 3 (Top-Right square) [sweeping wide panoramic shot]: Peaceful misty view of Mount Fuji and historic Japanese cedar forest. Panel 4 (Bottom-Left square) [sweeping wide panoramic shot]: Peaceful misty view of Mount Fuji and historic Japanese cedar forest. Panel 5 (Bottom-Center square) [sweeping wide panoramic shot]: Peaceful misty view of Mount Fuji and historic Japanese cedar forest. Panel 6 (Bottom-Right square) [sweeping wide panoramic shot]: Peaceful misty view of Mount Fuji and historic Japanese cedar forest."
+    }
+  ]
+}
